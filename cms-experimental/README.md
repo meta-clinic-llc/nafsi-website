@@ -2,7 +2,7 @@
 
 This directory contains **local-only experiments**, not a production CMS or a copy of the live website. It is not connected to audit, WordPress, the therapist API, or GitHub. No real website snapshots, user data, production credentials, certificates, databases, or dependency directories are included.
 
-The prototypes contain a structured bilingual SQLite content store with draft/review/publish workflow; local authentication and account management; an HTTPS editor restricted to loopback; and a separate Next.js article preview that reads published content. The editor and preview can be exercised together using a newly created fictional test database. Medical content requires independent approval of an exact revision. Failed auth or storage does not expose drafts. Unverified reviewer text is not displayed.
+The prototypes contain a structured bilingual SQLite content store with draft/review/publish workflow; local authentication and account management; an HTTPS editor restricted to loopback; and a separate Next.js article preview that reads published content, and an isolated media-validation prototype. The editor and preview can be exercised together using a newly created fictional test database. Medical content requires independent approval of an exact revision. Failed auth or storage does not expose drafts. Unverified reviewer text is not displayed.
 
 ## Local tests
 
@@ -12,11 +12,12 @@ Requirements: Node.js 24, npm, OpenSSL, a POSIX system, and permission to bind l
 npm install
 npm test
 npm run test:render
+npm run test:media
 npm run build:preview
 npm run test:local-http
 ```
 
-The final command binds loopback addresses temporarily, generates self-signed certificates for pinned test connections, uses fictional accounts and fresh temporary databases, and shuts down the servers. It makes no requests to either Nafsi site and never installs a system trust certificate. Ports in the tests must be free. The Next.js preview uses dynamic SSR, not ISR.
+The media test generates fictional raster data in memory and uses sharp 0.35.6 (tested with libvips 8.18.8). The final command binds loopback addresses temporarily, generates self-signed certificates for pinned test connections, uses fictional accounts and fresh temporary databases, and shuts down the servers. It makes no requests to either Nafsi site and never installs a system trust certificate. Ports in the tests must be free. The Next.js preview uses dynamic SSR, not ISR.
 
 ## Optional local editor
 
@@ -41,5 +42,7 @@ CMS_EDITOR_KEY="$cms_demo_dir/key.pem" CMS_EDITOR_CERT="$cms_demo_dir/cert.pem" 
 The address is `https://127.0.0.1:43197/editor/login`. A browser will warn about the self-signed test certificate; never bypass certificate warnings on real websites. Stop with Ctrl-C and remove the temporary directory and its bootstrap file after use. The initial account is explicitly chosen; there is no default password. After initial creation, the bootstrap file is unnecessary for the same test database.
 
 ## Important gaps
+
+The experimental media module validates PNG, JPEG, WebP and AVIF by decoding and re-encoding to WebP, and checks editor authorization and content integrity; it has no HTTP endpoint, public serving, lifecycle management, media backups, decoder process isolation or independent security review. A process crash may leave an unreferenced file. Never serve the private media directory directly.
 
 There is no verified real-site migration or design parity, CMS hosting, SSO or MFA, trusted team provisioning, production recovery process, secure out-of-band password delivery, forced password rotation, upload/media management, production backups, schema migration process, ISR, cache invalidation, live-data integration, or independent security review. The login guard uses per-process memory and the socket address only; it is unsuitable behind a proxy or across multiple instances. Auth and content share one SQLite database for atomic authorization, but the local data store and audit trail are not production-hardened. Existing CMS user/session identities, HTML snapshots, and content remain outside this copy. Do not use it for clinical data or expose it publicly.
