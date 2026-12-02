@@ -10,6 +10,7 @@ export function toPublishedArticle(published) {
   return {
     locale: published.locale,
     title: published.content.title,
+    hero: published.content.hero ? { ...published.content.hero } : undefined,
     author: published.content.metadata?.author,
     // Free-text reviewer metadata is not proof of the authorized reviewer.
     description: published.content.metadata?.seoDescription,

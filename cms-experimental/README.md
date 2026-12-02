@@ -13,6 +13,7 @@ npm install
 npm test
 npm run test:render
 npm run test:media
+npm run test:media-http
 npm run build:preview
 npm run test:local-http
 ```
@@ -43,6 +44,6 @@ The address is `https://127.0.0.1:43197/editor/login`. A browser will warn about
 
 ## Important gaps
 
-The experimental media module validates PNG, JPEG, WebP and AVIF by decoding and re-encoding to WebP, and checks editor authorization and content integrity; it has no HTTP endpoint, public serving, lifecycle management, media backups, decoder process isolation or independent security review. A process crash may leave an unreferenced file. Never serve the private media directory directly.
+The experimental media module validates PNG, JPEG, WebP and AVIF by decoding and re-encoding to WebP, and checks editor authorization and content integrity; it includes a separate loopback-only HTTP upload handler but is not wired to the editor; it has no public serving, lifecycle management, media backups, decoder process isolation or independent security review. A process crash may leave an unreferenced file. Never serve the private media directory directly. HTTP tests use pinned local TLS and synthetic data. Restorable backups require a write barrier and a consistent snapshot of both database and media files with digest checks. Decoder isolation is required before any public use.
 
 There is no verified real-site migration or design parity, CMS hosting, SSO or MFA, trusted team provisioning, production recovery process, secure out-of-band password delivery, forced password rotation, upload/media management, production backups, schema migration process, ISR, cache invalidation, live-data integration, or independent security review. The login guard uses per-process memory and the socket address only; it is unsuitable behind a proxy or across multiple instances. Auth and content share one SQLite database for atomic authorization, but the local data store and audit trail are not production-hardened. Existing CMS user/session identities, HTML snapshots, and content remain outside this copy. Do not use it for clinical data or expose it publicly.

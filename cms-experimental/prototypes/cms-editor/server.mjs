@@ -123,7 +123,8 @@ export async function createLocalEditor({ key, cert, dbPath, bootstrapAdmin, por
           let blockEditor, action;
           try { blockEditor=renderBlockFields(c.blocks,locale); action='/editor/save-blocks'; }
           catch { blockEditor=`<p>This draft contains content the simple editor cannot represent. Use JSON to preserve it.</p><label>Blocks JSON <textarea name="blocks" rows="18" cols="80">${esc(JSON.stringify(c.blocks,null,2))}</textarea></label>`; action='/editor/save'; }
-          write=`<h2>Edit draft</h2><form method="post" action="${action}">${common}<input type="hidden" name="expectedRevision" value="${rev ?? 'none'}"><label>Title <input name="title" value="${esc(c.title)}" required></label><label>Summary <textarea name="summary">${esc(c.summary)}</textarea></label>${blockEditor}<label>Optional metadata JSON <textarea name="metadata" rows="5" cols="80">${esc(c.metadata ? JSON.stringify(c.metadata,null,2) : "")}</textarea></label><button>Save new revision</button></form>`;
+          const heroNotice=c.hero?'<p>The current hero image is retained when saving. This editor cannot change or remove it.</p>':'';
+          write=`<h2>Edit draft</h2>${heroNotice}<form method="post" action="${action}">${common}<input type="hidden" name="expectedRevision" value="${rev ?? 'none'}"><label>Title <input name="title" value="${esc(c.title)}" required></label><label>Summary <textarea name="summary">${esc(c.summary)}</textarea></label>${blockEditor}<label>Optional metadata JSON <textarea name="metadata" rows="5" cols="80">${esc(c.metadata ? JSON.stringify(c.metadata,null,2) : "")}</textarea></label><button>Save new revision</button></form>`;
         }
         const current=rev?`<input type="hidden" name="revision" value="${rev}">`:'';
         const approve=rev&&session.roles.includes('reviewer')?`<form method="post" action="/editor/approve">${common}${current}<button>Approve this revision</button></form>`:'';
@@ -178,12 +179,16 @@ export async function createLocalEditor({ key, cert, dbPath, bootstrapAdmin, por
         if((draft?.revision ?? null)!==expectedRevision) return reply(res,409,'Conflict. Reload and check the current state before retrying.');
         try { renderBlockFields(draft?.content.blocks ?? [],data.locale); } catch { return reply(res,409,'This draft requires the JSON editor. Reload before saving.'); }
         const blockFields=Object.fromEntries(Object.entries(data).filter(([key])=>key==='block_count' || key.startsWith('block_')));
-        let content;try { content={title:data.title,summary:data.summary,blocks:parseBlockFields(blockFields)}; if(data.metadata.trim())content.metadata=JSON.parse(data.metadata); } catch { return reply(res,400,'Invalid block fields'); }
+        let content;try { content={title:data.title,summary:data.summary,blocks:parseBlockFields(blockFields)}; if(data.metadata.trim())content.metadata=JSON.parse(data.metadata); if(draft?.content.hero)content.hero=draft.content.hero; } catch { return reply(res,400,'Invalid block fields'); }
         await service.saveDraft(ctx,{slug:data.slug,locale:data.locale,content,expectedRevision});
       } else if(url.pathname==='/editor/save') {
         if(!exact(data,['csrf','slug','locale','expectedRevision','title','summary','blocks','metadata'])) return reply(res,400,'Bad request');
-        let content;try{content={title:data.title,summary:data.summary,blocks:JSON.parse(data.blocks)};if(data.metadata.trim())content.metadata=JSON.parse(data.metadata);}catch{return reply(res,400,'Invalid JSON');}
-        await service.saveDraft(ctx,{slug:data.slug,locale:data.locale,content,expectedRevision:expected(data.expectedRevision)});
+        const expectedRevision=expected(data.expectedRevision);
+        let draft; try { draft=await service.getDraft({token},{slug:data.slug,locale:data.locale}); }
+        catch { return reply(res,404,'Not found'); }
+        if((draft?.revision ?? null)!==expectedRevision) return reply(res,409,'Conflict. Reload and check the current state before retrying.');
+        let content;try{content={title:data.title,summary:data.summary,blocks:JSON.parse(data.blocks)};if(data.metadata.trim())content.metadata=JSON.parse(data.metadata);if(draft?.content.hero)content.hero=draft.content.hero;}catch{return reply(res,400,'Invalid JSON');}
+        await service.saveDraft(ctx,{slug:data.slug,locale:data.locale,content,expectedRevision});
       } else if(url.pathname==='/editor/approve' || url.pathname==='/editor/publish') {
         if(!exact(data,['csrf','slug','locale','revision'])) return reply(res,400,'Bad request');
         const input={slug:data.slug,locale:data.locale,revision:integer(data.revision)};

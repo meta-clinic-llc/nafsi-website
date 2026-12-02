@@ -140,3 +140,22 @@ test('unsafe link and image URLs and unexpected rich fields are rejected',t=>{
   assert.throws(()=>save([{type:'paragraph',parts:[{type:'link',text:'bad',href:'/ok',onClick:'evil'}]}]),err('INVALID'));
   assert.equal(store.getDraft({slug:'url-test',locale:'en'}),null);
 });
+
+test('hero is validated, persisted separately, and any change requires independent reapproval',t=>{
+  const {store,path}=setup(t);
+  store.createDocument({slug:'hero',type:'article',medical:true});
+  const hero={src:'/wp-content/uploads/test.jpg',alt:'Alt <text>',width:640,height:480};
+  const content={...sample('Hero story'),hero};
+  store.saveDraft({slug:'hero',locale:'en',editor:'editor',content,expectedRevision:null});
+  store.approve({slug:'hero',locale:'en',revision:1,reviewer:'reviewer'});
+  store.publish({slug:'hero',locale:'en',revision:1,publisher:'publisher'});
+  const reopened=new ContentStore(path);
+  assert.deepEqual(reopened.getPublished({slug:'hero',locale:'en'}).content.hero,hero);reopened.close();
+  store.saveDraft({slug:'hero',locale:'en',editor:'editor',content:{...content,hero:{...hero,alt:'Changed'}},expectedRevision:1});
+  assert.throws(()=>store.publish({slug:'hero',locale:'en',revision:2,publisher:'publisher'}),err('FORBIDDEN'));
+  assert.equal(store.getPublished({slug:'hero',locale:'en'}).content.hero.alt,'Alt <text>');
+  for(const bad of [{...hero,src:'//evil.example/x'}, {...hero,src:'javascript:alert(1)'},{...hero,width:0},{...hero,height:10001},{...hero,alt:''},{...hero,onerror:'evil'}]) {
+    assert.throws(()=>store.saveDraft({slug:'hero',locale:'ar',editor:'editor',content:{...sample(),hero:bad},expectedRevision:null}),err('INVALID'));
+  }
+  assert.equal(store.getDraft({slug:'hero',locale:'ar'}),null);
+});

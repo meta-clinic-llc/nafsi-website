@@ -63,7 +63,7 @@ def extract(locale,capture,page_path,origin,assets):
  body=bodies[0];siblings=body.parent
  titles=[n for n in walk(siblings) if n.tag=='h1']; images=[n for n in walk(siblings) if n.tag=='img']
  if len(titles)!=1 or len(images)!=1:raise ValueError('Unexpected hero or title count')
- hero=images[0];image={'type':'image','src':image_path(hero.attrs.get('src',''),origin,assets),'alt':hero.attrs.get('alt',''),'width':int(hero.attrs['width']),'height':int(hero.attrs['height'])}
+ hero=images[0];image={'src':image_path(hero.attrs.get('src',''),origin,assets),'alt':hero.attrs.get('alt',''),'width':int(hero.attrs['width']),'height':int(hero.attrs['height'])}
  blocks=[];warnings=[];unsupported=[]
  for c in body.children:
   if isinstance(c,str):
@@ -87,10 +87,10 @@ def extract(locale,capture,page_path,origin,assets):
     blocks.append({'type':'list','items':[text(n) for n in items]})
    else:raise ValueError('Unsupported body element '+c.tag)
   except ValueError as exc:unsupported.append({'tag':c.tag,'attributes':c.attrs,'reason':str(exc),'text':text(c)[:4000]})
- content={'title':text(titles[0]),'summary':'','blocks':[image]+blocks}
+ content={'title':text(titles[0]),'summary':'','blocks':blocks,'hero':image}
  return {'locale':locale,'source':{'page_path':page_path,'capture_sha256':hashlib.sha256(data).hexdigest()},'content':content,
   'content_sha256':hashlib.sha256(json.dumps(content,ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),
-  'warnings':warnings+['Hero is a body image; original appears before title. Review placement.','Responsive image variants are not represented.','Author, reviewer and SEO description require review.'],'unsupported':unsupported}
+  'warnings':warnings+['Responsive image variants are not represented.','Author, reviewer and SEO description require review.'],'unsupported':unsupported}
 def main():
  p=argparse.ArgumentParser();p.add_argument('--en',required=True);p.add_argument('--ar',required=True);p.add_argument('--en-path',required=True);p.add_argument('--ar-path',required=True);p.add_argument('--origin',required=True);p.add_argument('--assets',required=True);p.add_argument('--slug',required=True);p.add_argument('--out',required=True);a=p.parse_args()
  if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',a.slug) or len(a.slug)>150:raise ValueError('Invalid slug')

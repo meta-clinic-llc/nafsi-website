@@ -30,9 +30,9 @@ test('fictional bilingual capture creates only unpublished drafts with provenanc
   assert.equal(store.db.prepare('SELECT capture_sha256 FROM import_provenance WHERE locale=?').get(e.locale).capture_sha256,e.source.capture_sha256);
  }
  const en=store.getDraft({slug:'fictional',locale:'en'}).content;
- assert.equal(en.blocks[0].src,'/wp-content/uploads/fictional.jpg');
- assert.equal(en.blocks[1].parts[1].href,'/local/');
- assert.equal(en.blocks[3].type,'heading');assert.equal(en.blocks[4].type,'list');
+ assert.equal(en.hero.src,'/wp-content/uploads/fictional.jpg');
+ assert.equal(en.blocks[0].parts[1].href,'/local/');
+ assert.equal(en.blocks[2].type,'heading');assert.equal(en.blocks[3].type,'list');
  assert.equal(store.db.prepare('SELECT count(*) n FROM approvals').get().n,0);assert.equal(store.db.prepare('SELECT count(*) n FROM publications').get().n,0);store.close();
  const bytes=readFileSync(x.db);p=x.importDraft();assert.notEqual(p.status,0);assert.deepEqual(readFileSync(x.db),bytes);
 });

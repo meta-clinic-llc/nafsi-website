@@ -40,7 +40,7 @@ const richStore = new ContentStore(join(richDir, 'cms.sqlite'));
 try {
   richStore.createDocument({slug:'rich-example',type:'article',medical:true});
   richStore.saveDraft({slug:'rich-example',locale:'en',editor:'editor',expectedRevision:null,content:{
-    title:'A <safe> title',summary:'',metadata:{author:'Author <A>',reviewer:'Reviewer <R>',seoDescription:'Accurate description'},
+    title:'A <safe> title',summary:'',hero:{src:'/wp-content/uploads/hero.png',alt:'Hero <safe>',width:1000,height:800},metadata:{author:'Author <A>',reviewer:'Reviewer <R>',seoDescription:'Accurate description'},
     blocks:[{type:'paragraph',parts:['Literal <script>',{type:'link',text:'Click <here>',href:'https://example.com/?a=1&b=2'},{type:'strong',text:'<bold>'}]},
       {type:'image',src:'/wp-content/uploads/test.png',alt:'Alt <safe>',width:800,height:600,caption:'Caption <safe>'}]
   }});
@@ -49,6 +49,9 @@ try {
   const article=toPublishedArticle(richStore.getPublished({slug:'rich-example',locale:'en'}));
   assert.equal(article.description,'Accurate description');
   const html=renderToStaticMarkup(React.createElement(Article,{article}));
+  assert.ok(html.includes('class="nafsi-article__hero"'));
+  assert.ok(html.includes('alt="Hero &lt;safe&gt;"'));
+  assert.ok(html.indexOf('class="nafsi-article__hero"') < html.indexOf('<h1>'));
   assert.ok(html.includes('Author &lt;A&gt;'));
   assert.ok(!Object.hasOwn(article,'reviewer'));
   assert.ok(!html.includes('Reviewer &lt;R&gt;'));

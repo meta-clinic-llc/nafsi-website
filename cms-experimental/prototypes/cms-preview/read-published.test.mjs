@@ -19,11 +19,13 @@ test('missing and draft content return null while unavailable/corrupt stores fai
  const path=join(dir,'cms.sqlite');const db=new ContentStore(path);t.after(()=>db.close());process.env.CMS_PREVIEW_DB=path;
  assert.equal(readPublished('en','missing'),null);
  db.createDocument({slug:'example',type:'article',medical:true});
- db.saveDraft({slug:'example',locale:'en',editor:'author',expectedRevision:null,content:{title:'Title',summary:'',blocks:[]}});
+ const hero={src:'/wp-content/uploads/fictional.jpg',alt:'Fictional hero',width:640,height:480};
+ db.saveDraft({slug:'example',locale:'en',editor:'author',expectedRevision:null,content:{title:'Title',summary:'',blocks:[],hero}});
  assert.equal(readPublished('en','example'),null);
  db.approve({slug:'example',locale:'en',revision:1,reviewer:'reviewer'});
  db.publish({slug:'example',locale:'en',revision:1,publisher:'publisher'});
  assert.equal(readPublished('en','example').content.title,'Title');
+ assert.deepEqual(readPublished('en','example').content.hero,hero);
  db.unpublish({slug:'example',locale:'en',publisher:'publisher'});
  assert.equal(readPublished('en','example'),null);
 });

@@ -20,10 +20,12 @@ node prototypes/cms-migration/create-drafts.mjs --drafts-only \
 
 `create-drafts.mjs` requires `--drafts-only`, rechecks both captures and content hashes and refuses unsupported markup. It creates a new database exclusively with owner-only permissions, writes two draft revisions and provenance, and verifies zero approvals/publications. It never edits a pre-existing database; operate only in private disposable directories. A new SQLite file is an isolated prototype, not an account-authenticated CMS or a deployable migration. Importing into a real application requires a separate, reviewed workflow with identity, authorization, rollback, audit, backups and independent approval.
 
-The content model has no hero-before-title field; the hero is represented as the first body image, and responsive variants are not migrated. Source bold paragraphs remain bold rather than being invented as semantic headings. Missing author, reviewer, sources, metadata, alternate routes and other elements are not invented. Each article still requires human verification against the original capture, clinical review when applicable, and visual and functional testing. No screenshot parity, production readiness or launch approval is implied.
+The content model stores the hero separately and the local article template renders it before the title; responsive variants are not migrated and visual parity is unverified. Source bold paragraphs remain bold rather than being invented as semantic headings. Missing author, reviewer, sources, metadata, alternate routes and other elements are not invented. Each article still requires human verification against the original capture, clinical review when applicable, and visual and functional testing. No screenshot parity, production readiness or launch approval is implied.
 
 Run entirely fictional unit fixtures (temporary files are cleaned up):
 
 ```sh
 node --test prototypes/cms-migration/migration.test.mjs
 ```
+
+The local editor preserves an existing hero when either form saves a draft and rejects client-supplied hero fields; it cannot add, replace or remove the hero through its current UI. Changes to a hero still create a revision that needs independent approval. The fictional HTTPS integration test covers preservation and revision conflicts.

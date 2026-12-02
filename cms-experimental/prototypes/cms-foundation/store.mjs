@@ -49,7 +49,7 @@ function safeLink(value) {
   return parsed.href;
 }
 function contentValue(content) {
-  exactKeys(content, ['title', 'summary', 'blocks'], ['metadata']);
+  exactKeys(content, ['title', 'summary', 'blocks'], ['metadata', 'hero']);
   text(content.title, 200, 'title');
   text(content.summary, 320, 'summary', true);
   let metadata;
@@ -106,6 +106,12 @@ function contentValue(content) {
   });
   const canonical = { title: content.title, summary: content.summary, blocks };
   if (metadata) canonical.metadata = metadata;
+  if (Object.hasOwn(content, 'hero')) {
+    exactKeys(content.hero, ['src', 'alt', 'width', 'height']);
+    const hero = { src:safeLocalPath(content.hero.src, 'hero source'), alt:text(content.hero.alt, 500, 'hero alt'), width:content.hero.width, height:content.hero.height };
+    if (![hero.width, hero.height].every(value => Number.isInteger(value) && value >= 1 && value <= 10000)) fail('INVALID', 'Invalid hero dimensions');
+    canonical.hero = hero;
+  }
   const json = JSON.stringify(canonical);
   if (Buffer.byteLength(json, 'utf8') > 256 * 1024) fail('INVALID', 'Content is too large');
   return json;
