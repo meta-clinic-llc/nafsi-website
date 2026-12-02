@@ -1,0 +1,1 @@
+{"name":"nafsi-cms-preview-only","private":true,"version":"0.0.1","scripts":{"build":"next build","start":"next start --hostname 127.0.0.1 --port 3139"},"dependencies":{"next":"16.4.6","react":"19.3.0","react-dom":"19.3.0"}}

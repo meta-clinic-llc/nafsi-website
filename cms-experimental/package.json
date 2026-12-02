@@ -1,0 +1,19 @@
+{
+  "name": "cms-prototypes-local-only",
+  "private": true,
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "scripts": {
+    "test": "node --test prototypes/cms-foundation/*.test.mjs prototypes/cms-auth/*.test.mjs prototypes/cms-editor/blocks-ui.test.mjs prototypes/cms-preview/read-published.test.mjs",
+    "test:render": "node prototypes/cms-template/store-integration.test.mjs",
+    "build:preview": "npm --prefix prototypes/cms-preview run build -- --webpack",
+    "test:local-http": "node prototypes/cms-editor/test.mjs && node prototypes/cms-editor/password-ui.test.mjs && node prototypes/cms-editor/login-guard-ui.test.mjs && node prototypes/cms-editor/blocks-ui-integration.test.mjs && node prototypes/cms-editor/cli.test.mjs && node prototypes/cms-editor/integrated-preview.test.mjs && node prototypes/cms-preview/http-errors.test.mjs"
+  }
+}

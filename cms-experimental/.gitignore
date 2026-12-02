@@ -1,0 +1,12 @@
+node_modules/
+.next/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+*.crt
+.env
+.env.*
+.DS_Store

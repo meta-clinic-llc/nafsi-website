@@ -1,0 +1,53 @@
+import { tmpdir } from 'node:os';
+import assert from 'node:assert/strict';
+import { mkdtemp, readFile, rm, open } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import { join } from 'node:path';
+import https from 'node:https';
+import { createLocalEditor } from './server.mjs';
+const dir=await mkdtemp(join(tmpdir(),'nafsi-password-ui-'));let app;
+try {
+ const dbPath=join(dir,'test.sqlite'),keyPath=join(dir,'key.pem'),certPath=join(dir,'cert.pem'),port=43209,origin=`https://127.0.0.1:${port}`;
+ execFileSync('openssl',['req','-x509','-newkey','rsa:2048','-nodes','-sha256','-days','1','-subj','/CN=127.0.0.1','-addext','subjectAltName=IP:127.0.0.1','-keyout',keyPath,'-out',certPath],{stdio:'ignore'});
+ const file=await open(dbPath,'wx',0o600);await file.close();const key=await readFile(keyPath),cert=await readFile(certPath);
+ app=await createLocalEditor({key,cert,dbPath,bootstrapAdmin:{username:'admin',password:'fictional-admin-old-password'},port});
+ await new Promise((resolve,reject)=>app.server.once('error',reject).listen(port,'127.0.0.1',resolve));
+ function request(path,{method='GET',data,jar={},requestOrigin=origin}={}) {const body=data?new URLSearchParams(data).toString():'';return new Promise((resolve,reject)=>{const req=https.request({hostname:'127.0.0.1',port,path,method,agent:false,ca:cert,headers:{...(Object.keys(jar).length?{Cookie:Object.entries(jar).map(([k,v])=>`${k}=${v}`).join('; ')}:{}),...(method==='POST'?{Origin:requestOrigin,'Content-Type':'application/x-www-form-urlencoded','Content-Length':Buffer.byteLength(body)}:{})}},res=>{let html='';res.setEncoding('utf8');res.on('data',v=>html+=v);res.on('end',()=>resolve({status:res.statusCode,headers:res.headers,html}));});req.on('error',reject);req.end(body);});}
+ const post=(path,data,jar,requestOrigin)=>request(path,{method:'POST',data,jar,requestOrigin});
+ async function login(username,password){const r=await post('/editor/login',{username,password},{});assert.equal(r.status,303);const jar={};for(const v of r.headers['set-cookie']){const [pair]=v.split(';'),i=pair.indexOf('=');jar[pair.slice(0,i)]=pair.slice(i+1);}return jar;}
+ const csrf=jar=>jar['__Host-nafsi-cms-csrf'];
+ const admin=await login('admin','fictional-admin-old-password');
+ for(const name of ['editor','reviewer']) assert.equal((await post('/editor/accounts/create',{csrf:csrf(admin),username:name,password:`fictional-${name}-old-password`,roles:name},admin)).status,303);
+ const editor=await login('editor','fictional-editor-old-password');const editor2=await login('editor','fictional-editor-old-password');
+ assert.equal((await request('/editor/password',{jar:editor})).status,200);
+ let data={csrf:csrf(editor),currentPassword:'wrong',newPassword:'fictional-editor-new-password'};
+ assert.equal((await post('/editor/password',data,editor)).status,403);
+ data={...data,currentPassword:'fictional-editor-old-password',newPassword:'short'};assert.equal((await post('/editor/password',data,editor)).status,403);
+ data={...data,newPassword:'fictional-editor-new-password'};
+ assert.equal((await post('/editor/password',{...data,csrf:'wrong'},editor)).status,403);
+ assert.equal((await post('/editor/password',data,editor,'https://evil.example')).status,403);
+ let result=await post('/editor/password',data,editor);assert.equal(result.status,303);assert.equal(result.headers.location,'/editor/login');assert.ok(result.headers['set-cookie'].every(s=>s.includes('Max-Age=0')));
+ assert.equal((await request('/editor',{jar:editor})).status,401);assert.equal((await request('/editor',{jar:editor2})).status,401);
+ assert.equal((await post('/editor/login',{username:'editor',password:'fictional-editor-old-password'},{})).status,401);
+ const updatedEditor=await login('editor','fictional-editor-new-password');
+ const reset={csrf:csrf(admin),username:'reviewer',currentPassword:'fictional-admin-old-password',newPassword:'fictional-reviewer-reset-password'};
+ assert.equal((await post('/editor/accounts/reset',{...reset,csrf:csrf(updatedEditor)},updatedEditor)).status,403);
+ assert.equal((await post('/editor/accounts/reset',{...reset,currentPassword:'wrong'},admin)).status,403);
+ assert.equal((await post('/editor/accounts/reset',{...reset,csrf:'wrong'},admin)).status,403);
+ assert.equal((await post('/editor/accounts/reset',reset,admin,'https://evil.example')).status,403);
+ const reviewer=await login('reviewer','fictional-reviewer-old-password');
+ assert.equal((await post('/editor/accounts/enabled',{csrf:csrf(admin),username:'reviewer',enabled:'false'},admin)).status,303);
+ const disabled=await post('/editor/accounts/reset',reset,admin),missing=await post('/editor/accounts/reset',{...reset,username:'missing'},admin);
+ assert.equal(disabled.status,403);assert.equal(missing.status,403);assert.equal(disabled.html,missing.html);
+ assert.equal((await post('/editor/accounts/enabled',{csrf:csrf(admin),username:'reviewer',enabled:'true'},admin)).status,303);
+ const reviewer2=await login('reviewer','fictional-reviewer-old-password');
+ result=await post('/editor/accounts/reset',reset,admin);assert.equal(result.status,303);assert.ok(!result.html.includes(reset.newPassword));
+ assert.equal((await request('/editor',{jar:reviewer})).status,401);assert.equal((await request('/editor',{jar:reviewer2})).status,401);
+ assert.equal((await post('/editor/login',{username:'reviewer',password:'fictional-reviewer-old-password'},{})).status,401);
+ await login('reviewer','fictional-reviewer-reset-password');
+ result=await post('/editor/accounts/reset',{csrf:csrf(admin),username:'admin',currentPassword:'fictional-admin-old-password',newPassword:'fictional-admin-new-password'},admin);
+ assert.equal(result.status,303);assert.equal(result.headers.location,'/editor/login');assert.ok(result.headers['set-cookie'].every(s=>s.includes('Max-Age=0')));
+ assert.equal((await request('/editor',{jar:admin})).status,401);
+ const db=await readFile(dbPath);for(const secret of ['fictional-admin-old-password','fictional-editor-new-password','fictional-reviewer-reset-password'])assert.equal(db.includes(Buffer.from(secret)),false);
+ console.log('PASS: local HTTPS self-change and admin reset, current-password reauthentication, generic errors, CSRF/origin, disabled targets and session revocation');
+} finally {if(app){await new Promise(resolve=>app.server.close(resolve));app.closeStore();}await rm(dir,{recursive:true,force:true});}

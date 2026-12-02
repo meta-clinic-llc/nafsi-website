@@ -1,0 +1,52 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createAuth, MemoryAuthStore } from './auth.mjs';
+import { createCmsService } from './service.mjs';
+import { ContentStore } from '../cms-foundation/store.mjs';
+
+test('server service binds roles and identities; approvals apply only to exact language and revision', async t => {
+  const store = new ContentStore(':memory:'); t.after(() => store.close());
+  const auth = createAuth({ store: new MemoryAuthStore(), origin: 'https://audit.example' });
+  const password = 'example password only in tests';
+  for (const role of ['editor', 'reviewer', 'publisher']) await auth.createUser(role, password, [role]);
+  const sessions = {};
+  for (const role of ['editor', 'reviewer', 'publisher']) {
+    const login = await auth.login(role, password);
+    sessions[role] = { token: login.token, csrf: login.csrf, requestOrigin: 'https://audit.example' };
+  }
+  await auth.createUser('dualrole', password, ['editor', 'reviewer']);
+  const dualLogin = await auth.login('dualrole', password);
+  const dual = { token: dualLogin.token, csrf: dualLogin.csrf, requestOrigin: 'https://audit.example' };
+  const cms = createCmsService({ auth, store });
+  const content = { title: 'A sample', summary: '', blocks: [{ type: 'paragraph', text: 'Initial text' }] };
+  const edit = sessions.editor, review = sessions.reviewer, publish = sessions.publisher;
+  await assert.rejects(cms.createDocument(edit, { slug: 'sample', type: 'article', medical: false }), /Invalid request/);
+  await cms.createDocument(edit, { slug: 'sample', type: 'article' });
+  await cms.createDocument(dual, { slug: 'self-review', type: 'page' });
+  await cms.saveDraft(dual, { slug: 'self-review', locale: 'en', content: { title: 'Draft', summary: '', blocks: [] }, expectedRevision: null });
+  await assert.rejects(cms.approve(dual, { slug: 'self-review', locale: 'en', revision: 1 }), /Editor cannot review/);
+  await assert.rejects(cms.saveDraft(edit, { slug: 'sample', locale: 'en', content, expectedRevision: null, editor: 'reviewer' }), /Invalid request/);
+  await assert.rejects(cms.saveDraft(edit, { slug: 'sample', locale: 'en', content: { ...content, approval: { reviewer: 'reviewer' } }, expectedRevision: null }), /Unexpected or missing field/);
+  await cms.saveDraft(edit, { slug: 'sample', locale: 'en', content, expectedRevision: null });
+  await cms.saveDraft(edit, { slug: 'sample', locale: 'ar', content, expectedRevision: null });
+  assert.equal(cms.getPublished({ slug: 'sample', locale: 'en' }), null);
+  await assert.rejects(cms.getDraft({ token: 'bogus' }, { slug: 'sample', locale: 'en' }), /Forbidden/);
+  assert.equal((await cms.getDraft({ token: review.token }, { slug: 'sample', locale: 'en' })).editor, 'editor');
+  await assert.rejects(cms.approve(edit, { slug: 'sample', locale: 'en', revision: 1 }), /Forbidden/);
+  await assert.rejects(cms.publish(edit, { slug: 'sample', locale: 'en', revision: 1 }), /Forbidden/);
+  await assert.rejects(cms.approve(review, { slug: 'sample', locale: 'en', revision: 1, reviewer: 'somebody' }), /Invalid request/);
+  await assert.rejects(cms.approve({ ...review, csrf: edit.csrf }, { slug: 'sample', locale: 'en', revision: 1 }), /Forbidden/);
+  await assert.rejects(cms.publish(publish, { slug: 'sample', locale: 'en', revision: 1 }), /Medical content requires independent approval/);
+  await cms.approve(review, { slug: 'sample', locale: 'en', revision: 1 });
+  await assert.rejects(cms.publish(publish, { slug: 'sample', locale: 'ar', revision: 1 }), /Medical content requires independent approval/);
+  await cms.publish(publish, { slug: 'sample', locale: 'en', revision: 1 });
+  assert.equal(cms.getPublished({ slug: 'sample', locale: 'en' }).revision, 1);
+  assert.equal(cms.getPublished({ slug: 'sample', locale: 'ar' }), null);
+  await cms.saveDraft(edit, { slug: 'sample', locale: 'en', content: { ...content, title: 'Updated' }, expectedRevision: 1 });
+  await assert.rejects(cms.publish(publish, { slug: 'sample', locale: 'en', revision: 2 }), /Medical content requires independent approval/);
+  await assert.rejects(cms.approve(review, { slug: 'sample', locale: 'en', revision: 1 }), /Only the latest draft/);
+  assert.equal(cms.getPublished({ slug: 'sample', locale: 'en' }).content.title, 'A sample');
+  await cms.approve(review, { slug: 'sample', locale: 'en', revision: 2 });
+  await cms.publish(publish, { slug: 'sample', locale: 'en', revision: 2 });
+  assert.equal(cms.getPublished({ slug: 'sample', locale: 'en' }).content.title, 'Updated');
+});

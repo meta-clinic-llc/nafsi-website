@@ -1,0 +1,41 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {SqliteAuthStore} from './sqlite-store.mjs';
+import {createAuth} from './auth.mjs';
+
+test('expiry cleanup is bounded, persisted, indexed, and never removes unexpired sessions',async t=>{
+  const dir=mkdtempSync(join(tmpdir(),'nafsi-prune-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const db=join(dir,'state.sqlite');let store=new SqliteAuthStore(db);
+  const auth=createAuth({store,origin:'https://audit.example'});
+  await auth.createUser('admin','fictional test password',['admin']);
+  for(let i=0;i<5;i++) await auth.login('admin','fictional test password');
+  const rows=store.db.prepare('SELECT token_hash FROM auth_sessions ORDER BY token_hash').all();
+  for(const r of rows.slice(0,3))store.db.prepare('UPDATE auth_sessions SET expires=? WHERE token_hash=?').run(100,r.token_hash);
+  assert.equal(store.pruneExpiredSessions({now:100,limit:2}),2);
+  assert.equal(store.db.prepare('SELECT count(*) n FROM auth_sessions WHERE expires=100').get().n,1);
+  assert.equal(store.db.prepare('SELECT count(*) n FROM auth_sessions WHERE expires>100').get().n,2);
+  assert.throws(()=>store.pruneExpiredSessions({now:100,limit:0}),/Invalid/);
+  assert.throws(()=>store.pruneExpiredSessions({now:100,limit:1001}),/Invalid/);
+  const plan=store.db.prepare('EXPLAIN QUERY PLAN SELECT token_hash FROM auth_sessions WHERE expires<=? ORDER BY expires,token_hash LIMIT ?').all(100,2);
+  assert.ok(plan.some(row=>row.detail.includes('auth_sessions_expiry_idx')));
+  store.close();store=new SqliteAuthStore(db);
+  assert.equal(store.pruneExpiredSessions({now:100,limit:10}),1);
+  assert.equal(store.db.prepare('SELECT count(*) n FROM auth_sessions').get().n,2);
+  store.close();
+});
+test('cleanup lifecycle performs bounded startup sweep and stops safely',async t=>{
+  const dir=mkdtempSync(join(tmpdir(),'nafsi-prune-timer-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const store=new SqliteAuthStore(join(dir,'state.sqlite'));
+  const auth=createAuth({store,origin:'https://audit.example'});await auth.createUser('admin','fictional test password',['admin']);
+  await auth.login('admin','fictional test password');await auth.login('admin','fictional test password');
+  store.db.exec('UPDATE auth_sessions SET expires=1');
+  store.startSessionCleanup({intervalMs:1000,limit:1});
+  assert.equal(store.db.prepare('SELECT count(*) n FROM auth_sessions').get().n,1);
+  assert.throws(()=>store.startSessionCleanup({intervalMs:1000}),/already started/);
+  await new Promise(resolve=>setTimeout(resolve,1100));
+  assert.equal(store.db.prepare('SELECT count(*) n FROM auth_sessions').get().n,0);
+  store.stopSessionCleanup();store.close();
+});

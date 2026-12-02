@@ -1,0 +1,25 @@
+.nafsi-article { color: #222; font-family: 'Readex Pro', sans-serif; }
+.nafsi-article__body { max-width: 1536px; margin: auto; padding: 10px 64px 64px; }
+.nafsi-article__nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.nafsi-article__nav a, .article-share__button { font: inherit; color: #222; text-decoration: none; }
+.article-share__button { background: none; border: 0; cursor: pointer; padding: 8px; }
+.article-share__status { display: block; font-size: 12px; }
+.nafsi-article__hero { display: block; width: 100%; height: auto; border-radius: 24px; }
+.nafsi-article__body h1 { font-size: 34px; line-height: 1.3; font-weight: 400; margin: 24px 0; }
+.nafsi-article__content { color: #4d4d4d; font-size: 20px; font-weight: 300; line-height: 1.6; }
+.nafsi-article__content p { margin: 0 0 1em; }
+.nafsi-article__content h2 { color: inherit; font-size: inherit; font-weight: 600; line-height: inherit; margin: 1em 0; }
+.nafsi-article__content img { max-width: 100%; height: auto; }
+.nafsi-article__content figure { margin: 1em 0; }
+.nafsi-article__byline, .nafsi-article__content figcaption { font-size: 14px; color: #4d4d4d; }
+.nafsi-article__recommendations { max-width: 1536px; margin: auto; padding: 60px 64px; text-align: center; }
+.nafsi-article__recommendations h2 { font-size: 48px; font-weight: 600; margin: 12px 0 36px; }
+.nafsi-article__tagline { color: #25a6aa; }
+.nafsi-article__cards { display: grid; grid-auto-columns: minmax(250px, 1fr); grid-auto-flow: column; gap: 32px; overflow-x: auto; text-align: start; scroll-snap-type: x mandatory; }
+.nafsi-article__card { scroll-snap-align: start; min-width: 0; }
+.nafsi-article__card a { color: inherit; text-decoration: none; }
+.nafsi-article__card img { width: 100%; height: auto; border-radius: 24px; }
+.nafsi-article__card h3 { font-size: 20px; font-weight: 400; }
+.nafsi-article__more { display: inline-block; margin-top: 32px; color: inherit; }
+@media (min-width: 768px) { .nafsi-article__cards { grid-auto-columns: calc((100% - 64px) / 3); } }
+@media (max-width: 767px) { .nafsi-article__body { padding: 16px; } .nafsi-article__body h1 { font-size: 24px; } .nafsi-article__recommendations { padding: 32px 16px; } .nafsi-article__recommendations h2 { font-size: 24px; } .nafsi-article__cards { grid-auto-columns: 100%; } }
