@@ -1,0 +1,37 @@
+services:
+  web:
+    image: ${NAFSI_NODE_IMAGE:?}
+    user: "1000:1000"
+    init: true
+    working_dir: /app
+    command: ["node", "node_modules/next/dist/bin/next", "start", "--hostname", "0.0.0.0", "--port", "3107"]
+    environment:
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+    ports:
+      - "127.0.0.1:3107:3107"
+    volumes:
+      - "${NAFSI_RELEASE_DIR:?}:/app:ro"
+      - "${NAFSI_STATE_DIR:?}:/app/.migration"
+      - "${NAFSI_CACHE_DIR:?}:/app/.next/cache"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 640m
+    cpus: 0.75
+    pids_limit: 128
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3107/',{signal:AbortSignal.timeout(5000)}).then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 20s
+      timeout: 6s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

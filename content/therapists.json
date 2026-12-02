@@ -1,0 +1,502 @@
+[
+  {
+    "id": "6ade6dcace2302c21fb79967",
+    "slug": "ayesha-abdulla",
+    "image": "/vendor/e3531f36cd6dd2a858b8.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Ayesha%20Abdulla%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Ayesha Abdulla",
+      "role": "Clinical Psychologist",
+      "experienceYears": 1,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "عائشة عبدالله",
+      "role": "معالجة نفسيه اكلينيكيه",
+      "experienceYears": 1,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6a686d90df2787af76ec31a9",
+    "slug": "ayesha-ali-aljaberi",
+    "image": "/vendor/c5d8ab22f8104a953559.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Ayesha%20Ali%20Aljaberi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Ayesha Ali Aljaberi",
+      "role": "Clinical Psychologist",
+      "experienceYears": 2,
+      "languages": "AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "عائشه علي الجابري",
+      "role": "اخصائية نفسية",
+      "experienceYears": 2,
+      "languages": "العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "665aeddc023d0b1a2f5bbcfd",
+    "slug": "dana-ihsan",
+    "image": "/vendor/511c5e164ee32df885de.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Dana%20Ihsan%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Dana Ihsan",
+      "role": "Senior Consultant Psychiatrist",
+      "experienceYears": 16,
+      "languages": "AR, EN",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "دانا إحسان",
+      "role": "استشاري أول",
+      "experienceYears": 16,
+      "languages": "العربية، الإنكليزية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6acdd5c680bd05527160fe3e",
+    "slug": "layth-sahib",
+    "image": "/vendor/9c427bc33d5b9bd4abff.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Dr%20Layth%20Sahib%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Dr Layth Sahib",
+      "role": "Consultant Psychiatrist",
+      "experienceYears": 25,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "د. ليث صاحب",
+      "role": "طبيب نفسي استشاري",
+      "experienceYears": 25,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6a35110ddf2787af76ec31a1",
+    "slug": "fatima-abu-haliqa",
+    "image": "/vendor/2c2cce0521ddacddc7cf.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Fatima%20Abu%20Haliqa%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Fatima Abu Haliqa",
+      "role": "Clinical Psychologist",
+      "experienceYears": 2,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "فاطمة أبو حليقة",
+      "role": "أخصائية علم نفس إكلينيكي",
+      "experienceYears": 2,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6640d952fb71e306c5c8489a",
+    "slug": "greta-lomurno",
+    "image": "/vendor/345ff88edec2eef9f7cb.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Greta%20Lomurno%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Greta Lomurno",
+      "role": "Clinical Psychologist",
+      "experienceYears": 15,
+      "languages": "IT, EN",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "غريتا لومورنو",
+      "role": "أخصائي نفسي إكلينيكي",
+      "experienceYears": 15,
+      "languages": "الإيطالية، الإنكليزية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "66fc02eeb5ed104fd0b915ea",
+    "slug": "haifa-bitar",
+    "image": "/vendor/3656fb40824244c62820.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Haifa%20Bitar%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Haifa Bitar",
+      "role": "Clinical Psychologist",
+      "experienceYears": 13,
+      "languages": "AR, EN, FR",
+      "rating": "4.9"
+    },
+    "ar": {
+      "name": "هيفاء بيطار",
+      "role": "أخصائية علم النفس",
+      "experienceYears": 13,
+      "languages": "العربية، الإنكليزية، الفرنسية",
+      "rating": "4.9"
+    }
+  },
+  {
+    "id": "6a9ee2c40e6d54331df3fb74",
+    "slug": "hanadi-alsallakh",
+    "image": "/vendor/35d680cd77614439a7d9.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Hanadi%20Alsallakh%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Hanadi Alsallakh",
+      "role": "Clinical Psychologist",
+      "experienceYears": 10,
+      "languages": "EN, AR",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "هنادي الصلاخ",
+      "role": "اخصائية علم نفس اكلينكي",
+      "experienceYears": 10,
+      "languages": "الإنكليزية، العربية",
+      "rating": "4.8"
+    }
+  },
+  {
+    "id": "665aeddc023d0b1a2f5bbd09",
+    "slug": "hanan-hussein-ahmed",
+    "image": "/vendor/0ce09bb12189d38ae00b.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Hanan%20Hussein%20Ahmed%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Hanan Hussein Ahmed",
+      "role": "Professor of Psychiatry",
+      "experienceYears": 21,
+      "languages": "AR, EN",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "حنان حسين أحمد",
+      "role": "أستاذ الطب النفسي",
+      "experienceYears": 21,
+      "languages": "العربية، الإنكليزية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "665aeddc023d0b1a2f5bbd02",
+    "slug": "kais-mahod",
+    "image": "/vendor/d5374b2a236d42107ff1.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Kais%20Mahod%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Kais Mahod",
+      "role": "Consultant Psychiatrist",
+      "experienceYears": 17,
+      "languages": "AR, EN",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "قيس ماهود",
+      "role": "استشاري",
+      "experienceYears": 17,
+      "languages": "العربية، الإنكليزية",
+      "rating": "4.8"
+    }
+  },
+  {
+    "id": "66fbe3e10f0b778fd045b13f",
+    "slug": "khaled-hassan",
+    "image": "/vendor/bd06ff230961c80dc84b.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Khaled%20Hassan%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Khaled Hassan",
+      "role": "Clinical Psychologist",
+      "experienceYears": 21,
+      "languages": "AR",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "خالد حسن",
+      "role": "أخصائي نفسي سريري",
+      "experienceYears": 21,
+      "languages": "العربية",
+      "rating": "4.8"
+    }
+  },
+  {
+    "id": "6a95645834183820c124d52a",
+    "slug": "lilian-banin",
+    "image": "/vendor/caf380aae0020bc2ce13.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Lilian%20Banin%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Lilian Banin",
+      "role": "Clinical Psychologist",
+      "experienceYears": 3,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "ليليان بنين",
+      "role": "اخصائية علم نفس اكلينكي",
+      "experienceYears": 3,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6a68785cdf2787af76ec31b0",
+    "slug": "mahra-alkaabi",
+    "image": "/vendor/49543b785309066634c0.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mahra%20Alkaabi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Mahra Alkaabi",
+      "role": "Clinical Psychologist",
+      "experienceYears": 2,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "مهره ابراهيم الكعبي",
+      "role": "اخصائية علم نفس اكلينكي",
+      "experienceYears": 2,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "68f22ca4aa2d1a24decb6e86",
+    "slug": "maya-zaghloul",
+    "image": "/vendor/956002b87d273fabbd2e.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Maya%20Zaghloul%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Maya Zaghloul",
+      "role": "Clinical Psychologist",
+      "experienceYears": 8,
+      "languages": "EN, AR, FR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "مايا زغلول",
+      "role": "أخصائية نفسية",
+      "experienceYears": 8,
+      "languages": "الإنكليزية، العربية، الفرنسية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "667eceb268ff905a4c7771ef",
+    "slug": "mazen-hamoudi",
+    "image": "/vendor/e60ac1fb5f00ad3b8808.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mazen%20Hamoudi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Mazen Hamoudi",
+      "role": "Consultant Psychiatrist & Head of Psychiatry",
+      "experienceYears": 21,
+      "languages": "AR, EN",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "مازن حمودي",
+      "role": "استشاري الطب النفسي ورئيس قسم الطب النفسي",
+      "experienceYears": 21,
+      "languages": "العربية، الإنكليزية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6afc88f071659ed2df5832e5",
+    "slug": "mohamad-alsaadi",
+    "image": "/vendor/b972f519d2abc6ff1e7a.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mohamad%20Alsaadi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Mohamad Alsaadi",
+      "role": "Clinical Psychologist",
+      "experienceYears": 2,
+      "languages": "EN, AR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "محمد السعدي",
+      "role": "أخصائي علم نفس سريري.",
+      "experienceYears": 2,
+      "languages": "الإنكليزية، العربية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6810897f24919d44a38cb112",
+    "slug": "mohammed-zoraykat",
+    "image": "/vendor/8a3d43499081b2eb2847.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mohammed%20Zoraykat%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Mohammed Zoraykat",
+      "role": "Clinical Psychologist",
+      "experienceYears": 18,
+      "languages": "AR",
+      "rating": "4.5"
+    },
+    "ar": {
+      "name": "محمد زريقات",
+      "role": "أخصائي نفسي إكلينيكي",
+      "experienceYears": 18,
+      "languages": "العربية",
+      "rating": "4.5"
+    }
+  },
+  {
+    "id": "69d666167e03b6ca49964035",
+    "slug": "muhammad-ali-ilyas",
+    "image": "/vendor/9216dcbceadb5ba7cca5.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Muhammad%20Ali%20Ilyas%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Muhammad Ali Ilyas",
+      "role": "Clinical Psychologist",
+      "experienceYears": 7,
+      "languages": "EN, UR, HI",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "محمد علي إلياس",
+      "role": "أخصائي نفسي إكلينيكي",
+      "experienceYears": 7,
+      "languages": "الإنكليزية، الأردية، الهندية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "6640d952fb71e306c5c848c4",
+    "slug": "nathalie-syriani",
+    "image": "/vendor/2f940d917f904b40830a.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Nathalie%20Syriani%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Nathalie Syriani",
+      "role": "Clinical Psychologist",
+      "experienceYears": 26,
+      "languages": "AR, EN, FR, IT",
+      "rating": "4.4"
+    },
+    "ar": {
+      "name": "ناتالي سيرياني",
+      "role": "أخصائية نفسية إكلينيكية",
+      "experienceYears": 26,
+      "languages": "العربية، الإنكليزية، الفرنسية، الإيطالية",
+      "rating": "4.4"
+    }
+  },
+  {
+    "id": "6640d952fb71e306c5c848ab",
+    "slug": "rita-zakhour",
+    "image": "/vendor/7d8a6fc8674cb89495c8.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Rita%20Zakhour%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Rita Zakhour",
+      "role": "Clinical Psychologist",
+      "experienceYears": 6,
+      "languages": "AR, EN, FR",
+      "rating": "4.5"
+    },
+    "ar": {
+      "name": "ريتا زاخور",
+      "role": "أخصائي نفسي إكلينيكي",
+      "experienceYears": 6,
+      "languages": "العربية، الإنكليزية، الفرنسية",
+      "rating": "4.5"
+    }
+  },
+  {
+    "id": "679b4475098ae627348bbeb8",
+    "slug": "rosine-jiguerian-moughalian",
+    "image": "/vendor/581fc215e297e434fc56.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Rosine%20Jiguerian%20Moughalian%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Rosine Jiguerian Moughalian",
+      "role": "Clinical Psychologist",
+      "experienceYears": 15,
+      "languages": "EN, AR, FR",
+      "rating": "5.0"
+    },
+    "ar": {
+      "name": "روزين جيجوريان موغاليان",
+      "role": "اخصائية نفسية اكلينيكية",
+      "experienceYears": 15,
+      "languages": "الإنكليزية، العربية، الفرنسية",
+      "rating": "5.0"
+    }
+  },
+  {
+    "id": "66bb07c2142bb97822d1e7ab",
+    "slug": "safa-abdul-javad",
+    "image": "/vendor/7e5408abd2ce1655fc6b.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Safa%20Abdul%20Javad%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Safa Abdul Javad",
+      "role": "Clinical Psychologist",
+      "experienceYears": 8,
+      "languages": "EN, HI",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "صفاء عبد الجواد",
+      "role": "أخصائية نفسية إكلينيكية",
+      "experienceYears": 8,
+      "languages": "الإنكليزية، الهندية",
+      "rating": "4.8"
+    }
+  },
+  {
+    "id": "6aec5319ce2302c21fb799bc",
+    "slug": "sarika-bapuji",
+    "image": "/vendor/ceb76f02333c90f511be.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Sarika%20Bapuji%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Sarika Bapuji",
+      "role": "Clinical Psychologist",
+      "experienceYears": 10,
+      "languages": "EN",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "ساريكا بابوجي",
+      "role": "أخصائية علم نفس",
+      "experienceYears": 10,
+      "languages": "الإنكليزية",
+      "rating": "4.8"
+    }
+  },
+  {
+    "id": "66bb07c2142bb97822d1e7b4",
+    "slug": "wafa-farid",
+    "image": "/vendor/f998354f8ec1d94036d3.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Wafa%20Farid%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Wafa Farid",
+      "role": "Clinical Psychologist",
+      "experienceYears": 3,
+      "languages": "EN, HI, UR, AR",
+      "rating": "4.7"
+    },
+    "ar": {
+      "name": "وفاء فريد",
+      "role": "أخصائية نفسية",
+      "experienceYears": 3,
+      "languages": "الإنكليزية، الهندية، الأردية، العربية",
+      "rating": "4.7"
+    }
+  },
+  {
+    "id": "6a8456676b3a9037cb21f308",
+    "slug": "zahir-vally",
+    "image": "/vendor/42d1ba9163cb258defee.png",
+    "booking": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Zahir%20Vally%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
+    "en": {
+      "name": "Zahir Vally",
+      "role": "Clinical Psychologist",
+      "experienceYears": 18,
+      "languages": "EN",
+      "rating": "4.8"
+    },
+    "ar": {
+      "name": "زاهير فالي",
+      "role": "اخصائي علم نفس اكلينكي",
+      "experienceYears": 18,
+      "languages": "الإنكليزية",
+      "rating": "4.8"
+    }
+  }
+]
