@@ -7,3 +7,4 @@ verification/
 __pycache__/
 verification/
 .next/
+.next-dev/

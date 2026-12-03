@@ -9,7 +9,11 @@
     "dev": "next dev --hostname 127.0.0.1 --port 3107",
     "build": "next build",
     "start": "next start --hostname 127.0.0.1 --port 3107",
-    "verify": "node scripts/verify.mjs"
+    "source:pages": "node tools/source/fetch-wordpress.mjs",
+    "source:assets": "node tools/source/fetch-assets.mjs --refresh",
+    "generate": "node tools/source/build-site.mjs",
+    "verify:markup": "node tools/verify/dom.mjs && node tools/verify/dom.mjs --mobile",
+    "verify:visual": "node tools/visual/compare.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

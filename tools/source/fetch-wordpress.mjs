@@ -3,7 +3,7 @@
 // stored separately because WordPress serves different markup to phones.
 import { mkdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
-import routes from "../../content/routes.json" with { type: "json" };
+import routeList from "./routes.json" with { type: "json" };
 
 const origin = "https://nafsihealth.com";
 const agents = {
@@ -11,8 +11,12 @@ const agents = {
   mobile: "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
 };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const paths = [...new Set([...Object.keys(routes.pages), ...Object.keys(routes.mobilePages ?? {})])];
-const index = {};
+// The list includes two unknown URLs: WordPress answers them with its themed
+// 410 "Page not found" page, which the site serves for every unknown path.
+const only = process.argv.slice(2);
+const paths = only.length ? only : routeList;
+import { readFile } from "node:fs/promises";
+const index = only.length ? JSON.parse(await readFile("source/wordpress/index.json", "utf8")) : {};
 await mkdir("source/wordpress", { recursive: true });
 for (const path of paths) {
   index[path] = {};

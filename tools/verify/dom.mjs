@@ -91,7 +91,7 @@ for (const route of routes) {
       if (differences.length > 5) break;
     }
   }
-  if (first === -1 && response.status === 200) { if (verbose) console.log("OK  ", route); continue; }
+  if (first === -1 && response.status === (entry.desktop.status ?? 200)) { if (verbose) console.log("OK  ", route); continue; }
   failures++;
   console.log(`DIFF ${response.status} ${route} (${expected.length} vs ${actual.length} tokens)`);
   for (const i of differences.slice(0, verbose ? 6 : 2)) {

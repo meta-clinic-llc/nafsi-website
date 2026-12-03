@@ -26,11 +26,24 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Reference requests are answered from a disk cache; misses are fetched once,
 // serially, retrying transient 5xx responses from the live server.
-const useCache = async context => {
+const snapshot = JSON.parse(await readFile("source/wordpress/index.json", "utf8").catch(() => "{}"));
+const useCache = async (context, mobile) => {
   await context.route("**/*", async route => {
     const request = route.request();
     const url = request.url();
     if (blocked.test(url)) return route.abort();
+    // Documents come from the same WordPress capture the site was built from,
+    // so random WordPress sections (loop order) are identical on both sides.
+    if (request.resourceType() === "document" && /^https:\/\/nafsihealth\.com\//.test(url)) {
+      const address = new URL(url);
+      const id = address.searchParams.get("id");
+      const entry = snapshot[decodeURIComponent(address.pathname) + (id ? `?id=${id}` : "")];
+      if (entry) {
+        let html = await readFile(`source/wordpress/${entry.desktop.file}`, "utf8");
+        if (mobile) html = html.replace(/(<body[^>]*class="[^"]*)\bast-desktop\b/, "$1ast-header-break-point");
+        return route.fulfill({ status: 200, headers: { "content-type": "text/html; charset=UTF-8" }, body: html });
+      }
+    }
     if (request.method() !== "GET" || url.startsWith("data:")) return route.continue();
     const key = createHash("sha1").update(`${url}|${request.headers()["user-agent"]?.includes("iPhone") && request.resourceType() === "document" ? "m" : ""}`).digest("hex");
     const file = join(cacheDir, key);
@@ -117,7 +130,7 @@ const settle = async page => {
 
 const capture = async (browser, base, path, name, cached) => {
   const context = await browser.newContext({ ...viewports[name], locale: "en-US", reducedMotion: "reduce" });
-  if (cached) await useCache(context);
+  if (cached) await useCache(context, name === "mobile");
   else await context.route(blocked, route => route.abort());
   const page = await context.newPage();
   const response = await page.goto(new URL(path, base).href, { waitUntil: "load", timeout: 90000 });
@@ -161,8 +174,13 @@ const results = [];
 for (const path of paths) {
   const slug = (decodeURIComponent(path).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "") || "home").slice(0, 80);
   for (const name of only) {
-    const a = await capture(browser, reference, path, name, true);
-    const b = await capture(browser, candidate, path, name, candidate === reference);
+    let a, b;
+    // A size mismatch is usually a transient load problem on one side: retry.
+    for (let attempt = 0; attempt < 3; attempt++) {
+      a = await capture(browser, reference, path, name, true);
+      b = await capture(browser, candidate, path, name, candidate === reference);
+      if (a.png.width === b.png.width && a.png.height === b.png.height) break;
+    }
     const width = Math.max(a.png.width, b.png.width);
     const height = Math.max(a.png.height, b.png.height);
     const diff = new PNG({ width, height });

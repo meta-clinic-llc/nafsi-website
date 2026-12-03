@@ -1794,7 +1794,8 @@
           "class": "elementor-item menu-link"
         },
         "html": "En",
-        "lang": true
+        "lang": true,
+        "fallbackHref": "/"
       }
     ],
     "gaps": [
@@ -1819,7 +1820,8 @@
           "tabindex": "-1"
         },
         "html": "En",
-        "lang": true
+        "lang": true,
+        "fallbackHref": "/"
       }
     ],
     "gaps": [
@@ -2183,7 +2185,8 @@
           "class": "elementor-item menu-link"
         },
         "html": "En",
-        "lang": true
+        "lang": true,
+        "fallbackHref": "/"
       }
     ],
     "gaps": [
@@ -2208,7 +2211,8 @@
           "tabindex": "-1"
         },
         "html": "En",
-        "lang": true
+        "lang": true,
+        "fallbackHref": "/"
       }
     ],
     "gaps": [

@@ -1,5 +1,5 @@
-import { localizeVendor } from "../../../../lib/site.mjs";
-
+// WordPress pages call this API from the browser; audit proxies it because the
+// API only allows the nafsihealth.com origin. Responses are passed through as-is.
 export const runtime = "nodejs";
 
 const source = "https://api.nafsihealth.com/api/public/therapists";
@@ -24,7 +24,7 @@ export async function GET(request) {
       next: { revalidate: 120 },
     });
     if (!response.ok) throw new Error("Therapist directory returned " + response.status);
-    return new Response(localizeVendor(await response.text()), {
+    return new Response(await response.text(), {
       headers: { "Content-Type": "application/json; charset=utf-8" },
     });
   } catch {

@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import { pageModel, attr } from "./page-model.mjs";
 import { toJSX, outerHTML, innerHTML, MARK, js } from "./jsx.mjs";
 import { pageFacts } from "./analyze-shared.mjs";
+import { templateKey, buildCards, buildTemplate } from "./templates.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
@@ -147,6 +148,7 @@ await mkdir("content/site/pages", { recursive: true });
 
 const routes = {};
 const contents = [];
+const pagesData = new Map();
 const keys = new Set();
 for (const [route, entry] of Object.entries(index)) {
   const html = await readFile(`source/wordpress/${entry.desktop.file}`, "utf8");
@@ -174,7 +176,7 @@ for (const [route, entry] of Object.entries(index)) {
         if (!child.tagName) continue;
         if (attr(child, "id") === "content") {
           content = `Content${key}`;
-          contents.push({ name: content, route, node: child });
+          contents.push({ name: content, route, key, node: child });
           items.push({ content: true });
         } else {
           items.push({ chunk: makeChunk(child, facts, "page", templateOf(child)) });
@@ -186,12 +188,40 @@ for (const [route, entry] of Object.entries(index)) {
     }
   }
   routes[route] = key;
-  await writeFile(`content/site/pages/${key}.json`, JSON.stringify({
+  pagesData.set(key, {
     route, key, locale: /^ar/.test(model.htmlAttrs.lang ?? "") ? "ar" : "en",
     document: { html: model.htmlAttrs, body: model.bodyAttrs, viewport },
     facts, head, layout, content,
-  }, null, 2));
+  });
 }
+
+// ---- templates -----------------------------------------------------------
+const groups = new Map();
+for (const c of contents) {
+  const t = templateKey(c.node);
+  if (t) groups.set(t, [...(groups.get(t) ?? []), c]);
+}
+const loopItems = [];
+const collect = n => { for (const c of n.childNodes ?? []) { if (attr(c, "data-elementor-type") === "loop-item") loopItems.push(c); else collect(c); } };
+for (const [, group] of groups) if (group.length > 1) group.forEach(c => collect(c.node));
+const cards = buildCards(loopItems);
+const templates = [];
+for (const [name, group] of groups) {
+  if (group.length < 2) continue;
+  const usesUnknownCard = group.some(c => { const found = []; const f = n => { for (const x of n.childNodes ?? []) { if (attr(x, "data-elementor-type") === "loop-item") found.push(attr(x, "data-elementor-id")); else f(x); } }; f(c.node); return found.some(id => !cards.has(id)); });
+  const built = !usesUnknownCard && buildTemplate(name, group, cards);
+  if (!built) { console.log(`template ${name}: kept as page components (${group.length} pages): ${usesUnknownCard ? "cards differ" : buildTemplate.reason}`); continue; }
+  templates.push({ name, jsx: built.jsx });
+  for (const c of group) {
+    const page = pagesData.get(c.key);
+    page.template = name;
+    page.data = built.data.get(c.key);
+    delete page.content;
+    contents.splice(contents.indexOf(c), 1);
+  }
+  console.log(`template ${name}: ${group.length} pages, fields: ${built.names.join(", ")}`);
+}
+for (const [key, page] of pagesData) await writeFile(`content/site/pages/${key}.json`, JSON.stringify(page, null, 2));
 
 // ---- write components --------------------------------------------------------
 for (const [name, chunk] of chunks) {
@@ -203,8 +233,18 @@ for (const { name, route, node } of contents) {
   await writeFile(`components/content/${name}.jsx`, `// ${route}\nexport default function ${name}() {\n  return (\n${toJSX(node, { indent: 2 })}\n  );\n}\n`);
 }
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
+await rm("components/templates", { recursive: true, force: true });
+await mkdir("components/templates/cards", { recursive: true });
+for (const card of cards.values()) {
+  await writeFile(`components/templates/cards/${card.name}.jsx`, `export default function ${card.name}({ p }) {\n  return (\n${card.jsx}\n  );\n}\n`);
+}
+await writeFile("components/templates/cards/index.js", [...cards.values()].map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
+for (const t of templates) {
+  await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\nimport * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${t.jsx}\n  );\n}\n`);
+}
+await writeFile("components/templates/index.js", templates.map(t => `export { default as ${t.name} } from "./${t.name}.jsx";`).join("\n") + "\n");
 await writeFile("components/content/index.js", contents.map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
 await writeFile("content/site/menus.json", JSON.stringify(menus, null, 2));
 await writeFile("content/site/routes.json", JSON.stringify(routes, null, 2));
 console.log({ pages: Object.keys(routes).length, chunks: chunks.size, menus: Object.keys(menus).length });
-console.log([...chunks.keys()].join(" "));
+
