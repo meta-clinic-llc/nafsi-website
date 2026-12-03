@@ -1,0 +1,210 @@
+// Generates the Next.js site from the fetched WordPress pages:
+//   content/site/pages/<key>.json   per-page data (document attrs, head, layout, facts)
+//   content/site/menus.json         navigation menus
+//   content/site/routes.json        route -> page key
+//   components/site/*.jsx           shared parts (header, footer, popups, scripts...)
+//   components/content/*.jsx        page bodies (#content)
+import { mkdir, readFile, writeFile, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { pageModel, attr } from "./page-model.mjs";
+import { toJSX, outerHTML, innerHTML, MARK, js } from "./jsx.mjs";
+import { pageFacts } from "./analyze-shared.mjs";
+
+const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
+const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
+const classes = node => (attr(node, "class") ?? "").split(/\s+/).filter(Boolean);
+const setAttr = (node, name, value) => {
+  const existing = node.attrs.find(a => a.name === name);
+  if (value === undefined) node.attrs = node.attrs.filter(a => a.name !== name);
+  else if (existing) existing.value = value;
+  else node.attrs.push({ name, value });
+};
+const pascal = value => value.replace(/[^a-zA-Z0-9]+(.)?/g, (_, c) => (c ? c.toUpperCase() : "")).replace(/^./, c => c.toUpperCase());
+
+// ---- facts ---------------------------------------------------------------
+function collectFacts(route, model, html) {
+  const base = pageFacts(route, model, html);
+  const facts = { path: base.path, postId: base.postId, alternate: base.alternate };
+  facts.pathUpper = base.path.replace(/%[0-9a-f]{2}/g, m => m.toUpperCase());
+  [...new Set([...html.matchAll(/data-uid="([0-9a-f]{10,16})"/g)].map(m => m[1]))].forEach((uid, i) => { facts[`formUid${i}`] = uid; });
+  const nonces = new Set();
+  for (const m of html.matchAll(/nonce[a-z_]*(?:\\?["'])?\s*(?::|value=|=)\s*\\?["']([0-9a-f]{10})\\?["']/gi)) nonces.add(m[1]);
+  for (const m of html.matchAll(/name="[^"]*nonce[^"]*" value="([0-9a-f]{10})"/gi)) nonces.add(m[1]);
+  [...nonces].forEach((n, i) => { facts[`nonce${i}`] = n; });
+  const config = html.match(/"post":\{"id":(\d+),"title":"([^"]*)","excerpt":"([^"]*)","featuredImage":([^}]*)\}/);
+  if (config) { facts.configTitle = config[2]; facts.configExcerpt = config[3]; facts.configImage = config[4]; }
+  const lang = html.match(/<li class="(lang-item [^"]*)"><a [^>]*?href="([^"]*)"/);
+  if (lang) {
+    facts.langHref = lang[2].replace(/^https?:\/\/(?:www\.)?nafsihealth\.com(?=\/)/, "");
+    if (/\bno-translation\b/.test(lang[1])) facts.langMissing = true;
+  }
+  for (const key of Object.keys(facts)) if (facts[key] === undefined) delete facts[key];
+  return facts;
+}
+
+// Replace occurrences of fact values with slot markers (longest first).
+function substitute(text, facts) {
+  const entries = Object.entries(facts).filter(([name]) => name !== "langMissing").filter(([, v]) => String(v).length >= 4 || /^\d{2,}$/.test(String(v)))
+    .sort(([, a], [, b]) => String(b).length - String(a).length);
+  for (const [name, value] of entries) {
+    const v = String(value);
+    if (/^\d+$/.test(v)) text = text.replace(new RegExp(`(?<![0-9])${v}(?![0-9])`, "g"), `${MARK}${name}${MARK}`);
+    else text = text.split(v).join(`${MARK}${name}${MARK}`);
+  }
+  return text;
+}
+function substituteTree(node, facts) {
+  if (node.nodeName === "#text") node.value = substitute(node.value, facts);
+  if (!node.tagName) return node;
+  for (const a of node.attrs) a.value = substitute(a.value, facts);
+  for (const c of node.childNodes ?? []) substituteTree(c, facts);
+  if (node.content) for (const c of node.content.childNodes ?? []) substituteTree(c, facts);
+  return node;
+}
+
+// ---- menus ---------------------------------------------------------------
+const menus = {};
+const currentLi = /^(current-menu-item|current_page_item|page_item|page-item-\d+|current-menu-ancestor|current-menu-parent|current_page_parent|current_page_ancestor|no-translation)$/;
+function menuItem(li) {
+  const a = li.childNodes.find(c => c.tagName === "a");
+  const sub = li.childNodes.find(c => c.tagName === "ul");
+  const liClass = classes(li).filter(c => !currentLi.test(c));
+  const aAttrs = Object.fromEntries(a.attrs.filter(x => x.name !== "aria-current").map(x => [x.name, x.name === "class" ? x.value.split(/\s+/).filter(c => c !== "elementor-item-active").join(" ") : x.value]));
+  const item = { li: { ...Object.fromEntries(li.attrs.map(x => [x.name, x.value])), class: liClass.join(" ") }, a: aAttrs, html: innerHTML(a) };
+  if (liClass.includes("lang-item")) {
+    item.lang = true;
+    if (classes(li).includes("no-translation")) item.fallbackHref = aAttrs.href;
+    delete item.a.href;
+  }
+  if (sub) item.sub = { attrs: Object.fromEntries(sub.attrs.map(x => [x.name, x.value])), items: sub.childNodes.filter(c => c.tagName === "li").map(menuItem) };
+  return item;
+}
+function registerMenu(key, ul) {
+  const menu = { attrs: Object.fromEntries(ul.attrs.map(x => [x.name, x.value])), items: ul.childNodes.filter(c => c.tagName === "li").map(menuItem), gaps: ul.childNodes.map(c => (c.tagName ? null : c.value ?? null)) };
+  const comparable = m => JSON.stringify(m, (k, v) => (k === "fallbackHref" ? undefined : v));
+  if (menus[key] && comparable(menus[key]) !== comparable(menu)) throw new Error(`menu ${key} differs between pages`);
+  if (menus[key]) {
+    // Keep the no-translation fallback link wherever a page revealed it.
+    const merge = (a, b) => a.forEach((item, i) => { item.fallbackHref ??= b[i].fallbackHref; if (item.sub) merge(item.sub.items, b[i].sub.items); });
+    merge(menus[key].items, menu.items);
+  } else menus[key] = menu;
+}
+
+// ---- chunks --------------------------------------------------------------
+const chunks = new Map(); // name -> { source, signature }
+function chunkLabel(node, context) {
+  const type = attr(node, "data-elementor-type");
+  if (type) return `${type}-${attr(node, "data-elementor-id")}`;
+  const id = attr(node, "id");
+  if (id) return id.replace(/-js$|-css$/, "");
+  if (node.tagName === "a" && classes(node).includes("skip-link")) return "skip-link";
+  return `${context}-${node.tagName}`;
+}
+function makeChunk(node, facts, context, templateId) {
+  const copy = structuredClone(node);
+  substituteTree(copy, facts);
+  const menuKeys = [];
+  const hook = n => {
+    if (n.tagName === "ul" && classes(n).includes("elementor-nav-menu") && attr(n, "id")) {
+      const key = `${templateId ?? "site"}/${attr(n, "id")}`;
+      menuKeys.push([key, n]);
+      return `<NavMenu menu={menus[${js(key)}]} p={p} />`;
+    }
+  };
+  const body = toJSX(copy, { hook, indent: 2 });
+  const signature = hash(body);
+  const label = pascal(chunkLabel(node, context));
+  let name = label;
+  for (let n = 2; chunks.has(name) && chunks.get(name).signature !== signature; n++) name = `${label}V${n}`;
+  if (!chunks.has(name)) chunks.set(name, { signature, body, usesMenu: menuKeys.length > 0 });
+  // Menus are registered from the original (unsubstituted) markup.
+  const originals = [];
+  const find = n => { for (const c of n.childNodes ?? []) { if (c.tagName === "ul" && classes(c).includes("elementor-nav-menu") && attr(c, "id")) originals.push(c); else find(c); } };
+  find(node);
+  originals.forEach((ul, i) => registerMenu(menuKeys[i][0], ul));
+  return name;
+}
+
+// ---- head ----------------------------------------------------------------
+function headItem(node) {
+  if (node.nodeName === "#text") return null;
+  if (!node.tagName) return null;
+  const item = { tag: node.tagName, attrs: Object.fromEntries(node.attrs.map(a => [a.name, a.value])) };
+  if (["script", "style", "noscript", "title"].includes(node.tagName)) {
+    const html = innerHTML(node);
+    if (html) item.html = node.tagName === "title" ? node.childNodes.map(c => c.value ?? "").join("") : html;
+  }
+  return item;
+}
+
+// ---- pages ---------------------------------------------------------------
+await rm("components/site", { recursive: true, force: true });
+await rm("components/content", { recursive: true, force: true });
+await rm("content/site", { recursive: true, force: true });
+await mkdir("components/site", { recursive: true });
+await mkdir("components/content", { recursive: true });
+await mkdir("content/site/pages", { recursive: true });
+
+const routes = {};
+const contents = [];
+const keys = new Set();
+for (const [route, entry] of Object.entries(index)) {
+  const html = await readFile(`source/wordpress/${entry.desktop.file}`, "utf8");
+  const model = pageModel(html);
+  const facts = collectFacts(route, model, html);
+  let viewport;
+  const head = model.head.childNodes.filter(n => {
+    if (n.tagName === "meta" && attr(n, "name") === "viewport") { viewport = attr(n, "content"); return false; }
+    if (n.tagName === "meta" && n.attrs.some(a => a.name === "charset")) return false;
+    return true;
+  }).map(headItem).filter(Boolean);
+
+  let key = facts.postId && !route.includes("?") ? `P${facts.postId}` : `R${hash(route)}`;
+  if (keys.has(key)) key = `${key}_${hash(route)}`;
+  keys.add(key);
+
+  const templateOf = n => attr(n, "data-elementor-id");
+  const layout = [];
+  let content = null;
+  for (const node of model.body.childNodes) {
+    if (!node.tagName) continue;
+    if (attr(node, "id") === "page") {
+      const items = [];
+      for (const child of node.childNodes) {
+        if (!child.tagName) continue;
+        if (attr(child, "id") === "content") {
+          content = `Content${key}`;
+          contents.push({ name: content, route, node: child });
+          items.push({ content: true });
+        } else {
+          items.push({ chunk: makeChunk(child, facts, "page", templateOf(child)) });
+        }
+      }
+      layout.push({ wrap: Object.fromEntries(node.attrs.map(a => [a.name, a.value])), items });
+    } else {
+      layout.push({ chunk: makeChunk(node, facts, "body", templateOf(node)) });
+    }
+  }
+  routes[route] = key;
+  await writeFile(`content/site/pages/${key}.json`, JSON.stringify({
+    route, key, locale: /^ar/.test(model.htmlAttrs.lang ?? "") ? "ar" : "en",
+    document: { html: model.htmlAttrs, body: model.bodyAttrs, viewport },
+    facts, head, layout, content,
+  }, null, 2));
+}
+
+// ---- write components --------------------------------------------------------
+for (const [name, chunk] of chunks) {
+  const keep = chunk.body.includes("onLoad={keep}") ? `import { keep } from "../core/keep.mjs";\n` : "";
+  const imports = keep + (chunk.usesMenu ? `import NavMenu from "../core/NavMenu.jsx";\nimport menus from "../../content/site/menus.json";\n\n` : (keep ? "\n" : ""));
+  await writeFile(`components/site/${name}.jsx`, `${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`);
+}
+for (const { name, route, node } of contents) {
+  await writeFile(`components/content/${name}.jsx`, `// ${route}\nexport default function ${name}() {\n  return (\n${toJSX(node, { indent: 2 })}\n  );\n}\n`);
+}
+await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
+await writeFile("components/content/index.js", contents.map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
+await writeFile("content/site/menus.json", JSON.stringify(menus, null, 2));
+await writeFile("content/site/routes.json", JSON.stringify(routes, null, 2));
+console.log({ pages: Object.keys(routes).length, chunks: chunks.size, menus: Object.keys(menus).length });
+console.log([...chunks.keys()].join(" "));

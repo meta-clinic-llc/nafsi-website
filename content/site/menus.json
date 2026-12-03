@@ -1,0 +1,2389 @@
+{
+  "1790/menu-1-d05ce35": {
+    "attrs": {
+      "id": "menu-1-d05ce35",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1790/menu-2-d05ce35": {
+    "attrs": {
+      "id": "menu-2-d05ce35",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1790/menu-1-bf6db7c": {
+    "attrs": {
+      "id": "menu-1-bf6db7c",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Ar",
+        "lang": true,
+        "fallbackHref": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1790/menu-2-bf6db7c": {
+    "attrs": {
+      "id": "menu-2-bf6db7c",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Ar",
+        "lang": true,
+        "fallbackHref": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1790/menu-1-06ba276": {
+    "attrs": {
+      "id": "menu-1-06ba276",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1790/menu-2-06ba276": {
+    "attrs": {
+      "id": "menu-2-06ba276",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1648/menu-1-6e9d8e4": {
+    "attrs": {
+      "id": "menu-1-6e9d8e4",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Ar",
+        "lang": true,
+        "fallbackHref": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1648/menu-2-6e9d8e4": {
+    "attrs": {
+      "id": "menu-2-6e9d8e4",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Ar",
+        "lang": true,
+        "fallbackHref": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1648/menu-1-564bab2": {
+    "attrs": {
+      "id": "menu-1-564bab2",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1648/menu-2-564bab2": {
+    "attrs": {
+      "id": "menu-2-564bab2",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-1-d37fedd": {
+    "attrs": {
+      "id": "menu-1-d37fedd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-2-d37fedd": {
+    "attrs": {
+      "id": "menu-2-d37fedd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-1-7a669cd": {
+    "attrs": {
+      "id": "menu-1-7a669cd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Ar",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-2-7a669cd": {
+    "attrs": {
+      "id": "menu-2-7a669cd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Ar",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-1-7f5bfce": {
+    "attrs": {
+      "id": "menu-1-7f5bfce",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "51/menu-2-7f5bfce": {
+    "attrs": {
+      "id": "menu-2-7f5bfce",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1659/menu-1-503df8a": {
+    "attrs": {
+      "id": "menu-1-503df8a",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Ar",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1659/menu-2-503df8a": {
+    "attrs": {
+      "id": "menu-2-503df8a",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-18 lang-item-ar lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-ar"
+        },
+        "a": {
+          "lang": "ar",
+          "hreflang": "ar",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Ar",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "1659/menu-1-a19d5fb": {
+    "attrs": {
+      "id": "menu-1-a19d5fb",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "1659/menu-2-a19d5fb": {
+    "attrs": {
+      "id": "menu-2-a19d5fb",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-1-d37fedd": {
+    "attrs": {
+      "id": "menu-1-d37fedd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-2-d37fedd": {
+    "attrs": {
+      "id": "menu-2-d37fedd",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-1-0406502": {
+    "attrs": {
+      "id": "menu-1-0406502",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-2-0406502": {
+    "attrs": {
+      "id": "menu-2-0406502",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-1-7f5bfce": {
+    "attrs": {
+      "id": "menu-1-7f5bfce",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2202/menu-2-7f5bfce": {
+    "attrs": {
+      "id": "menu-2-7f5bfce",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2184/menu-1-a19d5fb": {
+    "attrs": {
+      "id": "menu-1-a19d5fb",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2184/menu-2-a19d5fb": {
+    "attrs": {
+      "id": "menu-2-a19d5fb",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2824/menu-1-6e9d8e4": {
+    "attrs": {
+      "id": "menu-1-6e9d8e4",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2824/menu-2-6e9d8e4": {
+    "attrs": {
+      "id": "menu-2-6e9d8e4",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2824/menu-1-564bab2": {
+    "attrs": {
+      "id": "menu-1-564bab2",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2824/menu-2-564bab2": {
+    "attrs": {
+      "id": "menu-2-564bab2",
+      "class": "elementor-nav-menu sm-vertical"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-1-d05ce35": {
+    "attrs": {
+      "id": "menu-1-d05ce35",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-2-d05ce35": {
+    "attrs": {
+      "id": "menu-2-d05ce35",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-2196"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الرئيسية"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2197"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "من نحن"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2198"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac%d9%88%d9%86/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "المعالجون"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2199"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "كيف يعمل نفسي"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2200"
+        },
+        "a": {
+          "href": "/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "الأسئلة الشائعة"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-2201"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "نفسي للأعمال"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-1-f07cde7": {
+    "attrs": {
+      "id": "menu-1-f07cde7",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-2-f07cde7": {
+    "attrs": {
+      "id": "menu-2-f07cde7",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "lang-item lang-item-15 lang-item-en lang-item-first menu-item menu-item-type-custom menu-item-object-custom menu-item-2215-en"
+        },
+        "a": {
+          "lang": "en-US",
+          "hreflang": "en-US",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "En",
+        "lang": true
+      }
+    ],
+    "gaps": [
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-1-06ba276": {
+    "attrs": {
+      "id": "menu-1-06ba276",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  },
+  "2397/menu-2-06ba276": {
+    "attrs": {
+      "id": "menu-2-06ba276",
+      "class": "elementor-nav-menu"
+    },
+    "items": [
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-183"
+        },
+        "a": {
+          "href": "/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Home"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-184"
+        },
+        "a": {
+          "href": "/#about",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "About"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-post_type menu-item-object-page menu-item-1633"
+        },
+        "a": {
+          "href": "/therapists/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Therapists"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-186"
+        },
+        "a": {
+          "href": "/#how-nafsi-works",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "How it works"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-187"
+        },
+        "a": {
+          "href": "/#faq",
+          "class": "elementor-item elementor-item-anchor menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Faqs"
+      },
+      {
+        "li": {
+          "class": "menu-item menu-item-type-custom menu-item-object-custom menu-item-188"
+        },
+        "a": {
+          "href": "https://business.nafsihealth.com/",
+          "class": "elementor-item menu-link",
+          "tabindex": "-1"
+        },
+        "html": "Business"
+      }
+    ],
+    "gaps": [
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n",
+      null,
+      "\n"
+    ]
+  }
+}
