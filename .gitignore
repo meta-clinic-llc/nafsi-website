@@ -5,3 +5,4 @@ node_modules/
 .migration/
 verification/
 __pycache__/
+verification/
