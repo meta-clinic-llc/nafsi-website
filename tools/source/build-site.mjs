@@ -26,6 +26,7 @@ import { migrateArticleTemplate } from "./article-template.mjs";
 import { migrateProfileBodyData, migrateProfileBodyTemplate } from "./profile-body.mjs";
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
 import { migrateArabicProfileHeadings, migrateArabicProfileHeadingTemplate } from "./profile-arabic-heading.mjs";
+import { extractProfileMetadata } from "./profile-metadata-data.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
@@ -246,6 +247,8 @@ for (const [name, group] of groups) {
     }
     if (["WpPage1437", "WpPage2449"].includes(name)) page.data = migrateProfileBodyData(migratePortraitData(page.data));
     if (name === "WpPage2449") page.data = migrateArabicProfileHeadings(page.data);
+    const profileMetadata = extractProfileMetadata(page);
+    if (profileMetadata) page.profileMetadata = profileMetadata;
     delete page.content;
     contents.splice(contents.indexOf(c), 1);
   }
