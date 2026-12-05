@@ -1,3 +1,5 @@
+import footerCopy from "../../content/shared/footer-copy.json";
+
 export default function Footer317V8({ p }) {
   return (
     <footer data-elementor-type={"footer"} data-elementor-id={"317"} className={"elementor elementor-317 elementor-location-footer"} data-elementor-post-type={"elementor_library"}>
@@ -243,7 +245,7 @@ export default function Footer317V8({ p }) {
             <div className={"elementor-element elementor-element-a1f6b75 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"a1f6b75"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
-                {"© 2026, Nafsi Health. All Rights Reserved."}
+                {footerCopy.en.copyright}
               </h2>
               {" "}
             </div>
@@ -252,7 +254,7 @@ export default function Footer317V8({ p }) {
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
                 <a href={"/privacy-policy/"}>
-                  {"Privacy Policy"}
+                  {footerCopy.en.privacy}
                 </a>
               </h2>
               {" "}
@@ -262,7 +264,7 @@ export default function Footer317V8({ p }) {
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
                 <a href={"/terms-conditions/"}>
-                  {"Terms of Service"}
+                  {footerCopy.en.terms}
                 </a>
               </h2>
               {" "}
@@ -271,7 +273,7 @@ export default function Footer317V8({ p }) {
             <div className={"elementor-element elementor-element-65992c0 elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"65992c0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
-                {"© 2026, Nafsi Health. All Rights Reserved."}
+                {footerCopy.en.copyright}
               </h2>
               {" "}
             </div>

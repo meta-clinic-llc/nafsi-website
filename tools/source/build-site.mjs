@@ -262,5 +262,6 @@ await writeFile("components/content/index.js", contents.map(c => `export { defau
 await writeFile("content/site/menus.json", JSON.stringify(menus, null, 2));
 await writeFile("content/site/routes.json", JSON.stringify(routes, null, 2));
 await import("./apply-recommendations.mjs");
+await import("./apply-footer-copy.mjs");
 console.log({ pages: Object.keys(routes).length, chunks: chunks.size, menus: Object.keys(menus).length });
 

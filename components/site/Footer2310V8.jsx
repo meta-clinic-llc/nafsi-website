@@ -1,3 +1,5 @@
+import footerCopy from "../../content/shared/footer-copy.json";
+
 export default function Footer2310V8({ p }) {
   return (
     <footer data-elementor-type={"footer"} data-elementor-id={"2310"} className={"elementor elementor-2310 elementor-location-footer"} data-elementor-post-type={"elementor_library"}>
@@ -241,7 +243,7 @@ export default function Footer2310V8({ p }) {
             <div className={"elementor-element elementor-element-a1f6b75 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"a1f6b75"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
-                {"© 2026، نفسي هيلث. جميع الحقوق محفوظة."}
+                {footerCopy.ar.copyright}
               </h2>
               {" "}
             </div>
@@ -250,7 +252,7 @@ export default function Footer2310V8({ p }) {
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
                 <a href={"/privacy-policy/"}>
-                  {"سياسة الخصوصية"}
+                  {footerCopy.ar.privacy}
                 </a>
               </h2>
               {" "}
@@ -260,7 +262,7 @@ export default function Footer2310V8({ p }) {
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
                 <a href={"/terms-conditions/"}>
-                  {"شروط الخدمة"}
+                  {footerCopy.ar.terms}
                 </a>
               </h2>
               {" "}
@@ -269,7 +271,7 @@ export default function Footer2310V8({ p }) {
             <div className={"elementor-element elementor-element-65992c0 elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"65992c0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
               {" "}
               <h2 className={"elementor-heading-title elementor-size-default"}>
-                {"© 2026، نفسي هيلث. جميع الحقوق محفوظة."}
+                {footerCopy.ar.copyright}
               </h2>
               {" "}
             </div>
