@@ -4,6 +4,7 @@ import * as Cards from "./cards/index.js";
 export default function SinglePost3172({ p }) {
   return (
     <div id={"content"} className={"site-content"}>
+      <script dangerouslySetInnerHTML={{ __html: "\ndocument.addEventListener('DOMContentLoaded', function () {\n  const shareBtn = document.getElementById('share-button');\n  if (!shareBtn) return;\n  shareBtn.addEventListener('click', function (event) {\n    event.preventDefault();\n    navigator.clipboard.writeText(window.location.href).then(function () {\n      const text = shareBtn.querySelector('.elementor-button-text');\n      const target = text || shareBtn;\n      const original = target.innerText;\n      target.innerText = 'Copied!';\n      setTimeout(function () { target.innerText = original; }, 2000);\n    }).catch(function (error) { console.error('Could not copy text: ', error); });\n  });\n});\n" }} />
       {" "}
       <div className={"ast-container"}>
         {" "}

@@ -160,7 +160,7 @@ export default function SinglePost2384({ p }) {
                   {" "}
                 </div>
                 {" "}
-                <a className={"elementor-element elementor-element-04c8620 e-con-full buttons e-flex e-con e-child"} data-id={"04c8620"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"#"}>
+                <a className={"elementor-element elementor-element-04c8620 e-con-full buttons e-flex e-con e-child"} data-id={"04c8620"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/ar/%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A7%D8%AA/"}>
                   {" "}
                   <div className={"elementor-element elementor-element-eff5b05 headi elementor-widget elementor-widget-heading"} data-id={"eff5b05"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                     {" "}

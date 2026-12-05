@@ -16,3 +16,19 @@ test('generator requires each expected field exactly once', () => {
   assert.throws(() => migrateArticleTemplate('SinglePost1802',body+'\n'+back+'\n'+back+'\n'+more), /back link/);
   assert.throws(() => migrateArticleTemplate('SinglePost2384','unexpected'), /body/);
 });
+
+test('Arabic more-articles link points at the Arabic article index', () => {
+  const result = migrateArticleTemplate('SinglePost2384', [body,more].join('\n'));
+  assert.match(result, /href=\{"\/ar\/%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A7%D8%AA\/"\}/);
+  assert.throws(() => migrateArticleTemplate('SinglePost2384', body), /more link/);
+});
+
+test('both news templates get the copy-link script during generation', async () => {
+  const { newsShareScript } = await import('../source/news-share-script.mjs');
+  const root = '<div id={"content"} className={"site-content"}>';
+  for (const name of ['SinglePost3164', 'SinglePost3172']) {
+    const result = migrateArticleTemplate(name, root + '</div>');
+    assert.ok(result.includes(JSON.stringify(newsShareScript)), name);
+    assert.throws(() => migrateArticleTemplate(name, '<div>'), /share script/);
+  }
+});
