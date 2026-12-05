@@ -18,8 +18,9 @@ export async function installVisualRoutes(context, { fetchSerially, cacheDir, sn
       const id = address.searchParams.get('id');
       const entry = snapshot[decodeURIComponent(address.pathname) + (id ? `?id=${id}` : '')];
       if (entry) {
-        let html = await readFile(`source/wordpress/${entry.desktop.file}`, 'utf8');
-        if (mobile) html = html.replace(/(<body[^>]*class="[^"]*)\bast-desktop\b/, '$1ast-header-break-point');
+        const captured = mobile && entry.mobile?.file ? entry.mobile : entry.desktop;
+        let html = await readFile(`source/wordpress/${captured.file}`, 'utf8');
+        if (mobile && !entry.mobile?.file) html = html.replace(/(<body[^>]*class="[^"]*)\bast-desktop\b/, '$1ast-header-break-point');
         return route.fulfill({ status: 200, headers: { 'content-type': 'text/html; charset=UTF-8' }, body: html });
       }
     }
