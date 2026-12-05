@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import React from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import DirectoryFilterChips from '../components/therapists/DirectoryFilterChips.mjs';
+import { hasTherapistProfile } from '../lib/pages.mjs';
+import { readFile } from 'node:fs/promises';
+const html = renderToStaticMarkup(React.createElement(DirectoryFilterChips, {locale:'ar', filters:{type:['individual'],language:['english','french']}}));
+assert.match(html, /فردية/); assert.match(html, /الإنجليزية/); assert.match(html, /الفرنسية/);
+assert.equal((html.match(/class="remove-chip"/g)||[]).length,3);
+assert.match(html, /data-filter-key="language" data-filter-value="english"/);
+const injection = renderToStaticMarkup(React.createElement(DirectoryFilterChips,{filters:{focus:['<script>alert(1)</script>']}}));
+assert.doesNotMatch(injection,/<script>/); assert.match(injection,/&lt;script&gt;/);
+const routes=JSON.parse(await readFile('content/site/routes.json','utf8'));
+const one=Object.keys(routes).find(k=>k.startsWith('/therapist-profile/?id='));
+assert.ok(one); const id=one.split('id=')[1]; assert.equal(hasTherapistProfile(id,'en'),true);
+assert.equal(hasTherapistProfile('unknown-test-id','en'),false);
+assert.equal(hasTherapistProfile('unknown-test-id','ar'),false);
+console.log('Chip labels, individual remove controls, escaping and profile route detection passed.');
+
+const en = renderToStaticMarkup(React.createElement(DirectoryFilterChips,{locale:'en',filters:{language:['english']}}));
+assert.match(en,/background:#e0f7f7/); assert.match(en,/border:1px solid #afeeee/);
+assert.match(html,/background:#f3f3f3/);
+console.log('English and Arabic chip styles match their respective original scripts.');

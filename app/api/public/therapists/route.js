@@ -2,12 +2,10 @@
 // API only allows the nafsihealth.com origin. Responses are passed through as-is.
 export const runtime = "nodejs";
 
-import { createSerialRequestQueue } from "../../../../lib/serial-request-queue.mjs";
-import { fetchTherapists } from "../../../../lib/fetch-therapists.mjs";
+import { getTherapists } from "../../../../lib/therapist-upstream.mjs";
 
 const source = "https://api.nafsihealth.com/api/public/therapists";
 const allowed = ["q", "type", "specialistType", "language", "focus", "page", "pageSize"];
-const upstreamQueue = createSerialRequestQueue();
 
 export async function GET(request) {
   const query = new URL(request.url).searchParams;
@@ -22,7 +20,7 @@ export async function GET(request) {
   }
 
   try {
-    const body = await upstreamQueue.enqueue(upstream.href, () => fetchTherapists(upstream));
+    const body = await getTherapists(upstream);
     return new Response(body, {
       headers: { "Content-Type": "application/json; charset=utf-8" },
     });

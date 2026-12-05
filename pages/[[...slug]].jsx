@@ -3,9 +3,11 @@ import * as Site from "../components/site/index.js";
 import * as Content from "../components/content/index.js";
 import * as Templates from "../components/templates/index.js";
 import { isMobileAgent } from "../lib/device.mjs";
-import { loadPage, resolve } from "../lib/pages.mjs";
+import { hasTherapistProfile, loadPage, resolve } from "../lib/pages.mjs";
 import { prepareProfileRatings } from "../lib/profile-ratings.mjs";
 import { reactProps } from "../lib/html-attrs.mjs";
+import { directoryQuery, loadTherapistDirectory } from "../lib/therapist-directory.mjs";
+import { getTherapists } from "../lib/therapist-upstream.mjs";
 
 export const config = { unstable_runtimeJS: false };
 
@@ -17,9 +19,10 @@ function Layout({ items, page }) {
         return <Template key={i} p={{ ...page.facts, ...page.data }} />;
       }
       const Main = Content[page.content];
-      return <Main key={i} />;
+      return <Main key={i} directory={page.directory} directoryQuery={page.directoryQuery} />;
     }
     if (item.wrap) return <div key={i} {...reactProps(item.wrap)}><Layout items={item.items} page={page} /></div>;
+    if (page.directory && ["BodyScriptV23", "BodyScriptV25"].includes(item.chunk)) return null;
     const Chunk = Site[item.chunk];
     return <Chunk key={i} p={page.facts} />;
   });
@@ -42,6 +45,14 @@ export async function getServerSideProps({ req, res, resolvedUrl }) {
   if (found.redirect) return { redirect: { destination: found.redirect + url.search, statusCode: 301 } };
   if (!found.key) return { notFound: true };
   const page = prepareProfileRatings(await loadPage(found.key));
+  if (["ContentP1353", "ContentP2144"].includes(page.content)) {
+    page.directoryQuery = directoryQuery(url.searchParams, isMobileAgent(req.headers["user-agent"]));
+    page.directory = await loadTherapistDirectory({ ...page.directoryQuery, get: getTherapists });
+    if (page.directory.ok) {
+      const locale = page.content === "ContentP2144" ? "ar" : "en";
+      page.directory.data = page.directory.data.map(item => ({ ...item, profileAvailable: hasTherapistProfile(item.id, locale) }));
+    }
+  }
   if (found.path) {
     // The not-found page echoes the requested path (newsletter referrer fields).
     page.facts.path = found.path;
