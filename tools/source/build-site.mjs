@@ -15,6 +15,7 @@ import { articleBlocks } from "./article-blocks.mjs";
 import { newsContent } from "./news-content.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
 import { directoryContent } from "./directory-content.mjs";
+import { legalContent } from "./legal-content.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
@@ -250,11 +251,16 @@ for (const [name, chunk] of chunks) {
   const imports = keep + (chunk.usesMenu ? `import NavMenu from "../core/NavMenu.jsx";\nimport menus from "../../content/site/menus.json";\n\n` : (keep ? "\n" : ""));
   await writeFile(`components/site/${name}.jsx`, fixLegacyScripts(`${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`, name));
 }
+const legal = {};
 for (const { name, route, node } of contents) {
-  let source = `// ${route}\nexport default function ${name}() {\n  return (\n${toJSX(node, { indent: 2 })}\n  );\n}\n`;
+  const migrated = legalContent(node, name);
+  if (migrated) legal[name] = migrated.widgets;
+  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : "";
+  let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook: migrated?.hook })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
   await writeFile(`components/content/${name}.jsx`, fixArabicHomeProfileLinks(directoryContent(source, name), name));
 }
+await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n");
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
 await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
