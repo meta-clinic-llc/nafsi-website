@@ -3,6 +3,7 @@
 import { readFile } from "node:fs/promises";
 import { parse } from "parse5";
 import { pageModel, attr } from "../source/page-model.mjs";
+import { equalDomTokens } from "./dom-token.mjs";
 
 const args = process.argv.slice(2);
 const flag = name => { const i = args.indexOf(name); if (i === -1) return false; args.splice(i, 1); return true; };
@@ -65,7 +66,7 @@ function normalizeHead(list) {
     else groups.at(-1)?.push(t);
   }
   const ordered = g => ["script", "style", "noscript"].includes(g[0].open) || (g[0].open === "link" && g[0].attrs.some(a => a === "rel=stylesheet"));
-  const key = g => g.map(show).join("|");
+  const key = g => JSON.stringify(g);
   const strict = groups.filter(ordered);
   const loose = groups.filter(g => !ordered(g)).sort((a, b) => key(a).localeCompare(key(b)));
   return [...list.slice(0, start + 1), ...strict.flat(), ...loose.flat(), ...list.slice(end)];
@@ -84,7 +85,7 @@ for (const route of routes) {
   const length = Math.max(expected.length, actual.length);
   const differences = [];
   for (let i = 0; i < length; i++) {
-    if (show(expected[i] ?? {}) !== show(actual[i] ?? {})) {
+    if (!equalDomTokens(expected[i] ?? {}, actual[i] ?? {})) {
       if (first === -1) first = i;
       differences.push(i);
       if (differences.length > 5) break;
