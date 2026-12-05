@@ -30,6 +30,7 @@ const only = option("--viewports", "desktop,tablet,mobile").split(",");
 const cacheDir = option("--cache", "verification/wp-cache");
 const loadTimeout = Number(option("--load-timeout", "300000"));
 const liveReference = flag("--live-reference");
+const offline = flag("--offline");
 const paths = args.length ? args : ["/"];
 if (!Number.isInteger(loadTimeout) || loadTimeout < 1000 || loadTimeout > 900000) throw new Error("--load-timeout must be 1000 to 900000 milliseconds");
 // Reference requests are answered from disk when available. Cache misses and
@@ -100,14 +101,22 @@ const capture = async (browser, base, path, name, cached) => {
   const started = Date.now();
   const timer = setInterval(() => console.error(`Loading ${name} ${path}: ${Math.round((Date.now() - started) / 1000)}s; network ${JSON.stringify(fetchSerially.stats())}`), 15000);
   try {
-  await installVisualRoutes(context, { fetchSerially, cacheDir, snapshot, mobile: name === "mobile", useCache: cached, onFailure: failure => failures.push(failure) });
+  await installVisualRoutes(context, { fetchSerially, cacheDir, snapshot, mobile: name === "mobile", useCache: cached, offline, onFailure: failure => failures.push(failure) });
   const page = await context.newPage();
   // Request interception deliberately serializes every asset; waiting for
   // `load` with a 90s budget fails on resource-heavy pages despite progress.
   // Fail explicitly rather than writing a misleading partial comparison.
   const response = await page.goto(new URL(path, base).href, { waitUntil: "load", timeout: loadTimeout });
   clearInterval(timer);
-  await settle(page);
+  console.error(`Settling ${name} ${path}`);
+  let settleTimer;
+  try {
+    await Promise.race([
+      settle(page),
+      new Promise((_, reject) => { settleTimer = setTimeout(() => reject(new Error(`Timed out settling ${name} ${path}`)), 60000); }),
+    ]);
+  } finally { clearTimeout(settleTimer); }
+  console.error(`Capturing ${name} ${path}`);
   const { width, height, total } = await page.evaluate(() => ({
     width: window.innerWidth, height: window.innerHeight, total: document.documentElement.scrollHeight,
   }));
@@ -122,7 +131,7 @@ const capture = async (browser, base, path, name, cached) => {
         if (position === "fixed" || position === "sticky") element.style.setProperty("visibility", "hidden", "important");
       }
     });
-    const shot = PNG.sync.read(await page.screenshot({ clip: { x: 0, y: 0, width, height } }));
+    const shot = PNG.sync.read(await page.screenshot({ clip: { x: 0, y: 0, width, height }, timeout: 30000 }));
     const actual = await page.evaluate(() => window.scrollY);
     const skip = Math.max(0, y - actual);
     const rows = Math.min(height - skip, total - y);

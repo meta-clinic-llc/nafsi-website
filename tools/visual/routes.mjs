@@ -6,7 +6,7 @@ const blocked = /google-analytics\.com|googletagmanager\.com|facebook\.(net|com)
 
 // Browser contexts must also use serviceWorkers: 'block'; otherwise a service
 // worker could bypass Playwright's request interception.
-export async function installVisualRoutes(context, { fetchSerially, cacheDir, snapshot = {}, mobile = false, useCache = false, onFailure = () => {} }) {
+export async function installVisualRoutes(context, { fetchSerially, cacheDir, snapshot = {}, mobile = false, useCache = false, offline = false, onFailure = () => {} }) {
   // Never open a real WebSocket, which would bypass HTTP route interception.
   await context.routeWebSocket('**/*', socket => socket.close());
   await context.route('**/*', async route => {
@@ -35,6 +35,10 @@ export async function installVisualRoutes(context, { fetchSerially, cacheDir, sn
           return route.fulfill({ status: meta.status, headers: meta.headers, body: await readFile(file) });
         }
       } catch { /* cache miss */ }
+    }
+    if (offline && !['127.0.0.1', 'localhost', '::1'].includes(new URL(url).hostname)) {
+      onFailure({ url, kind: 'offline-cache-miss' });
+      return route.abort();
     }
     let result;
     try {
