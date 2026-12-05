@@ -849,7 +849,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png 1024w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-300x130.png 300w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-768x334.png 768w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1536x668.png 1536w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-2048x890.png 2048w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "الإمارات العربية المتحدة: التكاليف الباهظة والوصمة الاجتماعية تجبر الشباب على اللجوء إلى كتب المساعدة الذاتية للحصول على الدعم النفسي",
-    "body": "\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">في ظل:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>متوسط تكلفة الجلسة العلاجية: 500-1500 درهم</li>\n\n\n\n<li>62% من الشباب يعتبرون العلاج “رفاهية”</li>\n\n\n\n<li>45% يخشون الأحكام الاجتماعية</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">أصبحت&nbsp;<strong>كتب المساعدة الذاتية</strong>&nbsp;الحل الأكثر شيوعًا للدعم النفسي في الإمارات.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>إيجابيات هذا الاتجاه:</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>زيادة الوعي بالصحة النفسية</li>\n\n\n\n<li>إزالة بعض الحواجز أمام طلب المساعدة</li>\n\n\n\n<li>تطوير مهارات الفهم الذاتي</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>سلبيات الاعتماد الكلي عليها:</strong></p>\n\n\n\n<ol start=\"1\" class=\"wp-block-list\">\n<li>نقص التخصيص:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>الحلول العامة لا تناسب الجميع</li>\n\n\n\n<li>عدم وجود متابعة للتقدم</li>\n</ul>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li>مخاطر التشخيص الذاتي الخاطئ:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>سوء فهم الأعراض</li>\n\n\n\n<li>تأخير العلاج المناسب</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>بديل متوازن من نَفْسي:</strong><br>✔ جلسات علاجية بأسعار مدروسة<br>✔ خيارات تأمينية متعاونة<br>✔ جلسات جماعية بتكلفة أقل<br>✔ ورش عمل شهرية مجانية</p>\n\n\n\n<p class=\"wp-block-paragraph\">العلاج النفسي ليس رفاهية، بل استثمار في جودة حياتك. اكتشف خياراتنا المتنوعة التي تناسب كل الميزانيات.</p>\n\n\n\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2362",
@@ -952,6 +951,387 @@
         "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
         "postTitleText": "نَفْسي: المنصة التي توصلك مع المعالج المناسب",
         "buttonHref": "/ar/%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%88%d8%b5%d9%84%d9%83-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d8%a7%d9%84/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "في ظل:"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "متوسط تكلفة الجلسة العلاجية: 500-1500 درهم"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "62% من الشباب يعتبرون العلاج “رفاهية”"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "45% يخشون الأحكام الاجتماعية"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "أصبحت "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "كتب المساعدة الذاتية"
+              }
+            ]
+          },
+          {
+            "text": " الحل الأكثر شيوعًا للدعم النفسي في الإمارات."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "إيجابيات هذا الاتجاه:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "زيادة الوعي بالصحة النفسية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "إزالة بعض الحواجز أمام طلب المساعدة"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تطوير مهارات الفهم الذاتي"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "سلبيات الاعتماد الكلي عليها:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "نقص التخصيص:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الحلول العامة لا تناسب الجميع"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "عدم وجود متابعة للتقدم"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "مخاطر التشخيص الذاتي الخاطئ:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "سوء فهم الأعراض"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تأخير العلاج المناسب"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "بديل متوازن من نَفْسي:"
+              }
+            ]
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "✔ جلسات علاجية بأسعار مدروسة"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "✔ خيارات تأمينية متعاونة"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "✔ جلسات جماعية بتكلفة أقل"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "✔ ورش عمل شهرية مجانية"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "العلاج النفسي ليس رفاهية، بل استثمار في جودة حياتك. اكتشف خياراتنا المتنوعة التي تناسب كل الميزانيات."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n\n\t\t\t\t"
       }
     ]
   }

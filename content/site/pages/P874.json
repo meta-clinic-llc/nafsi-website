@@ -834,7 +834,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "Introducing Nafsi: Your Gateway to the Right Therapist",
-    "body": "\n\t\t\t\t\t<p class=\"ds-markdown-paragraph\">In our fast-paced world, accessing&nbsp;<strong>specialized mental health support</strong>&nbsp;has never been easier thanks to&nbsp;<strong>Nafsi</strong>, the UAE’s leading online therapy platform.</p>\n<p class=\"ds-markdown-paragraph\"><strong>Why Choose Nafsi?</strong><br>\n✔ Network of licensed therapists<br>\n✔ Video or phone sessions<br>\n✔ Flexible payment options<br>\n✔ Complete confidentiality</p>\n<p class=\"ds-markdown-paragraph\"><strong>How It Works:</strong></p>\n<ol start=\"1\">\n<li>\n<p class=\"ds-markdown-paragraph\">Initial assessment: Identifies your needs</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Three therapist recommendations: Matched to your condition</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Therapist selection: With free introductory session</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Begin sessions: At your convenience</p>\n</li>\n</ol>\n<p class=\"ds-markdown-paragraph\"><strong>Specialization Areas:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Anxiety and depression</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Sleep disorders</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Trauma recovery</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Relationship issues</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Career challenges</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Benefits of Online Therapy:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Saves time and commute</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Greater comfort in familiar environments</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Continuity during travel</p>\n</li>\n</ul>\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card1027",
@@ -937,6 +936,511 @@
         "imageSizes3": "(max-width: 937px) 100vw, 937px",
         "postTitleText": "Nafsi & Desert Barbell Announce Wellness Partnership",
         "buttonHref": "/nafsi-desert-barbell-announce-wellness-partnership/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "In our fast-paced world, accessing "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "specialized mental health support"
+              }
+            ]
+          },
+          {
+            "text": " has never been easier thanks to "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Nafsi"
+              }
+            ]
+          },
+          {
+            "text": ", the UAE’s leading online therapy platform."
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Why Choose Nafsi?"
+              }
+            ]
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Network of licensed therapists"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Video or phone sessions"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Flexible payment options"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Complete confidentiality"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "How It Works:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Initial assessment: Identifies your needs"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Three therapist recommendations: Matched to your condition"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Therapist selection: With free introductory session"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Begin sessions: At your convenience"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Specialization Areas:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Anxiety and depression"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Sleep disorders"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Trauma recovery"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Relationship issues"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Career challenges"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Benefits of Online Therapy:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Saves time and commute"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Greater comfort in familiar environments"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Continuity during travel"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\t\t\t\t"
       }
     ]
   }

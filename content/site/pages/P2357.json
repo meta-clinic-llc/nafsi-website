@@ -849,7 +849,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png 937w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-300x224.png 300w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-768x575.png 768w",
     "imageSizes3": "(max-width: 937px) 100vw, 937px",
     "postTitleText": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
-    "body": "\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">في خطوة نوعية نحو&nbsp;<strong>الرعاية الشاملة</strong>، تعلن&nbsp;<strong>نَفْسي</strong>&nbsp;عن شراكتها الاستراتيجية مع&nbsp;<strong>Desert Barbell</strong>، النادي الرائد في اللياقة البدنية بالإمارات.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>أهداف الشراكة:</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>دمج العناية بالصحة النفسية والجسدية</li>\n\n\n\n<li>كسر الحواجز بين العقل والجسم</li>\n\n\n\n<li>تقديم مفهوم متكامل للعافية</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>مميزات الحزمة المشتركة:</strong></p>\n\n\n\n<ol start=\"1\" class=\"wp-block-list\">\n<li>تقييم مزدوج:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>جلسة تقييم نفسي</li>\n\n\n\n<li>تحليل شامل لللياقة البدنية</li>\n</ul>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li>برامج مخصصة:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>خطط تدريب تتوافق مع الحالة النفسية</li>\n\n\n\n<li>جلسات دعم لتحفيز الالتزام بالتمارين</li>\n</ul>\n\n\n\n<ol start=\"3\" class=\"wp-block-list\">\n<li>متابعة متكاملة:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>تنسيق بين المدرب والمعالج</li>\n\n\n\n<li>تقارير تطور شاملة</li>\n</ul>\n\n\n\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2362",
@@ -952,6 +951,346 @@
         "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
         "postTitleText": "نَفْسي: المنصة التي توصلك مع المعالج المناسب",
         "buttonHref": "/ar/%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%88%d8%b5%d9%84%d9%83-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d8%a7%d9%84/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "في خطوة نوعية نحو "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الرعاية الشاملة"
+              }
+            ]
+          },
+          {
+            "text": "، تعلن "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "نَفْسي"
+              }
+            ]
+          },
+          {
+            "text": " عن شراكتها الاستراتيجية مع "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Desert Barbell"
+              }
+            ]
+          },
+          {
+            "text": "، النادي الرائد في اللياقة البدنية بالإمارات."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "أهداف الشراكة:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "دمج العناية بالصحة النفسية والجسدية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "كسر الحواجز بين العقل والجسم"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تقديم مفهوم متكامل للعافية"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "مميزات الحزمة المشتركة:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تقييم مزدوج:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "جلسة تقييم نفسي"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تحليل شامل لللياقة البدنية"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "برامج مخصصة:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "خطط تدريب تتوافق مع الحالة النفسية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "جلسات دعم لتحفيز الالتزام بالتمارين"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "متابعة متكاملة:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تنسيق بين المدرب والمعالج"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تقارير تطور شاملة"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n\n\t\t\t\t"
       }
     ]
   }

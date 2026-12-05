@@ -853,7 +853,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png 1625w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "Guilty Pleasures: Why Do We Feel Bad About Enjoyment?",
-    "body": "\n\t\t\t\t\t<p class=\"ds-markdown-paragraph\">Have you ever felt remorse after:</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">An extra dessert?</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">An unproductive relaxation day?</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Treating yourself?</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\">This&nbsp;<strong>“guilty pleasure”</strong>&nbsp;phenomenon has deep roots in our upbringing and culture.</p>\n<p class=\"ds-markdown-paragraph\"><strong>Psychological Roots:</strong></p>\n<ol start=\"1\">\n<li>\n<p class=\"ds-markdown-paragraph\">Achievement-Based Upbringing:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Linking self-worth to productivity</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Viewing rest as “laziness”</p>\n</li>\n</ul>\n<ol start=\"2\">\n<li>\n<p class=\"ds-markdown-paragraph\">Unrealistic Social Standards:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">“Always busy” culture</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Stigma around self-care</p>\n</li>\n</ul>\n<ol start=\"3\">\n<li>\n<p class=\"ds-markdown-paragraph\">Cognitive Distortions:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Black-and-white thinking</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Excessive self-blame</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Overcoming Guilt:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Redefine self-care</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Practice gratitude for joyful moments</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Schedule weekly “pleasure allowances”</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Challenge perfectionism</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\">At&nbsp;<strong>Nafsi</strong>, our specialists help you:</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Balance responsibilities and enjoyment</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Develop a healthy self-relationship</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Release chronic guilt</p>\n</li>\n</ul>\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card1027",
@@ -956,6 +955,725 @@
         "imageSizes3": "(max-width: 937px) 100vw, 937px",
         "postTitleText": "Nafsi & Desert Barbell Announce Wellness Partnership",
         "buttonHref": "/nafsi-desert-barbell-announce-wellness-partnership/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "Have you ever felt remorse after:"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "An extra dessert?"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "An unproductive relaxation day?"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Treating yourself?"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "This "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "“guilty pleasure”"
+              }
+            ]
+          },
+          {
+            "text": " phenomenon has deep roots in our upbringing and culture."
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Psychological Roots:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Achievement-Based Upbringing:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Linking self-worth to productivity"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Viewing rest as “laziness”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Unrealistic Social Standards:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "“Always busy” culture"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Stigma around self-care"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Cognitive Distortions:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Black-and-white thinking"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Excessive self-blame"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Overcoming Guilt:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Redefine self-care"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Practice gratitude for joyful moments"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Schedule weekly “pleasure allowances”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Challenge perfectionism"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "At "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Nafsi"
+              }
+            ]
+          },
+          {
+            "text": ", our specialists help you:"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Balance responsibilities and enjoyment"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Develop a healthy self-relationship"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Release chronic guilt"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\t\t\t\t"
       }
     ]
   }

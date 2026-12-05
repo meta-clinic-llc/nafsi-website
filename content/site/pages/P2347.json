@@ -862,7 +862,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w",
     "imageSizes3": "(max-width: 988px) 100vw, 988px",
     "postTitleText": "ماذا تفعل عندما يصبح الخوف من فوات الفرصة حقيقيًا؟",
-    "body": "\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">في عصر التواصل الاجتماعي، أصبح&nbsp;<strong>الخوف من فوات الفرصة (FOMO)</strong>&nbsp;ظاهرة نفسية حقيقية تؤثر على جودة حياتنا. وفقًا لدراسة حديثة في الإمارات، يعاني 68% من الشباب من قلق مستمر بسبب شعورهم بأنهم يفوّتون تجارب مهمة.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>كيف يظهر هذا الخوف؟</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>قلق دائم من تفويت المناسبات الاجتماعية</li>\n\n\n\n<li>إدمان متابعة حياة الآخرين على السوشيال ميديا</li>\n\n\n\n<li>صعوبة اتخاذ القرارات خوفًا من اختيار الخطأ</li>\n\n\n\n<li>أعراض جسدية مثل الأرق وتسارع ضربات القلب</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>نصائح خبراء نَفْسي الصحية:</strong></p>\n\n\n\n<ol start=\"1\" class=\"wp-block-list\">\n<li>ممارسة اليقظة الذهنية (Mindfulness):</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>تمارين التنفس العميق</li>\n\n\n\n<li>التركيز على اللحظة الحالية</li>\n\n\n\n<li>تقليل وقت الشاشات تدريجيًا</li>\n</ul>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li>إعادة تعريف الأولويات:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>تحديد 3 أهداف أسبوعية واقعية</li>\n\n\n\n<li>تخصيص وقت للراحة دون شعور بالذنب</li>\n\n\n\n<li>الاحتفال بالإنجازات الصغيرة</li>\n</ul>\n\n\n\n<ol start=\"3\" class=\"wp-block-list\">\n<li>العلاج المعرفي السلوكي (CBT):</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>تحدي الأفكار السلبية التلقائية</li>\n\n\n\n<li>استبدال “يجب أن أفعل كل شيء” بـ”أختار ما يناسبني”</li>\n\n\n\n<li>تدوين المشاعر اليومية</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>متى يجب طلب المساعدة المتخصصة؟</strong><br>عندما تبدأ هذه الأعراض في التأثير على:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>الأداء الوظيفي</li>\n\n\n\n<li>العلاقات الشخصية</li>\n\n\n\n<li>الصحة الجسدية</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">في منصة&nbsp;<strong>نَفْسي</strong>، نوفر جلسات علاجية متخصصة مع معالجين مرخصين لمساعدتك في التغلب على هذه التحديات. ابدأ رحلتك نحو حياة أكثر توازنًا اليوم.</p>\n\n\n\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2362",
@@ -965,6 +964,474 @@
         "imageSizes3": "(max-width: 940px) 100vw, 940px",
         "postTitleText": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
         "buttonHref": "/ar/%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b3%d8%a8-%d9%81%d9%8a-%d8%af/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "في عصر التواصل الاجتماعي، أصبح "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الخوف من فوات الفرصة (FOMO)"
+              }
+            ]
+          },
+          {
+            "text": " ظاهرة نفسية حقيقية تؤثر على جودة حياتنا. وفقًا لدراسة حديثة في الإمارات، يعاني 68% من الشباب من قلق مستمر بسبب شعورهم بأنهم يفوّتون تجارب مهمة."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "كيف يظهر هذا الخوف؟"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "قلق دائم من تفويت المناسبات الاجتماعية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "إدمان متابعة حياة الآخرين على السوشيال ميديا"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "صعوبة اتخاذ القرارات خوفًا من اختيار الخطأ"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "أعراض جسدية مثل الأرق وتسارع ضربات القلب"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "نصائح خبراء نَفْسي الصحية:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "ممارسة اليقظة الذهنية (Mindfulness):"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تمارين التنفس العميق"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "التركيز على اللحظة الحالية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تقليل وقت الشاشات تدريجيًا"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "إعادة تعريف الأولويات:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تحديد 3 أهداف أسبوعية واقعية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تخصيص وقت للراحة دون شعور بالذنب"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الاحتفال بالإنجازات الصغيرة"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "العلاج المعرفي السلوكي (CBT):"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تحدي الأفكار السلبية التلقائية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "استبدال “يجب أن أفعل كل شيء” بـ”أختار ما يناسبني”"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تدوين المشاعر اليومية"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "متى يجب طلب المساعدة المتخصصة؟"
+              }
+            ]
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "عندما تبدأ هذه الأعراض في التأثير على:"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الأداء الوظيفي"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "العلاقات الشخصية"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الصحة الجسدية"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "في منصة "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "نَفْسي"
+              }
+            ]
+          },
+          {
+            "text": "، نوفر جلسات علاجية متخصصة مع معالجين مرخصين لمساعدتك في التغلب على هذه التحديات. ابدأ رحلتك نحو حياة أكثر توازنًا اليوم."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n\n\t\t\t\t"
       }
     ]
   }

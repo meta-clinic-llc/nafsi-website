@@ -847,7 +847,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png 1024w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-300x130.png 300w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-768x334.png 768w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1536x668.png 1536w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-2048x890.png 2048w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
-    "body": "\n\t\t\t\t\t<p class=\"ds-markdown-paragraph\">With:</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Average therapy session: 500-1500 AED</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">62% considering therapy a “luxury”</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">45% fearing social judgment</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Self-help books</strong>&nbsp;have become UAE youth’s primary mental health resource.</p>\n<p class=\"ds-markdown-paragraph\"><strong>Positive Aspects:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Increased mental health awareness</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Reduced help-seeking barriers</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Self-reflection skill development</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Limitations:</strong></p>\n<ol start=\"1\">\n<li>\n<p class=\"ds-markdown-paragraph\">Lack of Personalization:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Generic solutions</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">No progress monitoring</p>\n</li>\n</ul>\n<ol start=\"2\">\n<li>\n<p class=\"ds-markdown-paragraph\">Self-Diagnosis Risks:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Symptom misinterpretation</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Treatment delays</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Nafsi’s Balanced Alternative:</strong><br>\n✔ Affordable therapy options<br>\n✔ Insurance collaborations<br>\n✔ Lower-cost group sessions<br>\n✔ Free monthly workshops</p>\n<p class=\"ds-markdown-paragraph\">Mental healthcare isn’t a luxury—it’s a life quality investment. Discover our budget-friendly options.</p>\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card1027",
@@ -950,6 +949,542 @@
         "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
         "postTitleText": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
         "buttonHref": "/uae-high-costs-and-social-stigma-force-young-people-to-turn-to-self-help-books-for-psychological-support/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "With:"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Average therapy session: 500-1500 AED"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "62% considering therapy a “luxury”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "45% fearing social judgment"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Self-help books"
+              }
+            ]
+          },
+          {
+            "text": " have become UAE youth’s primary mental health resource."
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Positive Aspects:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Increased mental health awareness"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Reduced help-seeking barriers"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Self-reflection skill development"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Limitations:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Lack of Personalization:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Generic solutions"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "No progress monitoring"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Self-Diagnosis Risks:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Symptom misinterpretation"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Treatment delays"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Nafsi’s Balanced Alternative:"
+              }
+            ]
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Affordable therapy options"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Insurance collaborations"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Lower-cost group sessions"
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\n✔ Free monthly workshops"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "Mental healthcare isn’t a luxury—it’s a life quality investment. Discover our budget-friendly options."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\t\t\t\t"
       }
     ]
   }

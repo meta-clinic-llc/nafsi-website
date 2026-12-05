@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import ArticleBlocks from "../core/ArticleBlocks.mjs";
 import * as Cards from "./cards/index.js";
 
 export default function SinglePost1802({ p }) {
@@ -95,7 +96,7 @@ export default function SinglePost1802({ p }) {
                   {" "}
                 </div>
                 {" "}
-                <div className={"elementor-element elementor-element-f9e6b53 elementor-widget elementor-widget-theme-post-content"} data-id={"f9e6b53"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"theme-post-content.default"} dangerouslySetInnerHTML={{ __html: p.body }} />
+                <div className={"elementor-element elementor-element-f9e6b53 elementor-widget elementor-widget-theme-post-content"} data-id={"f9e6b53"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"theme-post-content.default"} ><ArticleBlocks blocks={p.bodyBlocks} /></div>
                 {" "}
               </div>
               {" "}

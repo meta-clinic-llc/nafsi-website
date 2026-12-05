@@ -848,7 +848,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w",
     "imageSizes3": "(max-width: 988px) 100vw, 988px",
     "postTitleText": "What to Do When Fear of Missing Out Becomes Overwhelming?",
-    "body": "\n\t\t\t\t\t<p class=\"ds-markdown-paragraph\">In the social media age,&nbsp;<span style=\"box-sizing: border-box; margin: 0px; padding: 0px;\"><strong>fear of missing out (FOMO)</strong> has become a genuine psychological phenomenon that affects</span>&nbsp;life quality. A recent UAE study shows 68% of young adults experience persistent anxiety from feeling they’re missing important experiences.</p>\n<p class=\"ds-markdown-paragraph\"><strong>How FOMO Manifests:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Constant worry about missing social events</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Social media addiction monitoring others’ lives</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Decision paralysis from fear of wrong choices</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Physical symptoms like insomnia and rapid heartbeat</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Nafsi Health Experts Recommend:</strong></p>\n<ol start=\"1\">\n<li>\n<p class=\"ds-markdown-paragraph\">Mindfulness Practice:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Deep breathing exercises</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Present-moment focus</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Gradual screen time reduction</p>\n</li>\n</ul>\n<ol start=\"2\">\n<li>\n<p class=\"ds-markdown-paragraph\">Priority Realignment:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Setting 3 realistic weekly goals</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Scheduling guilt-free rest periods</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Celebrating small achievements</p>\n</li>\n</ul>\n<ol start=\"3\">\n<li>\n<p class=\"ds-markdown-paragraph\">Cognitive Behavioral Therapy (CBT):</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Challenging automatic negative thoughts</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Replacing “I must do everything” with “I choose what suits me”</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Daily emotion journaling</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>When to Seek Professional Help:</strong><br>\nWhen symptoms begin affecting:</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Work performance</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Personal relationships</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Physical health</p>\n</li>\n</ul>\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card1027",
@@ -951,6 +950,712 @@
         "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
         "postTitleText": "The Art of Saying “No” – Protect Your Mental Health",
         "buttonHref": "/the-art-of-saying-no-protect-your-mental-health/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "In the social media age, "
+          },
+          {
+            "tag": "span",
+            "attrs": {
+              "style": "box-sizing: border-box; margin: 0px; padding: 0px;"
+            },
+            "children": [
+              {
+                "tag": "strong",
+                "attrs": {},
+                "children": [
+                  {
+                    "text": "fear of missing out (FOMO)"
+                  }
+                ]
+              },
+              {
+                "text": " has become a genuine psychological phenomenon that affects"
+              }
+            ]
+          },
+          {
+            "text": " life quality. A recent UAE study shows 68% of young adults experience persistent anxiety from feeling they’re missing important experiences."
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "How FOMO Manifests:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Constant worry about missing social events"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Social media addiction monitoring others’ lives"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Decision paralysis from fear of wrong choices"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Physical symptoms like insomnia and rapid heartbeat"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Nafsi Health Experts Recommend:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Mindfulness Practice:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Deep breathing exercises"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Present-moment focus"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Gradual screen time reduction"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Priority Realignment:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Setting 3 realistic weekly goals"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Scheduling guilt-free rest periods"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Celebrating small achievements"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Cognitive Behavioral Therapy (CBT):"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Challenging automatic negative thoughts"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Replacing “I must do everything” with “I choose what suits me”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Daily emotion journaling"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "When to Seek Professional Help:"
+              }
+            ]
+          },
+          {
+            "tag": "br",
+            "attrs": {},
+            "children": []
+          },
+          {
+            "text": "\nWhen symptoms begin affecting:"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Work performance"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Personal relationships"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Physical health"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\t\t\t\t"
       }
     ]
   }

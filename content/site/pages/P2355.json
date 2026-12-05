@@ -855,7 +855,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "فن قول “لا” – دليلك لحماية صحتك النفسية",
-    "body": "\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">القدرة على&nbsp;<strong>قول “لا”</strong>&nbsp;باحترافية هي أحد أهم مهارات الحفاظ على الصحة النفسية في عالمنا المليء بالمطالب.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>لماذا نجد صعوبة في الرفض؟</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>الخوف من فقدان الحب والقبول</li>\n\n\n\n<li>الاعتقاد بأن الإيثار واجب دائم</li>\n\n\n\n<li>الرغبة في إثبات الكفاءة</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>الخطوات العملية:</strong></p>\n\n\n\n<ol start=\"1\" class=\"wp-block-list\">\n<li>التعرف على حدودك الشخصية:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>ما الذي تستطيع تحمله حقًا؟</li>\n\n\n\n<li>ما هي أولوياتك غير القابلة للتفاوض؟</li>\n</ul>\n\n\n\n<ol start=\"2\" class=\"wp-block-list\">\n<li>صيغ مهذبة للرفض:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>“أقدر طلبك، لكن لدي التزامات أخرى الآن”</li>\n\n\n\n<li>“ليس هذا مجال تخصصي، ربما تجد المساعدة لدى…”</li>\n\n\n\n<li>“سأحتاج بعض الوقت للتفكير قبل الرد”</li>\n</ul>\n\n\n\n<ol start=\"3\" class=\"wp-block-list\">\n<li>التعامل مع ردود الأفعال:</li>\n</ol>\n\n\n\n<ul class=\"wp-block-list\">\n<li>الحفاظ على هدوئك</li>\n\n\n\n<li>عدم المبالغة في الاعتذار</li>\n\n\n\n<li>الثبات على القرار</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">في&nbsp;<strong>نَفْسي</strong>، نقدم ورش عمل وجلسات فردية لمساعدتك على:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>بناء الثقة في اتخاذ القرارات</li>\n\n\n\n<li>تحسين مهارات التواصل الحازم</li>\n\n\n\n<li>تحقيق التوازن بين العطاء وحماية الذات</li>\n</ul>\n\n\n\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2362",
@@ -958,6 +957,422 @@
         "imageSizes3": "(max-width: 937px) 100vw, 937px",
         "postTitleText": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
         "buttonHref": "/ar/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-desert-barbell-%d9%88%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "القدرة على "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "قول “لا”"
+              }
+            ]
+          },
+          {
+            "text": " باحترافية هي أحد أهم مهارات الحفاظ على الصحة النفسية في عالمنا المليء بالمطالب."
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "لماذا نجد صعوبة في الرفض؟"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الخوف من فقدان الحب والقبول"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الاعتقاد بأن الإيثار واجب دائم"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الرغبة في إثبات الكفاءة"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الخطوات العملية:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "التعرف على حدودك الشخصية:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "ما الذي تستطيع تحمله حقًا؟"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "ما هي أولوياتك غير القابلة للتفاوض؟"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "صيغ مهذبة للرفض:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "“أقدر طلبك، لكن لدي التزامات أخرى الآن”"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "“ليس هذا مجال تخصصي، ربما تجد المساعدة لدى…”"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "“سأحتاج بعض الوقت للتفكير قبل الرد”"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3",
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "التعامل مع ردود الأفعال:"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الحفاظ على هدوئك"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "عدم المبالغة في الاعتذار"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "الثبات على القرار"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "wp-block-paragraph"
+        },
+        "children": [
+          {
+            "text": "في "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "نَفْسي"
+              }
+            ]
+          },
+          {
+            "text": "، نقدم ورش عمل وجلسات فردية لمساعدتك على:"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {
+          "class": "wp-block-list"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "بناء الثقة في اتخاذ القرارات"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تحسين مهارات التواصل الحازم"
+              }
+            ]
+          },
+          {
+            "text": "\n\n\n\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "تحقيق التوازن بين العطاء وحماية الذات"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\n\n\n\t\t\t\t"
       }
     ]
   }

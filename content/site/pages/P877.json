@@ -847,7 +847,6 @@
     "imageSrcset3": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w",
     "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
     "postTitleText": "The Art of Saying “No” – Protect Your Mental Health",
-    "body": "\n\t\t\t\t\t<p class=\"ds-markdown-paragraph\"><strong>Saying “no”</strong> professionally is crucial for mental well-being in our demanding world.</p>\n<p class=\"ds-markdown-paragraph\"><strong>Why We Struggle:</strong></p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Fear of losing love/acceptance</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Believing self-sacrifice is mandatory</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Needing to prove competence</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\"><strong>Practical Steps:</strong></p>\n<ol start=\"1\">\n<li>\n<p class=\"ds-markdown-paragraph\">Identify Personal Boundaries:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Your true capacity</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Non-negotiable priorities</p>\n</li>\n</ul>\n<ol start=\"2\">\n<li>\n<p class=\"ds-markdown-paragraph\">Polite Refusal Phrases:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">“I appreciate your request, but I have other commitments”</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">“This isn’t my expertise, perhaps try…”</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">“I need time to consider.”</p>\n</li>\n</ul>\n<ol start=\"3\">\n<li>\n<p class=\"ds-markdown-paragraph\">Handling Reactions:</p>\n</li>\n</ol>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Stay calm</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Avoid over-apologizing</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Stand firm</p>\n</li>\n</ul>\n<p class=\"ds-markdown-paragraph\">At&nbsp;<strong>Nafsi</strong>, we offer workshops and sessions to help you:</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\">Build decision confidence</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Develop assertive communication</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\">Balance giving and self-protection</p>\n</li>\n</ul>\n\n\t\t\t\t",
     "cards": [
       {
         "card": "Card1027",
@@ -950,6 +949,644 @@
         "imageSizes3": "(max-width: 1024px) 100vw, 1024px",
         "postTitleText": "The Art of Saying “No” – Protect Your Mental Health",
         "buttonHref": "/the-art-of-saying-no-protect-your-mental-health/"
+      }
+    ],
+    "bodyBlocks": [
+      {
+        "text": "\n\t\t\t\t\t"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Saying “no”"
+              }
+            ]
+          },
+          {
+            "text": " professionally is crucial for mental well-being in our demanding world."
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Why We Struggle:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Fear of losing love/acceptance"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Believing self-sacrifice is mandatory"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Needing to prove competence"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Practical Steps:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "1"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Identify Personal Boundaries:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Your true capacity"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Non-negotiable priorities"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "2"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Polite Refusal Phrases:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "“I appreciate your request, but I have other commitments”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "“This isn’t my expertise, perhaps try…”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "“I need time to consider.”"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ol",
+        "attrs": {
+          "start": "3"
+        },
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Handling Reactions:"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Stay calm"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Avoid over-apologizing"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Stand firm"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "p",
+        "attrs": {
+          "class": "ds-markdown-paragraph"
+        },
+        "children": [
+          {
+            "text": "At "
+          },
+          {
+            "tag": "strong",
+            "attrs": {},
+            "children": [
+              {
+                "text": "Nafsi"
+              }
+            ]
+          },
+          {
+            "text": ", we offer workshops and sessions to help you:"
+          }
+        ]
+      },
+      {
+        "text": "\n"
+      },
+      {
+        "tag": "ul",
+        "attrs": {},
+        "children": [
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Build decision confidence"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Develop assertive communication"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          },
+          {
+            "tag": "li",
+            "attrs": {},
+            "children": [
+              {
+                "text": "\n"
+              },
+              {
+                "tag": "p",
+                "attrs": {
+                  "class": "ds-markdown-paragraph"
+                },
+                "children": [
+                  {
+                    "text": "Balance giving and self-protection"
+                  }
+                ]
+              },
+              {
+                "text": "\n"
+              }
+            ]
+          },
+          {
+            "text": "\n"
+          }
+        ]
+      },
+      {
+        "text": "\n\n\t\t\t\t"
       }
     ]
   }
