@@ -7,10 +7,14 @@ export default function Document({ __NEXT_DATA__ }) {
   const { page, mobile } = __NEXT_DATA__.props.pageProps ?? {};
   if (!page) return <Html lang="en"><Head /><body><Main /><NextScript /></body></Html>;
   const { html, body } = page.document;
+  const profile = ["WpPage1437", "WpPage2449"].includes(page.template);
   return (
     <Html {...reactProps(html)}>
-      <Head><HeadTags items={page.head} /></Head>
-      <body {...reactProps({ ...body, class: deviceBodyClass(body.class, mobile) })}><Main /><NextScript /></body>
+      <Head>
+        <HeadTags items={page.head} />
+        {profile && <style>{`[data-id="64c7b47"]:not([data-nafsi-rating]), [data-id="5a32b51"]:not([data-nafsi-rating]), [data-id="6e63b01"]:not([data-nafsi-rating]), [data-id="0e7f002"]:not([data-nafsi-rating]) { display: none !important; }`}</style>}
+      </Head>
+      <body {...reactProps({ ...body, class: deviceBodyClass(body.class, mobile) })}><Main />{profile && <script src="/nafsi-profile-ratings.js" defer />}<NextScript /></body>
     </Html>
   );
 }

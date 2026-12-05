@@ -4,6 +4,7 @@ import * as Content from "../components/content/index.js";
 import * as Templates from "../components/templates/index.js";
 import { isMobileAgent } from "../lib/device.mjs";
 import { loadPage, resolve } from "../lib/pages.mjs";
+import { prepareProfileRatings } from "../lib/profile-ratings.mjs";
 import { reactProps } from "../lib/html-attrs.mjs";
 
 export const config = { unstable_runtimeJS: false };
@@ -40,7 +41,7 @@ export async function getServerSideProps({ req, res, resolvedUrl }) {
   const found = resolve(url.pathname, url.searchParams);
   if (found.redirect) return { redirect: { destination: found.redirect + url.search, statusCode: 301 } };
   if (!found.key) return { notFound: true };
-  const page = await loadPage(found.key);
+  const page = prepareProfileRatings(await loadPage(found.key));
   if (found.path) {
     // The not-found page echoes the requested path (newsletter referrer fields).
     page.facts.path = found.path;
