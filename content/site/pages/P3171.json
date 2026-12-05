@@ -790,7 +790,6 @@
   "data": {
     "postClass": "elementor elementor-3172 elementor-location-single post-3171 news type-news status-publish has-post-thumbnail hentry ast-article-single",
     "buttonHref": "/ar/news/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%86%d9%81%d8%b3%d9%8a-%d9%87%d9%8a%d9%84%d8%ab-%d9%85%d8%b9-ascs-%d9%85%d9%84%d9%8a%d8%ad%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9/",
-    "html_1d588dc": "\n\t\t\t\t<div class=\"elementor-element elementor-element-4a132ba elementor-widget elementor-widget-html\" data-id=\"4a132ba\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    const shareBtn = document.getElementById('share-button');\n\n    if (shareBtn) {\n        shareBtn.addEventListener('click', function (e) {\n            e.preventDefault(); // منع الانتقال للرابط\n\n            // نسخ رابط الصفحة الحالية إلى الحافظة\n            navigator.clipboard.writeText(window.location.href).then(function () {\n                // تغيير نص الزر مؤقتاً لتأكيد النسخ\n                const textSpan = shareBtn.querySelector('.elementor-button-text');\n                const originalText = textSpan ? textSpan.innerText : shareBtn.innerText;\n\n                if (textSpan) {\n                    textSpan.innerText = 'Copied!';\n                } else {\n                    shareBtn.innerText = 'Copied!';\n                }\n\n                setTimeout(function () {\n                    if (textSpan) {\n                        textSpan.innerText = originalText;\n                    } else {\n                        shareBtn.innerText = originalText;\n                    }\n                }, 2000);\n            }).catch(function (err) {\n                console.error('Could not copy text: ', err);\n            });\n        });\n    }\n});\n</script>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c68e0f0 elementor-widget elementor-widget-image\" data-id=\"c68e0f0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg.avif 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg.webp 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><img decoding=\"async\" loading=\"lazy\" width=\"1024\" height=\"768\" src=\"/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg\" class=\"attachment-large size-large wp-image-3186\" alt=\"شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-4909298 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"4909298\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-025028f elementor-widget elementor-widget-theme-post-content\" data-id=\"025028f\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-content.default\">\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">سرّ نفسي هيلث (Nafsi Health) الإعلان عن شراكة جديدة مع المدرسة الأمريكية للإبداع العلمي – مليحة (ASCS Maliha) في الشارقة، وذلك من خلال توقيع مذكرة تفاهم (MOU) بتاريخ 31 أغسطس 2026 في حرم المدرسة.</p>\n\n\n\n<p class=\"wp-block-paragraph\">تضع مذكرة التفاهم إطارًا للتعاون بين نفسي هيلث وASCS مليحة في مجالات برامج رفاهية الطلاب، وورش عمل الصحة النفسية، وتطوير مهارات المعلمين، ومبادرات التوعية الموجهة إلى الطلاب والمعلمين وأولياء الأمور.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وتحمل هذه الشراكة أهمية خاصة بالنسبة إلى نفسي هيلث، إذ إن المؤسسين المشاركين لنفسي هيلث، سامي صواف وطيب حسن، من خريجي ASCS، مما يجعل أول شراكة مدرسية لنفسي هيلث عودةً إلى مجتمع كان جزءًا من سنواتهما الدراسية وتكوّنهما المبكر.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وبالنسبة إلى طيب حسن، الذي عاش في الشارقة طوال حياته، تمثل هذه الشراكة أيضًا لحظة ذات معنى خاص؛ إذ تعود الشركة التي ساهم في تأسيسها إلى المجتمع الذي نشأ فيه، بهدف دعم جيل جديد من الطلاب وتعزيز الصحة النفسية في البيئة التعليمية.</p>\n\n\n\n<p class=\"wp-block-paragraph\">دعم رفاهية الطلاب والصحة النفسية في المدارس</p>\n\n\n\n<p class=\"wp-block-paragraph\">من خلال هذه الشراكة، ستعمل نفسي هيلث وASCS مليحة معًا على تنفيذ مبادرات تهدف إلى تعزيز الصحة النفسية والرفاهية داخل المجتمع المدرسي.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وتشمل مجالات التعاون:</p>\n\n\n\n<p class=\"wp-block-paragraph\">• ورش عمل في الصحة النفسية للطلاب</p>\n\n\n\n<p class=\"wp-block-paragraph\">• برامج رفاهية الطلاب والمجتمع المدرسي</p>\n\n\n\n<p class=\"wp-block-paragraph\">• حملات ومبادرات للتوعية بالصحة النفسية</p>\n\n\n\n<p class=\"wp-block-paragraph\">• مبادرات للتواصل والمشاركة مع أولياء الأمور</p>\n\n\n\n<p class=\"wp-block-paragraph\">• برامج التطوير المهني للمعلمين والكوادر التعليمية</p>\n\n\n\n<p class=\"wp-block-paragraph\">يعتمد نهج نفسي هيلث على الرعاية النفسية القائمة على الأدلة العلمية، مع إدراك أن الدعم الفعّال للصحة النفسية يجب أن يكون سهل الوصول، وعمليًا، وملائمًا ثقافيًا للمجتمعات التي يخدمها.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وبالنسبة إلى الطلاب، يمكن أن تساعد التوعية المبكرة بالصحة النفسية على تطوير الوعي بالمشاعر، وبناء استراتيجيات صحية للتعامل مع الضغوط والتحديات، وفهم متى وكيف يمكن طلب الدعم المتخصص.</p>\n\n\n\n<p class=\"wp-block-paragraph\">أما بالنسبة إلى المعلمين وأولياء الأمور، فإن تعزيز الوعي بالصحة النفسية يمكن أن يساعد على بناء شبكة دعم أقوى حول الأطفال واليافعين، سواء داخل الفصل الدراسي أو خارجه.</p>\n\n\n\n<p class=\"wp-block-paragraph\">أهمية الصحة النفسية المدرسية في الإمارات</p>\n\n\n\n<p class=\"wp-block-paragraph\">تلعب المدارس دورًا مهمًا ليس فقط في التطور الأكاديمي للطلاب، وإنما أيضًا في نموهم النفسي والاجتماعي والعاطفي.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ويقضي الأطفال واليافعون جزءًا كبيرًا من سنواتهم التكوينية داخل البيئة التعليمية، مما يجعل المدارس بيئة مهمة للتوعية بالصحة النفسية والوقاية والتدخل المبكر.</p>\n\n\n\n<p class=\"wp-block-paragraph\">يمكن أن تساعد برامج الصحة النفسية المدرسية في الإمارات على بناء بيئات تعليمية يتم فيها التعامل مع الرفاهية النفسية باعتبارها جزءًا أساسيًا من نمو الطالب وتطوره، وليس جانبًا منفصلًا عن التعليم.</p>\n\n\n\n<p class=\"wp-block-paragraph\">كما يمكن للمبادرات المدرسية في مجال الصحة النفسية أن تساعد الطلاب على تطوير المفردات والمهارات اللازمة لفهم مشاعرهم بشكل أفضل، والتعرف على التحديات النفسية، ومعرفة كيفية الوصول إلى الدعم المناسب عند الحاجة.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ومن خلال الجمع بين خبرات المتخصصين في الصحة النفسية والمعلمين وأولياء الأمور، يمكن للمدارس بناء نهج أكثر وعيًا وتكاملًا لدعم الصحة النفسية ورفاهية الطلاب.</p>\n\n\n\n<p class=\"wp-block-paragraph\">اليوم العالمي للصحة النفسية 2026: الاستماع إلى أصوات الشباب</p>\n\n\n\n<p class=\"wp-block-paragraph\">تأتي هذه الشراكة بالتزامن مع استعداد المجتمعات حول العالم لإحياء اليوم العالمي للصحة النفسية في 10 أكتوبر 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ويركّز شعار هذا العام، «الإنصات إلى التجارب الحياتية: أصوات حقيقية، تغيير حقيقي»، على أهمية أن تسهم تجارب الأفراد ووجهات نظرهم في تشكيل خدمات ودعم وقرارات الصحة النفسية التي تؤثر في حياتهم.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وتكتسب هذه الفكرة أهمية خاصة عند العمل مع الأطفال واليافعين.</p>\n\n\n\n<p class=\"wp-block-paragraph\">فدعم الصحة النفسية للطلاب لا ينبغي أن يقتصر على تقديم البرامج للطلاب فقط، بل يجب أن يشمل أيضًا الاستماع إليهم وإلى المعلمين وأولياء الأمور لفهم التحديات التي يواجهونها بصورة أفضل، والتعرّف إلى أشكال الدعم الأكثر فائدة وملاءمة لاحتياجاتهم.</p>\n\n\n\n<p class=\"wp-block-paragraph\">ومع تطور التعاون بين نفسي هيلث وASCS مليحة، سيكون من المهم توفير مساحات تتيح للمجتمع المدرسي الأوسع المشاركة في هذا الحوار، بما يساعد على تصميم مبادرات للصحة النفسية تكون ملائمة، وعملية، ومستجيبة للاحتياجات الفعلية للطلاب والأسر والكوادر التعليمية.</p>\n\n\n\n<p class=\"wp-block-paragraph\">شراكة تعكس ارتباطًا خاصًا بالشارقة</p>\n\n\n\n<p class=\"wp-block-paragraph\">بالنسبة إلى نفسي هيلث، لا يقتصر دعم الصحة النفسية على العلاج والاستشارات الفردية، بل يشمل أيضًا العمل مع المجتمعات التي يعيش فيها الأفراد ويتعلمون وينمون من خلال التوعية بالصحة النفسية، وتعزيز الوعي المبكر، والتعاون المستمر.</p>\n\n\n\n<p class=\"wp-block-paragraph\">تمثل الشراكة مع المدرسة الأمريكية للإبداع العلمي – مليحة أول شراكة مدرسية رسمية لنفسي هيلث في الإمارات، وخطوة مهمة في توسيع نطاق عملها في مجال الصحة النفسية المدرسية ورفاهية الطلاب.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وتكتسب هذه الخطوة أهمية إضافية بالنسبة إلى مؤسسي نفسي هيلث المشاركين، سامي صواف وطيب حسن، باعتبارهما من خريجي ASCS.</p>\n\n\n\n<p class=\"wp-block-paragraph\">فبعد سنوات من كونهما جزءًا من مجتمع ASCS كطلاب، يعودان اليوم من خلال نفسي هيلث للمساهمة في دعم جيل جديد من الطلاب والأسر والمعلمين.</p>\n\n\n\n<p class=\"wp-block-paragraph\">وبالنسبة إلى طيب حسن، الذي نشأ وعاش في الشارقة، تمثل هذه الشراكة لحظة تعكس رحلة متكاملة؛ من النمو داخل المجتمع المحلي إلى المساهمة في بناء شركة إماراتية للصحة النفسية، ثم العودة إلى المجتمع نفسه للمساعدة في دعم صحة ورفاهية أفراده.</p>\n\n\n\n<p class=\"wp-block-paragraph\">كما ستوفر هذه الشراكة فرصة لتطوير نموذج عملي يمكن الاستفادة منه والتعلم منه في بناء شراكات مستقبلية للصحة النفسية المدرسية وبرامج رفاهية الطلاب في مختلف أنحاء الإمارات.</p>\n\n\n\n<p class=\"wp-block-paragraph\">تفخر نفسي هيلث بشراكتها مع ASCS مليحة، وتتطلع إلى تنفيذ مبادرات مؤثرة في مجال الصحة النفسية والرفاهية لخدمة الطلاب والمعلمين وأولياء الأمور.</p>\n\n\n\n<p class=\"wp-block-paragraph\">معًا، تهدف نفسي هيلث وASCS مليحة إلى المساهمة في بناء بيئة مدرسية يشعر فيها الطلاب بأنهم أكثر وعيًا، ودعمًا، وثقة في التعامل مع صحتهم النفسية ورفاهيتهم.</p>\n\t\t\t\t</div>\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2371",
@@ -912,6 +911,547 @@
         "textEditorText2": "\n\t\t\t\t\t\t\t\t\tUpdated:14/08/2026 12:00 ص\t\t\t\t\t\t\t\t",
         "html_22d47d2": "\n\t\t\t\t<div class=\"elementor-element elementor-element-fb1a284 elementor-widget elementor-widget-image\" data-id=\"fb1a284\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.avif\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.webp\"><img decoding=\"async\" loading=\"lazy\" width=\"225\" height=\"70\" src=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png\" class=\"attachment-large size-large wp-image-958\" alt=\"str logo\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
       }
-    ]
+    ],
+    "newsContent": {
+      "title": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
+      "sources": [
+        {
+          "attrs": {
+            "type": "image/avif",
+            "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg.avif 2048w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        },
+        {
+          "attrs": {
+            "type": "image/webp",
+            "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg.webp 2048w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        }
+      ],
+      "image": {
+        "attrs": {
+          "decoding": "async",
+          "loading": "lazy",
+          "width": "1024",
+          "height": "768",
+          "src": "/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg",
+          "class": "attachment-large size-large wp-image-3186",
+          "alt": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
+          "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-1-2048x1537.jpg 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      },
+      "bodyBlocks": [
+        {
+          "text": "\n\t\t\t\t\t\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "سرّ نفسي هيلث (Nafsi Health) الإعلان عن شراكة جديدة مع المدرسة الأمريكية للإبداع العلمي – مليحة (ASCS Maliha) في الشارقة، وذلك من خلال توقيع مذكرة تفاهم (MOU) بتاريخ 31 أغسطس 2026 في حرم المدرسة."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "تضع مذكرة التفاهم إطارًا للتعاون بين نفسي هيلث وASCS مليحة في مجالات برامج رفاهية الطلاب، وورش عمل الصحة النفسية، وتطوير مهارات المعلمين، ومبادرات التوعية الموجهة إلى الطلاب والمعلمين وأولياء الأمور."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وتحمل هذه الشراكة أهمية خاصة بالنسبة إلى نفسي هيلث، إذ إن المؤسسين المشاركين لنفسي هيلث، سامي صواف وطيب حسن، من خريجي ASCS، مما يجعل أول شراكة مدرسية لنفسي هيلث عودةً إلى مجتمع كان جزءًا من سنواتهما الدراسية وتكوّنهما المبكر."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وبالنسبة إلى طيب حسن، الذي عاش في الشارقة طوال حياته، تمثل هذه الشراكة أيضًا لحظة ذات معنى خاص؛ إذ تعود الشركة التي ساهم في تأسيسها إلى المجتمع الذي نشأ فيه، بهدف دعم جيل جديد من الطلاب وتعزيز الصحة النفسية في البيئة التعليمية."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "دعم رفاهية الطلاب والصحة النفسية في المدارس"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "من خلال هذه الشراكة، ستعمل نفسي هيلث وASCS مليحة معًا على تنفيذ مبادرات تهدف إلى تعزيز الصحة النفسية والرفاهية داخل المجتمع المدرسي."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وتشمل مجالات التعاون:"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "• ورش عمل في الصحة النفسية للطلاب"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "• برامج رفاهية الطلاب والمجتمع المدرسي"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "• حملات ومبادرات للتوعية بالصحة النفسية"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "• مبادرات للتواصل والمشاركة مع أولياء الأمور"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "• برامج التطوير المهني للمعلمين والكوادر التعليمية"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "يعتمد نهج نفسي هيلث على الرعاية النفسية القائمة على الأدلة العلمية، مع إدراك أن الدعم الفعّال للصحة النفسية يجب أن يكون سهل الوصول، وعمليًا، وملائمًا ثقافيًا للمجتمعات التي يخدمها."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وبالنسبة إلى الطلاب، يمكن أن تساعد التوعية المبكرة بالصحة النفسية على تطوير الوعي بالمشاعر، وبناء استراتيجيات صحية للتعامل مع الضغوط والتحديات، وفهم متى وكيف يمكن طلب الدعم المتخصص."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "أما بالنسبة إلى المعلمين وأولياء الأمور، فإن تعزيز الوعي بالصحة النفسية يمكن أن يساعد على بناء شبكة دعم أقوى حول الأطفال واليافعين، سواء داخل الفصل الدراسي أو خارجه."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "أهمية الصحة النفسية المدرسية في الإمارات"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "تلعب المدارس دورًا مهمًا ليس فقط في التطور الأكاديمي للطلاب، وإنما أيضًا في نموهم النفسي والاجتماعي والعاطفي."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "ويقضي الأطفال واليافعون جزءًا كبيرًا من سنواتهم التكوينية داخل البيئة التعليمية، مما يجعل المدارس بيئة مهمة للتوعية بالصحة النفسية والوقاية والتدخل المبكر."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "يمكن أن تساعد برامج الصحة النفسية المدرسية في الإمارات على بناء بيئات تعليمية يتم فيها التعامل مع الرفاهية النفسية باعتبارها جزءًا أساسيًا من نمو الطالب وتطوره، وليس جانبًا منفصلًا عن التعليم."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "كما يمكن للمبادرات المدرسية في مجال الصحة النفسية أن تساعد الطلاب على تطوير المفردات والمهارات اللازمة لفهم مشاعرهم بشكل أفضل، والتعرف على التحديات النفسية، ومعرفة كيفية الوصول إلى الدعم المناسب عند الحاجة."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "ومن خلال الجمع بين خبرات المتخصصين في الصحة النفسية والمعلمين وأولياء الأمور، يمكن للمدارس بناء نهج أكثر وعيًا وتكاملًا لدعم الصحة النفسية ورفاهية الطلاب."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "اليوم العالمي للصحة النفسية 2026: الاستماع إلى أصوات الشباب"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "تأتي هذه الشراكة بالتزامن مع استعداد المجتمعات حول العالم لإحياء اليوم العالمي للصحة النفسية في 10 أكتوبر 2026."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "ويركّز شعار هذا العام، «الإنصات إلى التجارب الحياتية: أصوات حقيقية، تغيير حقيقي»، على أهمية أن تسهم تجارب الأفراد ووجهات نظرهم في تشكيل خدمات ودعم وقرارات الصحة النفسية التي تؤثر في حياتهم."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وتكتسب هذه الفكرة أهمية خاصة عند العمل مع الأطفال واليافعين."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "فدعم الصحة النفسية للطلاب لا ينبغي أن يقتصر على تقديم البرامج للطلاب فقط، بل يجب أن يشمل أيضًا الاستماع إليهم وإلى المعلمين وأولياء الأمور لفهم التحديات التي يواجهونها بصورة أفضل، والتعرّف إلى أشكال الدعم الأكثر فائدة وملاءمة لاحتياجاتهم."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "ومع تطور التعاون بين نفسي هيلث وASCS مليحة، سيكون من المهم توفير مساحات تتيح للمجتمع المدرسي الأوسع المشاركة في هذا الحوار، بما يساعد على تصميم مبادرات للصحة النفسية تكون ملائمة، وعملية، ومستجيبة للاحتياجات الفعلية للطلاب والأسر والكوادر التعليمية."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "شراكة تعكس ارتباطًا خاصًا بالشارقة"
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "بالنسبة إلى نفسي هيلث، لا يقتصر دعم الصحة النفسية على العلاج والاستشارات الفردية، بل يشمل أيضًا العمل مع المجتمعات التي يعيش فيها الأفراد ويتعلمون وينمون من خلال التوعية بالصحة النفسية، وتعزيز الوعي المبكر، والتعاون المستمر."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "تمثل الشراكة مع المدرسة الأمريكية للإبداع العلمي – مليحة أول شراكة مدرسية رسمية لنفسي هيلث في الإمارات، وخطوة مهمة في توسيع نطاق عملها في مجال الصحة النفسية المدرسية ورفاهية الطلاب."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وتكتسب هذه الخطوة أهمية إضافية بالنسبة إلى مؤسسي نفسي هيلث المشاركين، سامي صواف وطيب حسن، باعتبارهما من خريجي ASCS."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "فبعد سنوات من كونهما جزءًا من مجتمع ASCS كطلاب، يعودان اليوم من خلال نفسي هيلث للمساهمة في دعم جيل جديد من الطلاب والأسر والمعلمين."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "وبالنسبة إلى طيب حسن، الذي نشأ وعاش في الشارقة، تمثل هذه الشراكة لحظة تعكس رحلة متكاملة؛ من النمو داخل المجتمع المحلي إلى المساهمة في بناء شركة إماراتية للصحة النفسية، ثم العودة إلى المجتمع نفسه للمساعدة في دعم صحة ورفاهية أفراده."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "كما ستوفر هذه الشراكة فرصة لتطوير نموذج عملي يمكن الاستفادة منه والتعلم منه في بناء شراكات مستقبلية للصحة النفسية المدرسية وبرامج رفاهية الطلاب في مختلف أنحاء الإمارات."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "تفخر نفسي هيلث بشراكتها مع ASCS مليحة، وتتطلع إلى تنفيذ مبادرات مؤثرة في مجال الصحة النفسية والرفاهية لخدمة الطلاب والمعلمين وأولياء الأمور."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "معًا، تهدف نفسي هيلث وASCS مليحة إلى المساهمة في بناء بيئة مدرسية يشعر فيها الطلاب بأنهم أكثر وعيًا، ودعمًا، وثقة في التعامل مع صحتهم النفسية ورفاهيتهم."
+            }
+          ]
+        },
+        {
+          "text": "\n\t\t\t\t"
+        }
+      ]
+    }
   }
 }

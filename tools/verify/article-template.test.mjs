@@ -27,8 +27,12 @@ test('both news templates get the copy-link script during generation', async () 
   const { newsShareScript } = await import('../source/news-share-script.mjs');
   const root = '<div id={"content"} className={"site-content"}>';
   for (const name of ['SinglePost3164', 'SinglePost3172']) {
-    const result = migrateArticleTemplate(name, root + '</div>');
+    const field = name === 'SinglePost3164' ? 'html_71b79ea' : 'html_1d588dc';
+    const content = `dangerouslySetInnerHTML={{ __html: p.${field} }} />`;
+    const result = migrateArticleTemplate(name, root + content + '</div>');
     assert.ok(result.includes(JSON.stringify(newsShareScript)), name);
-    assert.throws(() => migrateArticleTemplate(name, '<div>'), /share script/);
+    assert.ok(result.includes('<NewsContent content={p.newsContent}'), name);
+    assert.throws(() => migrateArticleTemplate(name, content), /share script/);
+    assert.throws(() => migrateArticleTemplate(name, root), /news content/);
   }
 });

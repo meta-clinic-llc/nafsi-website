@@ -783,7 +783,6 @@
   "data": {
     "postClass": "elementor elementor-3172 elementor-location-single post-2383 news type-news status-publish has-post-thumbnail hentry ast-article-single",
     "buttonHref": "/ar/news/%d9%81%d9%86-%d9%82%d9%88%d9%84-%d9%84%d8%a7/",
-    "html_1d588dc": "\n\t\t\t\t<div class=\"elementor-element elementor-element-4a132ba elementor-widget elementor-widget-html\" data-id=\"4a132ba\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    const shareBtn = document.getElementById('share-button');\n\n    if (shareBtn) {\n        shareBtn.addEventListener('click', function (e) {\n            e.preventDefault(); // منع الانتقال للرابط\n\n            // نسخ رابط الصفحة الحالية إلى الحافظة\n            navigator.clipboard.writeText(window.location.href).then(function () {\n                // تغيير نص الزر مؤقتاً لتأكيد النسخ\n                const textSpan = shareBtn.querySelector('.elementor-button-text');\n                const originalText = textSpan ? textSpan.innerText : shareBtn.innerText;\n\n                if (textSpan) {\n                    textSpan.innerText = 'Copied!';\n                } else {\n                    shareBtn.innerText = 'Copied!';\n                }\n\n                setTimeout(function () {\n                    if (textSpan) {\n                        textSpan.innerText = originalText;\n                    } else {\n                        shareBtn.innerText = originalText;\n                    }\n                }, 2000);\n            }).catch(function (err) {\n                console.error('Could not copy text: ', err);\n            });\n        });\n    }\n});\n</script>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c68e0f0 elementor-widget elementor-widget-image\" data-id=\"c68e0f0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.avif 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.avif 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.avif 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.avif 1299w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.webp 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.webp 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.webp 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.webp 1299w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><img decoding=\"async\" loading=\"lazy\" width=\"1024\" height=\"669\" src=\"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png\" class=\"attachment-large size-large wp-image-909\" alt=\"The Art of Saying &quot;No&quot; - Protect Your Mental Health\" srcset=\"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-4909298 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"4909298\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">فن قول “لا”</h1>\t\t\t\t</div>\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2371",
@@ -905,6 +904,39 @@
         "textEditorText2": "\n\t\t\t\t\t\t\t\t\tUpdated:14/08/2026 12:00 ص\t\t\t\t\t\t\t\t",
         "html_22d47d2": "\n\t\t\t\t<div class=\"elementor-element elementor-element-fb1a284 elementor-widget elementor-widget-image\" data-id=\"fb1a284\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.avif\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.webp\"><img decoding=\"async\" loading=\"lazy\" width=\"225\" height=\"70\" src=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png\" class=\"attachment-large size-large wp-image-958\" alt=\"str logo\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
       }
-    ]
+    ],
+    "newsContent": {
+      "title": "فن قول “لا”",
+      "sources": [
+        {
+          "attrs": {
+            "type": "image/avif",
+            "srcset": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.avif 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.avif 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.avif 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.avif 1299w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        },
+        {
+          "attrs": {
+            "type": "image/webp",
+            "srcset": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.webp 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.webp 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.webp 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.webp 1299w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        }
+      ],
+      "image": {
+        "attrs": {
+          "decoding": "async",
+          "loading": "lazy",
+          "width": "1024",
+          "height": "669",
+          "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
+          "class": "attachment-large size-large wp-image-909",
+          "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
+          "srcset": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      },
+      "bodyBlocks": null
+    }
   }
 }

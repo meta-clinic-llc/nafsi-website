@@ -783,7 +783,6 @@
   "data": {
     "postClass": "elementor elementor-3172 elementor-location-single post-2381 news type-news status-publish has-post-thumbnail hentry ast-article-single",
     "buttonHref": "/ar/news/%d8%a7%d9%84%d9%85%d9%84%d8%b0%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b0%d9%86%d8%a8%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%86%d8%b4%d8%b9%d8%b1-%d8%a8%d8%a7%d9%84%d8%b0%d9%86%d8%a8-%d8%a3%d8%ab%d9%86/",
-    "html_1d588dc": "\n\t\t\t\t<div class=\"elementor-element elementor-element-4a132ba elementor-widget elementor-widget-html\" data-id=\"4a132ba\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    const shareBtn = document.getElementById('share-button');\n\n    if (shareBtn) {\n        shareBtn.addEventListener('click', function (e) {\n            e.preventDefault(); // منع الانتقال للرابط\n\n            // نسخ رابط الصفحة الحالية إلى الحافظة\n            navigator.clipboard.writeText(window.location.href).then(function () {\n                // تغيير نص الزر مؤقتاً لتأكيد النسخ\n                const textSpan = shareBtn.querySelector('.elementor-button-text');\n                const originalText = textSpan ? textSpan.innerText : shareBtn.innerText;\n\n                if (textSpan) {\n                    textSpan.innerText = 'Copied!';\n                } else {\n                    shareBtn.innerText = 'Copied!';\n                }\n\n                setTimeout(function () {\n                    if (textSpan) {\n                        textSpan.innerText = originalText;\n                    } else {\n                        shareBtn.innerText = originalText;\n                    }\n                }, 2000);\n            }).catch(function (err) {\n                console.error('Could not copy text: ', err);\n            });\n        });\n    }\n});\n</script>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c68e0f0 elementor-widget elementor-widget-image\" data-id=\"c68e0f0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.avif 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.avif 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.avif 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.avif 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.avif 1625w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.webp 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.webp 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.webp 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.webp 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.webp 1625w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><img decoding=\"async\" loading=\"lazy\" width=\"1024\" height=\"560\" src=\"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png\" class=\"attachment-large size-large wp-image-913\" alt=\"Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1\" srcset=\"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png 1625w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-4909298 elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"4909298\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">الملذات المذنبة: لماذا نشعر بالذنب أثناء الحصول على المتعة؟</h1>\t\t\t\t</div>\n\t\t\t\t",
     "cards": [
       {
         "card": "Card2371",
@@ -905,6 +904,39 @@
         "textEditorText2": "\n\t\t\t\t\t\t\t\t\tUpdated:14/08/2026 12:00 ص\t\t\t\t\t\t\t\t",
         "html_22d47d2": "\n\t\t\t\t<div class=\"elementor-element elementor-element-fb1a284 elementor-widget elementor-widget-image\" data-id=\"fb1a284\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.avif\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png.webp\"><img decoding=\"async\" loading=\"lazy\" width=\"225\" height=\"70\" src=\"/wp-content/uploads/2026/08/Frame-1410106061-2.png\" class=\"attachment-large size-large wp-image-958\" alt=\"str logo\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
       }
-    ]
+    ],
+    "newsContent": {
+      "title": "الملذات المذنبة: لماذا نشعر بالذنب أثناء الحصول على المتعة؟",
+      "sources": [
+        {
+          "attrs": {
+            "type": "image/avif",
+            "srcset": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.avif 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.avif 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.avif 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.avif 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.avif 1625w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        },
+        {
+          "attrs": {
+            "type": "image/webp",
+            "srcset": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.webp 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.webp 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.webp 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.webp 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.webp 1625w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        }
+      ],
+      "image": {
+        "attrs": {
+          "decoding": "async",
+          "loading": "lazy",
+          "width": "1024",
+          "height": "560",
+          "src": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png",
+          "class": "attachment-large size-large wp-image-913",
+          "alt": "Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1",
+          "srcset": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png 1625w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      },
+      "bodyBlocks": null
+    }
   }
 }

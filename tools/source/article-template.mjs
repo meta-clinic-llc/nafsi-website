@@ -9,6 +9,9 @@ function replaceExactlyOnce(jsx, oldValue, newValue, label) {
 export function migrateArticleTemplate(name, jsx) {
   if (['SinglePost3164', 'SinglePost3172'].includes(name)) {
     const root = '<div id={"content"} className={"site-content"}>';
+    const field = name === 'SinglePost3164' ? 'html_71b79ea' : 'html_1d588dc';
+    const locale = name === 'SinglePost3164' ? 'en' : 'ar';
+    jsx = replaceExactlyOnce(jsx, `dangerouslySetInnerHTML={{ __html: p.${field} }} />`, `><NewsContent content={p.newsContent} locale={${JSON.stringify(locale)}} /></div>`, `${name} news content`);
     return replaceExactlyOnce(jsx, root,
       `${root}\n      <script dangerouslySetInnerHTML={{ __html: ${JSON.stringify(newsShareScript)} }} />`,
       `${name} share script`);

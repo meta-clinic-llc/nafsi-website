@@ -795,7 +795,6 @@
   "data": {
     "postClass": "elementor elementor-3164 elementor-location-single post-3162 news type-news status-publish has-post-thumbnail hentry ast-article-single",
     "buttonHref": "/news/nafsi-health-partners-with-ascs-maliha-to-advance-school-mental-health-student-wellbeing-in-the-uae/",
-    "html_71b79ea": "\n\t\t\t\t<div class=\"elementor-element elementor-element-7bd886e elementor-widget elementor-widget-html\" data-id=\"7bd886e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    const shareBtn = document.getElementById('share-button');\n\n    if (shareBtn) {\n        shareBtn.addEventListener('click', function (e) {\n            e.preventDefault(); // منع الانتقال للرابط\n\n            // نسخ رابط الصفحة الحالية إلى الحافظة\n            navigator.clipboard.writeText(window.location.href).then(function () {\n                // تغيير نص الزر مؤقتاً لتأكيد النسخ\n                const textSpan = shareBtn.querySelector('.elementor-button-text');\n                const originalText = textSpan ? textSpan.innerText : shareBtn.innerText;\n\n                if (textSpan) {\n                    textSpan.innerText = 'Copied!';\n                } else {\n                    shareBtn.innerText = 'Copied!';\n                }\n\n                setTimeout(function () {\n                    if (textSpan) {\n                        textSpan.innerText = originalText;\n                    } else {\n                        shareBtn.innerText = originalText;\n                    }\n                }, 2000);\n            }).catch(function (err) {\n                console.error('Could not copy text: ', err);\n            });\n        });\n    }\n});\n</script>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c44c252 elementor-widget elementor-widget-image\" data-id=\"c44c252\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.avif 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.webp 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"><img decoding=\"async\" loading=\"lazy\" width=\"1024\" height=\"768\" src=\"/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg\" class=\"attachment-large size-large wp-image-3185\" alt=\"Nafsi Health Partners with ASCS Maliha to Advance School Mental Health &amp; Student Wellbeing in the UAE\" srcset=\"/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg 2048w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-53691cf elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"53691cf\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Nafsi Health Partners with ASCS Maliha to Advance School Mental Health &amp; Student Wellbeing in the UAE</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-14089da elementor-widget elementor-widget-theme-post-content\" data-id=\"14089da\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-content.default\">\n\t\t\t\t\t\n<p class=\"wp-block-paragraph\">Nafsi Health has announced a new partnership with American School of Creative Science (ASCS) Maliha in Sharjah to support school mental health, student wellbeing and mental health awareness across the wider school community.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The partnership was formalised through the signing of a Memorandum of Understanding (MOU) on 31 August 2026 at the ASCS Maliha campus.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The MOU establishes a framework for Nafsi Health and ASCS Maliha to collaborate on student wellbeing programs, mental health workshops, educator development and awareness initiatives for students, teachers and parents.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The partnership also carries particular personal significance for Nafsi Health. Nafsi’s co-founders, Sammy Sawaf and Tayeb Hassan, are both alumni of Creative Science Schools, making Nafsi Health’s first school partnership a return to a community that formed part of their own early years.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For Tayeb, who has lived in Sharjah his entire life, the partnership is also a particularly meaningful full-circle moment: building a UAE mental health company and returning to support students within the community in which he grew up.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Supporting Student Wellbeing and Mental Health in Schools</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Through the partnership, Nafsi Health and ASCS Maliha will work together on initiatives designed to strengthen mental health and wellbeing across the school community.</p>\n\n\n\n<p class=\"wp-block-paragraph\">These will include mental health workshops for students, wellbeing programs, mental health awareness campaigns, parent engagement and professional development for educators.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nafsi Health’s approach is grounded in evidence-based psychological care while recognising that effective mental health support must also be accessible, practical and culturally relevant to the communities it serves.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For students, early mental health education can help develop emotional awareness, healthy coping strategies and a better understanding of when and how to seek additional support.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For teachers and parents, greater mental health awareness can help strengthen the support network surrounding young people both inside and outside the classroom.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Why School Mental Health Matters in the UAE</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Schools play an important role not only in students’ academic development, but also in their emotional, social and psychological wellbeing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Young people spend a significant part of their formative years within educational environments, making schools an important setting for mental health awareness, prevention and early support.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Effective school mental health programs in the UAE can help create environments where wellbeing is understood as an integral part of a student’s overall development rather than something separate from education.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Mental health initiatives in schools can also help students develop the language and confidence to better understand their emotions, recognise challenges and access support when needed.</p>\n\n\n\n<p class=\"wp-block-paragraph\">By bringing together mental health professionals, educators and families, schools can build a more informed and supportive approach to student wellbeing.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>World Mental Health Day 2026: Listening to Young People</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">The partnership comes as communities around the world prepare to mark World Mental Health Day on 10 October 2026.</p>\n\n\n\n<p class=\"wp-block-paragraph\">This year’s World Mental Health Day theme, “Lived experiences heard: real voices, real change,” highlights the importance of ensuring that people’s own experiences help shape the mental health support, services and decisions that affect them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">That principle is particularly relevant when working with young people.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Supporting student mental health should not only mean delivering programmes to students. It should also mean listening to students, educators and families to better understand the challenges they experience and the types of support that are most meaningful to them.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As Nafsi Health and ASCS Maliha develop their work together, creating opportunities for the wider school community to contribute to that conversation will form an important part of building mental health initiatives that are relevant, practical and responsive.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>A Full-Circle Partnership in Sharjah</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">For Nafsi Health, meaningful mental health support extends beyond individual therapy and clinical consultations.</p>\n\n\n\n<p class=\"wp-block-paragraph\">It also involves working directly with the communities in which people live, learn and grow through mental health education, early awareness and ongoing collaboration.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The partnership with American School of Creative Science Maliha marks Nafsi Health’s first formal school partnership in the UAE and an important step in expanding its work into school mental health and student wellbeing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For Nafsi co-founders Sammy Sawaf and Tayeb Hassan, beginning that journey with ASCS gives the partnership an additional significance.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Years after being students within the ASCS community themselves, they are returning through Nafsi Health to support a new generation of students, families and educators.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The collaboration will also provide an opportunity to develop and learn from a model that can inform future school mental health partnerships and student wellbeing programs across the UAE.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Nafsi Health is proud to partner with ASCS Maliha and looks forward to delivering meaningful mental health initiatives for its students, educators and families.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Together, Nafsi Health and ASCS Maliha aim to help create a school environment where students feel informed, supported and empowered to prioritise their mental wellbeing.</p>\n\t\t\t\t</div>\n\t\t\t\t",
     "cards": [
       {
         "card": "Card961",
@@ -917,6 +916,515 @@
         "textEditorText2": "\n\t\t\t\t\t\t\t\t\tUpdated:19/08/2026 12:00 am\t\t\t\t\t\t\t\t",
         "html_22d47d2": "\n\t\t\t\t<div class=\"elementor-element elementor-element-fb1a284 elementor-widget elementor-widget-image\" data-id=\"fb1a284\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png.avif 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png.avif 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png.webp 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png.webp 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"><img decoding=\"async\" loading=\"lazy\" width=\"392\" height=\"70\" src=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png\" class=\"attachment-large size-large wp-image-944\" alt=\"khaleej-times-logo\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
       }
-    ]
+    ],
+    "newsContent": {
+      "title": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+      "sources": [
+        {
+          "attrs": {
+            "type": "image/avif",
+            "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.avif 2048w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        },
+        {
+          "attrs": {
+            "type": "image/webp",
+            "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.webp 2048w",
+            "sizes": "(max-width: 1024px) 100vw, 1024px"
+          }
+        }
+      ],
+      "image": {
+        "attrs": {
+          "decoding": "async",
+          "loading": "lazy",
+          "width": "1024",
+          "height": "768",
+          "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
+          "class": "attachment-large size-large wp-image-3185",
+          "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+          "srcset": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      },
+      "bodyBlocks": [
+        {
+          "text": "\n\t\t\t\t\t\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Nafsi Health has announced a new partnership with American School of Creative Science (ASCS) Maliha in Sharjah to support school mental health, student wellbeing and mental health awareness across the wider school community."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The partnership was formalised through the signing of a Memorandum of Understanding (MOU) on 31 August 2026 at the ASCS Maliha campus."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The MOU establishes a framework for Nafsi Health and ASCS Maliha to collaborate on student wellbeing programs, mental health workshops, educator development and awareness initiatives for students, teachers and parents."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The partnership also carries particular personal significance for Nafsi Health. Nafsi’s co-founders, Sammy Sawaf and Tayeb Hassan, are both alumni of Creative Science Schools, making Nafsi Health’s first school partnership a return to a community that formed part of their own early years."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "For Tayeb, who has lived in Sharjah his entire life, the partnership is also a particularly meaningful full-circle moment: building a UAE mental health company and returning to support students within the community in which he grew up."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "Supporting Student Wellbeing and Mental Health in Schools"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Through the partnership, Nafsi Health and ASCS Maliha will work together on initiatives designed to strengthen mental health and wellbeing across the school community."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "These will include mental health workshops for students, wellbeing programs, mental health awareness campaigns, parent engagement and professional development for educators."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Nafsi Health’s approach is grounded in evidence-based psychological care while recognising that effective mental health support must also be accessible, practical and culturally relevant to the communities it serves."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "For students, early mental health education can help develop emotional awareness, healthy coping strategies and a better understanding of when and how to seek additional support."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "For teachers and parents, greater mental health awareness can help strengthen the support network surrounding young people both inside and outside the classroom."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "Why School Mental Health Matters in the UAE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Schools play an important role not only in students’ academic development, but also in their emotional, social and psychological wellbeing."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Young people spend a significant part of their formative years within educational environments, making schools an important setting for mental health awareness, prevention and early support."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Effective school mental health programs in the UAE can help create environments where wellbeing is understood as an integral part of a student’s overall development rather than something separate from education."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Mental health initiatives in schools can also help students develop the language and confidence to better understand their emotions, recognise challenges and access support when needed."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "By bringing together mental health professionals, educators and families, schools can build a more informed and supportive approach to student wellbeing."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "World Mental Health Day 2026: Listening to Young People"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The partnership comes as communities around the world prepare to mark World Mental Health Day on 10 October 2026."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "This year’s World Mental Health Day theme, “Lived experiences heard: real voices, real change,” highlights the importance of ensuring that people’s own experiences help shape the mental health support, services and decisions that affect them."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "That principle is particularly relevant when working with young people."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Supporting student mental health should not only mean delivering programmes to students. It should also mean listening to students, educators and families to better understand the challenges they experience and the types of support that are most meaningful to them."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "As Nafsi Health and ASCS Maliha develop their work together, creating opportunities for the wider school community to contribute to that conversation will form an important part of building mental health initiatives that are relevant, practical and responsive."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "A Full-Circle Partnership in Sharjah"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "For Nafsi Health, meaningful mental health support extends beyond individual therapy and clinical consultations."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "It also involves working directly with the communities in which people live, learn and grow through mental health education, early awareness and ongoing collaboration."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The partnership with American School of Creative Science Maliha marks Nafsi Health’s first formal school partnership in the UAE and an important step in expanding its work into school mental health and student wellbeing."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "For Nafsi co-founders Sammy Sawaf and Tayeb Hassan, beginning that journey with ASCS gives the partnership an additional significance."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Years after being students within the ASCS community themselves, they are returning through Nafsi Health to support a new generation of students, families and educators."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "The collaboration will also provide an opportunity to develop and learn from a model that can inform future school mental health partnerships and student wellbeing programs across the UAE."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Nafsi Health is proud to partner with ASCS Maliha and looks forward to delivering meaningful mental health initiatives for its students, educators and families."
+            }
+          ]
+        },
+        {
+          "text": "\n\n\n\n"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "wp-block-paragraph"
+          },
+          "children": [
+            {
+              "text": "Together, Nafsi Health and ASCS Maliha aim to help create a school environment where students feel informed, supported and empowered to prioritise their mental wellbeing."
+            }
+          ]
+        },
+        {
+          "text": "\n\t\t\t\t"
+        }
+      ]
+    }
   }
 }

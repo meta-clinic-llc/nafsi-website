@@ -758,7 +758,6 @@
   "data": {
     "postClass": "elementor elementor-3164 elementor-location-single post-955 news type-news status-publish has-post-thumbnail hentry ast-article-single",
     "buttonHref": "/news/what-to-do-when-fomo-gets-real-uae-experts-explain-how-feeling-left-out-can-be-exhausting/",
-    "html_71b79ea": "\n\t\t\t\t<div class=\"elementor-element elementor-element-7bd886e elementor-widget elementor-widget-html\" data-id=\"7bd886e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<script>\ndocument.addEventListener('DOMContentLoaded', function () {\n    const shareBtn = document.getElementById('share-button');\n\n    if (shareBtn) {\n        shareBtn.addEventListener('click', function (e) {\n            e.preventDefault(); // منع الانتقال للرابط\n\n            // نسخ رابط الصفحة الحالية إلى الحافظة\n            navigator.clipboard.writeText(window.location.href).then(function () {\n                // تغيير نص الزر مؤقتاً لتأكيد النسخ\n                const textSpan = shareBtn.querySelector('.elementor-button-text');\n                const originalText = textSpan ? textSpan.innerText : shareBtn.innerText;\n\n                if (textSpan) {\n                    textSpan.innerText = 'Copied!';\n                } else {\n                    shareBtn.innerText = 'Copied!';\n                }\n\n                setTimeout(function () {\n                    if (textSpan) {\n                        textSpan.innerText = originalText;\n                    } else {\n                        shareBtn.innerText = originalText;\n                    }\n                }, 2000);\n            }).catch(function (err) {\n                console.error('Could not copy text: ', err);\n            });\n        });\n    }\n});\n</script>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c44c252 elementor-widget elementor-widget-image\" data-id=\"c44c252\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w\" sizes=\"(max-width: 988px) 100vw, 988px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w\" sizes=\"(max-width: 988px) 100vw, 988px\"><img decoding=\"async\" loading=\"lazy\" width=\"988\" height=\"549\" src=\"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png\" class=\"attachment-large size-large wp-image-917\" alt=\"What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left\" srcset=\"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w\" sizes=\"(max-width: 988px) 100vw, 988px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-53691cf elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"53691cf\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">What to do when Fomo gets real: UAE experts explain how feeling left out can be ‘exhausting’</h1>\t\t\t\t</div>\n\t\t\t\t",
     "cards": [
       {
         "card": "Card961",
@@ -880,6 +879,39 @@
         "textEditorText2": "\n\t\t\t\t\t\t\t\t\tUpdated:19/08/2026 12:00 am\t\t\t\t\t\t\t\t",
         "html_22d47d2": "\n\t\t\t\t<div class=\"elementor-element elementor-element-fb1a284 elementor-widget elementor-widget-image\" data-id=\"fb1a284\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<picture><source type=\"image/avif\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png.avif 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png.avif 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"><source type=\"image/webp\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png.webp 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png.webp 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"><img decoding=\"async\" loading=\"lazy\" width=\"392\" height=\"70\" src=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png\" class=\"attachment-large size-large wp-image-944\" alt=\"khaleej-times-logo\" srcset=\"/wp-content/uploads/2026/08/khaleej-times-logo-1-2.png 392w, /wp-content/uploads/2026/08/khaleej-times-logo-1-2-300x54.png 300w\" sizes=\"(max-width: 392px) 100vw, 392px\"></picture>\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t"
       }
-    ]
+    ],
+    "newsContent": {
+      "title": "What to do when Fomo gets real: UAE experts explain how feeling left out can be ‘exhausting’",
+      "sources": [
+        {
+          "attrs": {
+            "type": "image/avif",
+            "srcset": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w",
+            "sizes": "(max-width: 988px) 100vw, 988px"
+          }
+        },
+        {
+          "attrs": {
+            "type": "image/webp",
+            "srcset": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w",
+            "sizes": "(max-width: 988px) 100vw, 988px"
+          }
+        }
+      ],
+      "image": {
+        "attrs": {
+          "decoding": "async",
+          "loading": "lazy",
+          "width": "988",
+          "height": "549",
+          "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+          "class": "attachment-large size-large wp-image-917",
+          "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left",
+          "srcset": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w",
+          "sizes": "(max-width: 988px) 100vw, 988px"
+        }
+      },
+      "bodyBlocks": null
+    }
   }
 }

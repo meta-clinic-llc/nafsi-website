@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import NewsContent from "../core/NewsContent.mjs";
 import * as Cards from "./cards/index.js";
 
 export default function SinglePost3172({ p }) {
@@ -50,7 +51,7 @@ export default function SinglePost3172({ p }) {
                     {" "}
                   </div>
                   {" "}
-                  <div className={"elementor-element elementor-element-1d588dc e-con-full e-flex e-con e-child"} data-id={"1d588dc"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_1d588dc }} />
+                  <div className={"elementor-element elementor-element-1d588dc e-con-full e-flex e-con e-child"} data-id={"1d588dc"} data-element_type={"container"} data-e-type={"container"} ><NewsContent content={p.newsContent} locale={"ar"} /></div>
                   {" "}
                 </div>
                 {" "}
