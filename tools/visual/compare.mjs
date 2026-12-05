@@ -1,5 +1,5 @@
 // Pixel comparison of the live WordPress site against a candidate build.
-// Usage: node tools/visual/compare.mjs --candidate http://127.0.0.1:3207 [--out dir] path [path...]
+// Usage: node tools/visual/compare.mjs --candidate http://127.0.0.1:3207 [--out dir] [--live-reference] path [path...]
 // The shared interception queue serializes all network requests, including
 // resources and redirects, across both captures. Non-GET requests are blocked.
 import { chromium, devices } from "playwright";
@@ -11,6 +11,12 @@ import { createSerialNetwork } from "./serial-network.mjs";
 import { installVisualRoutes } from "./routes.mjs";
 
 const args = process.argv.slice(2);
+const flag = name => {
+  const index = args.indexOf(name);
+  if (index === -1) return false;
+  args.splice(index, 1);
+  return true;
+};
 const option = (name, fallback) => {
   const index = args.indexOf(name);
   if (index === -1) return fallback;
@@ -22,11 +28,13 @@ const candidate = option("--candidate", "http://127.0.0.1:3207");
 const out = option("--out", "verification/visual");
 const only = option("--viewports", "desktop,tablet,mobile").split(",");
 const cacheDir = option("--cache", "verification/wp-cache");
+const liveReference = flag("--live-reference");
 const paths = args.length ? args : ["/"];
 // Reference requests are answered from disk when available. Cache misses and
 // candidate requests go through the same shared queue; there are no retries.
 const snapshot = JSON.parse(await readFile("source/wordpress/index.json", "utf8").catch(() => "{}"));
 const fetchSerially = createSerialNetwork();
+if (liveReference) console.warn("Live reference: uncached GET requests will reach the reference site and may fetch third-party resources. Requests are serialized only within this process; other clients or processes can still overlap. Non-GET requests, WebSockets and known trackers are blocked. A pixel comparison does not verify all interactions or content states.");
 
 const viewports = {
   desktop: { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 },
@@ -129,8 +137,8 @@ const results = [];
 for (const path of paths) {
   const slug = (decodeURIComponent(path).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "") || "home").slice(0, 80);
   for (const name of only) {
-    const a = await capture(browser, reference, path, name, true);
-    const b = await capture(browser, candidate, path, name, candidate === reference);
+    const a = await capture(browser, reference, path, name, !liveReference);
+    const b = await capture(browser, candidate, path, name, candidate === reference && !liveReference);
     const width = Math.max(a.png.width, b.png.width);
     const height = Math.max(a.png.height, b.png.height);
     const diff = new PNG({ width, height });
