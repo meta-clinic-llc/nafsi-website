@@ -1,5 +1,6 @@
 // /ar/الرئيسية/
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
+import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
 export default function ContentP1910() {
   return (
     <div id={"content"} className={"site-content"}>
@@ -25,9 +26,7 @@ export default function ContentP1910() {
                   {" "}
                   <div className={"elementor-element elementor-element-a32c1a8 elementor-widget elementor-widget-html"} data-id={"a32c1a8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <h2 className={"ar-blur-text-reveal"} id={"blurText-ar"}>
-                      {" أَشعر  أفضل مع نفسي "}
-                    </h2>
+                    <HomeHeroHeadline locale={"ar"} />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n.ar-blur-text-reveal {\n font-family: 'Cairo', sans-serif !important;\n  font-size: 78px;\n  font-weight: 400;\n  color: #ffffff;\n  display: flex;\n  flex-wrap: wrap;\n  line-height: 1.2;\n  direction: rtl;\n  column-gap: 13px; \n}\n\n.ar-blur-text-reveal .ar-word {\n  display: inline-block;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: arBlurIn 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n@keyframes arBlurIn {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n" }} />
                     {" "}
@@ -295,9 +294,7 @@ export default function ContentP1910() {
                   {" "}
                   <div className={"elementor-element elementor-element-ca7172d elementor-widget elementor-widget-html"} data-id={"ca7172d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <h2 className={"ar-blur-text-reveal2"} id={"blurText-ar2"}>
-                      {"  أَشعر أفضل مع نفسي "}
-                    </h2>
+                    <HomeHeroHeadline locale={"ar"} mobile />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n.ar-blur-text-reveal2 {\n font-family: 'Cairo', sans-serif !important;\n  font-size: 33px;\n  font-weight: 400;\n  color: #ffffff;\n  display: flex;\n  flex-wrap: wrap;\n  line-height: 1.2;\n  direction: rtl;\n}\n\n.ar-blur-text-reveal2 .ar-word {\n  display: inline-block;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: arBlurIn 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n.ar-blur-text-reveal .ar-whitespace {\n  display: inline-block;\n  flex: 0 0 auto;\n  width: 0.45em;\n}\n\n@keyframes arBlurIn {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n@media (max-width: 767px) {\n  .blur-text-reveal2 {\n    font-size: 33px !important;\n  }\n}\n" }} />
                     {" "}

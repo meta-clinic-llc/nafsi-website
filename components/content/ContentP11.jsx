@@ -1,5 +1,6 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
+import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
 export default function ContentP11() {
   return (
     <div id={"content"} className={"site-content"}>
@@ -25,9 +26,7 @@ export default function ContentP11() {
                   {" "}
                   <div className={"elementor-element elementor-element-a32c1a8 elementor-widget elementor-widget-html"} data-id={"a32c1a8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <h2 className={"blur-text-reveal"} id={"blurText"}>
-                      {"Feel better with Nafsi."}
-                    </h2>
+                    <HomeHeroHeadline locale={"en"} />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n\n.blur-text-reveal {\n  font-family: 'Readex Pro', sans-serif !important;\n  font-size: 76px;\n  font-weight: 400;\n  color: #ffffff;\n  display: block;\n  line-height: 1.2;\n  word-break: normal !important;\n  overflow-wrap: normal !important;\n}\n\n/* الكلمة ككتلة واحدة غير قابلة للتقطيع نهائياً */\n.blur-text-reveal .word {\n  display: inline-block;\n  white-space: nowrap !important;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: blurInWord 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n/* المسافة بين الكلمات */\n.blur-text-reveal .whitespace {\n  display: inline-block;\n  width: 0.3em;\n}\n\n@keyframes blurInWord {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n" }} />
                     {" "}
@@ -295,9 +294,7 @@ export default function ContentP11() {
                   {" "}
                   <div className={"elementor-element elementor-element-ca7172d elementor-widget elementor-widget-html"} data-id={"ca7172d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <h2 className={"blur-text-reveal"} id={"blurText"}>
-                      {"Feel better with Nafsi."}
-                    </h2>
+                    <HomeHeroHeadline locale={"en"} mobile />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n\n.blur-text-reveal {\n  font-family: 'Readex Pro', sans-serif !important;\n  font-size: 76px;\n  font-weight: 400;\n  color: #ffffff;\n  display: block;\n  line-height: 1.2;\n  word-break: normal !important;\n  overflow-wrap: normal !important;\n}\n\n/* الكلمة ككتلة واحدة غير قابلة للتقطيع نهائياً */\n.blur-text-reveal .word {\n  display: inline-block;\n  white-space: nowrap !important;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: blurInWord 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n/* المسافة بين الكلمات */\n.blur-text-reveal .whitespace {\n  display: inline-block;\n  width: 0.3em;\n}\n\n@keyframes blurInWord {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n@media (max-width: 767px) {\n  .blur-text-reveal {\n    font-size: 33px !important;\n  }\n}\n" }} />
                     {" "}
