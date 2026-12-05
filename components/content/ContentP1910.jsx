@@ -1,6 +1,9 @@
 // /ar/الرئيسية/
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeWorksStep from "../core/HomeWorksStep.mjs";
+import homeWorksContent from "../../content/site/home-works.json";
+
 export default function ContentP1910() {
   return (
     <div id={"content"} className={"site-content"}>
@@ -1807,29 +1810,7 @@ export default function ContentP1910() {
                       {" "}
                       <div className={"elementor-element elementor-element-5848180 e-con-full e-flex e-con e-child"} data-id={"5848180"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-d5977de elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"d5977de"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tتصفّح واختر المعالج المناسب لك\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tهل أنت مستعد للعثور على الاختيار الأمثل؟\nاستعرض قائمة المعالجين المرخّصين، وقم بتصنيف النتائج حسب التخصص واللغة والجنس والخبرة، واطّلع على ملفاتهم وتقييماتهم قبل اتخاذ قرارك.\n\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["ar"]} variant={0} step={0} />
                         {" "}
                       </div>
                       {" "}
@@ -1967,29 +1948,7 @@ export default function ContentP1910() {
                       {" "}
                       <div className={"elementor-element elementor-element-2fd9eb5 e-con-full e-flex e-con e-child"} data-id={"2fd9eb5"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-eeb7cb4 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"eeb7cb4"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tاختر الموعد والوقت المناسبين لك\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tجدولك مزدحم؟\nاختر من بين ما يصل إلى ثمانية مواعيد يومية تناسب وقتك، واحجز جلستك فوراً بدون انتظار أو تعقيد.\n\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["ar"]} variant={0} step={1} />
                         {" "}
                       </div>
                       {" "}
@@ -2063,29 +2022,7 @@ export default function ContentP1910() {
                       {" "}
                       <div className={"elementor-element elementor-element-23eec02 e-con-full e-flex e-con e-child"} data-id={"23eec02"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-e9ca70a elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"e9ca70a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tاحضر جلساتك أينما كنت\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tأينما كنت، نحن معك.\nتواصل مع معالجك بأمان في أي وقت عبر التطبيق، باستخدام تسجيل الدخول بالبصمة أو التعرف الحيوي، للوصول السريع والخاص مع الحفاظ الكامل على السرية والخصوصية.\n\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["ar"]} variant={0} step={2} />
                         {" "}
                       </div>
                       {" "}
@@ -2217,29 +2154,7 @@ export default function ContentP1910() {
                       {" "}
                       <div className={"elementor-element elementor-element-72cec7f e-con-full e-flex e-con e-child"} data-id={"72cec7f"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-64aba3e elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"64aba3e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tتابع حالتك المزاجية وتقدّمك\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tهل ترغب في رؤية تطورك؟\nسجّل حالتك المزاجية يوميًا لتحصل على نصائح مخصصة، وتابع تقدّمك النفسي، واكسب مكافآت أثناء بناء عادات صحية أكثر.\n\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["ar"]} variant={0} step={3} />
                         {" "}
                       </div>
                       {" "}
@@ -2269,29 +2184,7 @@ export default function ContentP1910() {
                           {" "}
                           <div className={"elementor-element elementor-element-e7832ee e-con-full e-flex e-con e-child"} data-id={"e7832ee"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-de8eba8 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"de8eba8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tتصفّح واختر المعالج المناسب لك\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tهل أنت مستعد للعثور على الاختيار الأمثل؟\nاستعرض قائمة المعالجين المرخّصين، وقم بتصنيف النتائج حسب التخصص واللغة والجنس والخبرة، واطّلع على ملفاتهم وتقييماتهم قبل اتخاذ قرارك.\n\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["ar"]} variant={1} step={0} />
                             {" "}
                           </div>
                           {" "}
@@ -2313,29 +2206,7 @@ export default function ContentP1910() {
                           {" "}
                           <div className={"elementor-element elementor-element-bab83d1 e-con-full e-flex e-con e-child"} data-id={"bab83d1"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-0b26ae1 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"0b26ae1"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tاختر الموعد والوقت المناسبين لك\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tجدولك مزدحم؟\nاختر من بين ما يصل إلى ثمانية مواعيد يومية تناسب وقتك، واحجز جلستك فوراً بدون انتظار أو تعقيد.\n\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["ar"]} variant={1} step={1} />
                             {" "}
                           </div>
                           {" "}
@@ -2357,29 +2228,7 @@ export default function ContentP1910() {
                           {" "}
                           <div className={"elementor-element elementor-element-4910ac7 e-con-full e-flex e-con e-child"} data-id={"4910ac7"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-d34bc3d elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"d34bc3d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tاحضر جلساتك أينما كنت\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tأينما كنت، نحن معك.\nتواصل مع معالجك بأمان في أي وقت عبر التطبيق، باستخدام تسجيل الدخول بالبصمة أو التعرف الحيوي، للوصول السريع والخاص مع الحفاظ الكامل على السرية والخصوصية.\n\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["ar"]} variant={1} step={2} />
                             {" "}
                           </div>
                           {" "}
@@ -2401,29 +2250,7 @@ export default function ContentP1910() {
                           {" "}
                           <div className={"elementor-element elementor-element-f6009f6 e-con-full e-flex e-con e-child"} data-id={"f6009f6"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-8014497 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"8014497"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tتابع حالتك المزاجية وتقدّمك\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tهل ترغب في رؤية تطورك؟\nسجّل حالتك المزاجية يوميًا لتحصل على نصائح مخصصة، وتابع تقدّمك النفسي، واكسب مكافآت أثناء بناء عادات صحية أكثر.\n\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["ar"]} variant={1} step={3} />
                             {" "}
                           </div>
                           {" "}

@@ -16,11 +16,13 @@ import { newsContent } from "./news-content.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
 import { directoryContent } from "./directory-content.mjs";
 import { legalContent } from "./legal-content.mjs";
+import { homeWorks } from "./home-works.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
+import { migrateArabicProfileHeadings, migrateArabicProfileHeadingTemplate } from "./profile-arabic-heading.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
@@ -240,6 +242,7 @@ for (const [name, group] of groups) {
       delete page.data[name === "SinglePost3164" ? "html_14089da" : "html_025028f"];
     }
     if (["WpPage1437", "WpPage2449"].includes(name)) page.data = migratePortraitData(page.data);
+    if (name === "WpPage2449") page.data = migrateArabicProfileHeadings(page.data);
     delete page.content;
     contents.splice(contents.indexOf(c), 1);
   }
@@ -254,15 +257,21 @@ for (const [name, chunk] of chunks) {
   await writeFile(`components/site/${name}.jsx`, fixLegacyScripts(`${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`, name));
 }
 const legal = {};
+const works = {};
 for (const { name, route, node } of contents) {
   const migrated = legalContent(node, name);
   if (migrated) legal[name] = migrated.widgets;
-  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : "";
-  let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook: migrated?.hook })}\n  );\n}\n`;
+  const locale = name === "ContentP11" ? "en" : name === "ContentP1910" ? "ar" : null;
+  const home = locale && homeWorks(node, locale);
+  if (home) works[locale] = home.copy;
+  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\n\n' : "";
+  const hook = migrated?.hook ?? home?.hook;
+  let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
   await writeFile(`components/content/${name}.jsx`, fixArabicHomeProfileLinks(directoryContent(source, name), name));
 }
 await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n");
+await writeFile("content/site/home-works.json", JSON.stringify(works, null, 2) + "\n");
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
 await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
@@ -273,11 +282,12 @@ await writeFile("components/templates/cards/index.js", [...cards.values()].map(c
 for (const t of templates) {
   const hasArticleBlocks = ["SinglePost1802", "SinglePost2384"].includes(t.name);
   const hasNewsContent = ["SinglePost3164", "SinglePost3172"].includes(t.name);
-  const jsx = migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx));
+  const jsx = migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx)));
   const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\n' : "";
   const portraitImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistPortrait from "../therapists/TherapistPortrait.mjs";\n' : "";
+  const arabicHeadingImport = t.name === "WpPage2449" ? 'import ArabicProfileHeading from "../therapists/ArabicProfileHeading.mjs";\n' : "";
   const newsImport = hasNewsContent ? 'import NewsContent from "../core/NewsContent.mjs";\n' : "";
-  await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\n${articleImport}${newsImport}${portraitImport}import * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${jsx}\n  );\n}\n`);
+  await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\n${articleImport}${newsImport}${portraitImport}${arabicHeadingImport}import * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${jsx}\n  );\n}\n`);
 }
 await writeFile("components/templates/index.js", templates.map(t => `export { default as ${t.name} } from "./${t.name}.jsx";`).join("\n") + "\n");
 await writeFile("components/content/index.js", contents.map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");

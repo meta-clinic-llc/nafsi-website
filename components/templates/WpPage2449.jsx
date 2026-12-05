@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import TherapistPortrait from "../therapists/TherapistPortrait.mjs";
+import ArabicProfileHeading from "../therapists/ArabicProfileHeading.mjs";
 import * as Cards from "./cards/index.js";
 
 export default function WpPage2449({ p }) {
@@ -77,9 +78,9 @@ export default function WpPage2449({ p }) {
                             {" "}
                             <div className={"elementor-element elementor-element-8ce21c8 e-con-full e-flex e-con e-child"} data-id={"8ce21c8"} data-element_type={"container"} data-e-type={"container"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading"} data-id={"bbdda5c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"} dangerouslySetInnerHTML={{ __html: p.html_bbdda5c }} />
+                              <div className={"elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading"} data-id={"bbdda5c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}><ArabicProfileHeading value={p.nameDesktop} type="h1" /></div>
                               {" "}
-                              <div className={"elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor"} data-id={"6538bde"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"} dangerouslySetInnerHTML={{ __html: p.html_6538bde }} />
+                              <div className={"elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor"} data-id={"6538bde"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}><ArabicProfileHeading value={p.roleDesktop} type="role" /></div>
                               {" "}
                               <div className={"elementor-element elementor-element-ecd9f1e e-con-full e-flex e-con e-child"} data-id={"ecd9f1e"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
@@ -213,9 +214,9 @@ export default function WpPage2449({ p }) {
                             {" "}
                             <div className={"elementor-element elementor-element-87bbe03 e-con-full e-flex e-con e-child"} data-id={"87bbe03"} data-element_type={"container"} data-e-type={"container"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading"} data-id={"1a7542c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"} dangerouslySetInnerHTML={{ __html: p.html_1a7542c }} />
+                              <div className={"elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading"} data-id={"1a7542c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}><ArabicProfileHeading value={p.nameMobile} type="h2" /></div>
                               {" "}
-                              <div className={"elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor"} data-id={"7043e1b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"} dangerouslySetInnerHTML={{ __html: p.html_7043e1b }} />
+                              <div className={"elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor"} data-id={"7043e1b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}><ArabicProfileHeading value={p.roleMobile} type="role" /></div>
                               {" "}
                               <div className={"elementor-element elementor-element-ce0e9b2 e-con-full e-flex e-con e-child"} data-id={"ce0e9b2"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}

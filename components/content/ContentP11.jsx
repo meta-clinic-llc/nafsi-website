@@ -1,6 +1,9 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeWorksStep from "../core/HomeWorksStep.mjs";
+import homeWorksContent from "../../content/site/home-works.json";
+
 export default function ContentP11() {
   return (
     <div id={"content"} className={"site-content"}>
@@ -1806,29 +1809,7 @@ export default function ContentP11() {
                       {" "}
                       <div className={"elementor-element elementor-element-5848180 e-con-full e-flex e-con e-child"} data-id={"5848180"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-d5977de elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"d5977de"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tBrowse and Filter Recommended Therapists\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tReady to find your match? Filter our licensed therapists by specialization, language, gender, and experience, and review their profiles and ratings before you decide.\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["en"]} variant={0} step={0} />
                         {" "}
                       </div>
                       {" "}
@@ -1974,29 +1955,7 @@ export default function ContentP11() {
                       {" "}
                       <div className={"elementor-element elementor-element-2fd9eb5 e-con-full e-flex e-con e-child"} data-id={"2fd9eb5"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-eeb7cb4 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"eeb7cb4"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tSelect Your Preferred Date and Time\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tBusy schedule? Pick from up to eight daily slots that fit your day and book your session instantly, with no waiting and no hassle.\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["en"]} variant={0} step={1} />
                         {" "}
                       </div>
                       {" "}
@@ -2070,29 +2029,7 @@ export default function ContentP11() {
                       {" "}
                       <div className={"elementor-element elementor-element-23eec02 e-con-full e-flex e-con e-child"} data-id={"23eec02"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-e9ca70a elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"e9ca70a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tAttend Your Sessions\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tWherever you are? Connect securely with your therapist anytime through the app, using biometric login for fast, private access and full confidentiality throughout.\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["en"]} variant={0} step={2} />
                         {" "}
                       </div>
                       {" "}
@@ -2224,29 +2161,7 @@ export default function ContentP11() {
                       {" "}
                       <div className={"elementor-element elementor-element-72cec7f e-con-full e-flex e-con e-child"} data-id={"72cec7f"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-64aba3e elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"64aba3e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                          {" "}
-                          <div className={"elementor-icon-box-wrapper"}>
-                            {" "}
-                            <div className={"elementor-icon-box-content"}>
-                              {" "}
-                              <h3 className={"elementor-icon-box-title"}>
-                                {" "}
-                                <span>
-                                  {"\n\t\t\t\t\t\t\tTrack Your Mood and Progress\t\t\t\t\t\t"}
-                                </span>
-                                {" "}
-                              </h3>
-                              {" "}
-                              <p className={"elementor-icon-box-description"}>
-                                {"\n\t\t\t\t\t\tWant to see growth? Log your mood each day to receive personalized tips and follow your psychological progress, earning rewards as you build healthier habits.\t\t\t\t\t"}
-                              </p>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <HomeWorksStep copy={homeWorksContent["en"]} variant={0} step={3} />
                         {" "}
                       </div>
                       {" "}
@@ -2276,29 +2191,7 @@ export default function ContentP11() {
                           {" "}
                           <div className={"elementor-element elementor-element-e7832ee e-con-full e-flex e-con e-child"} data-id={"e7832ee"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-de8eba8 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"de8eba8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tBrowse and Filter Recommended Therapists\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tReady to find your match? Filter our licensed therapists by specialization, language, gender, and experience, and review their profiles and ratings before you decide.\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["en"]} variant={1} step={0} />
                             {" "}
                           </div>
                           {" "}
@@ -2320,29 +2213,7 @@ export default function ContentP11() {
                           {" "}
                           <div className={"elementor-element elementor-element-bab83d1 e-con-full e-flex e-con e-child"} data-id={"bab83d1"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-0b26ae1 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"0b26ae1"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tSelect Your Preferred Date and Time\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tBusy schedule? Pick from up to eight daily slots that fit your day and book your session instantly, with no waiting and no hassle.\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["en"]} variant={1} step={1} />
                             {" "}
                           </div>
                           {" "}
@@ -2364,29 +2235,7 @@ export default function ContentP11() {
                           {" "}
                           <div className={"elementor-element elementor-element-4910ac7 e-con-full e-flex e-con e-child"} data-id={"4910ac7"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-d34bc3d elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"d34bc3d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tAttend Your Sessions\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tWherever you are? Connect securely with your therapist anytime through the app, using biometric login for fast, private access and full confidentiality throughout.\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["en"]} variant={1} step={2} />
                             {" "}
                           </div>
                           {" "}
@@ -2408,29 +2257,7 @@ export default function ContentP11() {
                           {" "}
                           <div className={"elementor-element elementor-element-f6009f6 e-con-full e-flex e-con e-child"} data-id={"f6009f6"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-8014497 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box"} data-id={"8014497"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                              {" "}
-                              <div className={"elementor-icon-box-wrapper"}>
-                                {" "}
-                                <div className={"elementor-icon-box-content"}>
-                                  {" "}
-                                  <h3 className={"elementor-icon-box-title"}>
-                                    {" "}
-                                    <span>
-                                      {"\n\t\t\t\t\t\t\tTrack Your Mood and Progress\t\t\t\t\t\t"}
-                                    </span>
-                                    {" "}
-                                  </h3>
-                                  {" "}
-                                  <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\tWant to see growth? Log your mood each day to receive personalized tips and follow your psychological progress, earning rewards as you build healthier habits.\t\t\t\t\t"}
-                                  </p>
-                                  {" "}
-                                </div>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
+                            <HomeWorksStep copy={homeWorksContent["en"]} variant={1} step={3} />
                             {" "}
                           </div>
                           {" "}
