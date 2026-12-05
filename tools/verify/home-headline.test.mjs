@@ -7,6 +7,9 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { parse, parseFragment } from 'parse5';
 import HomeHeroHeadline from '../../components/core/HomeHeroHeadline.mjs';
 import { convertHomeHeadline, restoreHomeHeadline } from '../source/home-headline.mjs';
+import { pageModel, attr } from '../source/page-model.mjs';
+import { toJSX } from '../source/jsx.mjs';
+import { homeArticleCards } from '../source/home-article-cards.mjs';
 
 function allById(node, id) {
  const found=[];
@@ -29,6 +32,36 @@ test('four responsive headlines preserve the saved WordPress DOM and text',async
  }
 });
 
+// Restore only the intentionally extracted article cards from the saved source.
+// Exact markers and import counts make unexpected additions/removals fail closed;
+// the extractor independently verifies each data-driven card's complete DOM.
+async function restoreArticleCards(source, locale) {
+ const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
+ const path=locale==='en'?'/':'/ar/الرئيسية/';
+ const raw=await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8');
+ const {body}=pageModel(raw);
+ const id=locale==='en'?'1027':'2362';
+ const savedData=JSON.parse(await readFile('content/site/home-article-cards.json','utf8'));
+ assert.deepEqual(homeArticleCards(body,locale).copy,savedData[locale],`unexpected ${locale} article card data`);
+ const cards=[];
+ function scan(node){
+  if(attr(node,'data-elementor-type')==='loop-item' && attr(node,'data-elementor-id')===id) cards.push(node);
+  for(const child of node.childNodes??[])scan(child);
+ }
+ scan(body);
+ assert.equal(cards.length,6,`unexpected ${locale} article card count`);
+ for(const [i,card] of cards.entries()){
+  const marker=`                          <HomeArticleCard article={homeArticleCardsContent["${locale}"][${i}]} />`;
+  assert.equal(source.split(marker).length,2,`unexpected ${locale} article card marker ${i}`);
+  source=source.replace(marker,toJSX(card,{indent:13}));
+ }
+ for(const line of ['import HomeArticleCard from "../core/HomeArticleCard.mjs";\n','import homeArticleCardsContent from "../../content/site/home-article-cards.json";\n']){
+  assert.equal(source.split(line).length,2,'article card import missing or duplicated');
+  source=source.replace(line,'');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
@@ -36,11 +69,19 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   const original=restoreHomeHeadline(output,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
-  const baseline = locale === 'ar' ? original.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : original;
+  const restoredCards = await restoreArticleCards(original,locale);
+  const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),output);
   assert.throws(()=>convertHomeHeadline(original.replace('blur-text-reveal','changed-selector'),locale),/Changed/);
  }
+});
+
+test('card restoration rejects a missing or duplicated marker',async()=>{
+ const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const marker='                          <HomeArticleCard article={homeArticleCardsContent["en"][0]} />';
+ await assert.rejects(restoreArticleCards(original.replace(marker,''),'en'),/article card marker/);
+ await assert.rejects(restoreArticleCards(original.replace(marker,`${marker}\n${marker}`),'en'),/article card marker/);
 });
 
 test('unsupported locales are rejected',()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
