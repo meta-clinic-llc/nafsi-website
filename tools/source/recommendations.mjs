@@ -1,0 +1,36 @@
+// Convert generated per-page recommended cards to a shared, ordered catalogue.
+// Conflicting snapshots are rejected instead of silently choosing one.
+export function normalizeRecommendations(pages) {
+  const catalogue = {};
+  const normalized = {};
+  for (const [key, page] of Object.entries(pages).sort(([a], [b]) => a.localeCompare(b))) {
+    const expectedCard = page.template === 'SinglePost1802' ? 'Card1027'
+      : page.template === 'SinglePost2384' ? 'Card2362' : null;
+    if (!expectedCard) continue;
+    if (!Array.isArray(page.data?.cards)) throw new Error(`Missing recommended cards for ${key}`);
+    const ids = page.data.cards.map(card => {
+      const postId = typeof card.postClass === 'string' && card.postClass.match(/(?:^|\s)e-loop-item-(\d+)(?:\s|$)/)?.[1];
+      if (card.card !== expectedCard || !postId || typeof card.buttonHref !== 'string') throw new Error(`Unexpected recommendation in ${key}`);
+      const id = `${card.card}:${postId}`;
+      if (catalogue[id] && JSON.stringify(catalogue[id]) !== JSON.stringify(card)) throw new Error(`Conflicting recommendation ${id}`);
+      catalogue[id] = card;
+      return id;
+    });
+    const copy = structuredClone(page);
+    delete copy.data.cards;
+    copy.data.recommendationIds = ids;
+    normalized[key] = copy;
+  }
+  return { catalogue, pages: normalized };
+}
+
+export function recommendationTemplate(jsx) {
+  const source = '{p.cards.map(({ card, ...c }, i) => { const Card = Cards[card]; return <Fragment key={i}><Card p={c} />{" "}</Fragment>; })}';
+  if (jsx.split(source).length !== 2) throw new Error('Unexpected recommended card template');
+  const fragmentImport = 'import { Fragment } from "react";\n';
+  const cardsImport = 'import * as Cards from "./cards/index.js";';
+  if (jsx.split(fragmentImport).length !== 2 || jsx.split(cardsImport).length !== 2) throw new Error('Unexpected recommended card imports');
+  return jsx.replace(source, '<RecommendedCards ids={p.recommendationIds} />')
+    .replace(fragmentImport, '')
+    .replace(cardsImport, 'import RecommendedCards from "../core/RecommendedCards.jsx";');
+}

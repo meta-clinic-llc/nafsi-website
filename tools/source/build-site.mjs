@@ -261,5 +261,6 @@ await writeFile("components/templates/index.js", templates.map(t => `export { de
 await writeFile("components/content/index.js", contents.map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
 await writeFile("content/site/menus.json", JSON.stringify(menus, null, 2));
 await writeFile("content/site/routes.json", JSON.stringify(routes, null, 2));
+await import("./apply-recommendations.mjs");
 console.log({ pages: Object.keys(routes).length, chunks: chunks.size, menus: Object.keys(menus).length });
 
