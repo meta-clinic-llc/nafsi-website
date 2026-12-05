@@ -34,7 +34,10 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
   const output=await readFile(new URL('../../components/content/'+file,import.meta.url),'utf8');
   const original=restoreHomeHeadline(output,locale);
-  assert.equal(createHash('sha256').update(original).digest('hex'),hashes[file]);
+  // The Arabic homepage deliberately repairs eight profile links; undo only
+  // those independently tested changes when comparing the historical digest.
+  const baseline = locale === 'ar' ? original.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : original;
+  assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),output);
   assert.throws(()=>convertHomeHeadline(original.replace('blur-text-reveal','changed-selector'),locale),/Changed/);
  }
