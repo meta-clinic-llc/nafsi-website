@@ -1,5 +1,7 @@
-// /therapist-profile/?id=6afc88f071659ed2df5832e5
-export default function ContentR1f6d4ca4() {
+import { Fragment } from "react";
+import * as Cards from "./cards/index.js";
+
+export default function WpPage2449({ p }) {
   return (
     <div id={"content"} className={"site-content"}>
       {" "}
@@ -9,7 +11,7 @@ export default function ContentR1f6d4ca4() {
           {" "}
           <main id={"main"} className={"site-main"}>
             {" "}
-            <article className={"post-1437 page type-page status-publish ast-article-single"} id={"post-1437"} itemType={"https://schema.org/CreativeWork"} itemScope>
+            <article className={"post-2449 page type-page status-publish ast-article-single"} id={"post-2449"} itemType={"https://schema.org/CreativeWork"} itemScope>
               {" "}
               <header className={"entry-header ast-no-thumbnail ast-no-title ast-header-without-markup"}>
                 {" "}
@@ -18,7 +20,7 @@ export default function ContentR1f6d4ca4() {
               {" "}
               <div className={"entry-content clear"} itemProp={"text"}>
                 {" "}
-                <div data-elementor-type={"wp-page"} data-elementor-id={"1437"} className={"elementor elementor-1437"} data-elementor-post-type={"page"}>
+                <div data-elementor-type={"wp-page"} data-elementor-id={"2449"} className={"elementor elementor-2449"} data-elementor-post-type={"page"}>
                   {" "}
                   <div className={"elementor-element elementor-element-0faca00 e-flex e-con-boxed e-con e-parent"} data-id={"0faca00"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
@@ -26,234 +28,7 @@ export default function ContentR1f6d4ca4() {
                       {" "}
                       <div className={"elementor-element elementor-element-d31a2cb e-con-full e-flex e-con e-child"} data-id={"d31a2cb"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-e92afb6 e-con-full e-flex e-con e-child"} data-id={"e92afb6"} data-element_type={"container"} data-e-type={"container"}>
-                          {" "}
-                          <div className={"elementor-element elementor-element-94d2551 elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box"} data-id={"94d2551"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                            {" "}
-                            <div className={"elementor-icon-box-wrapper"}>
-                              {" "}
-                              <div className={"elementor-icon-box-icon"}>
-                                {" "}
-                                <span className={"elementor-icon"}>
-                                  {" "}
-                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"15"} height={"16"} viewBox={"0 0 15 16"} fill={"none"}>
-                                    <path d={"M7.36617 10.25C4.85653 10.25 2.62472 11.4618 1.20384 13.3422C0.898024 13.747 0.745117 13.9493 0.750119 14.2228C0.753983 14.4341 0.886668 14.7007 1.05292 14.8311C1.26811 15 1.56632 15 2.16273 15H12.5696C13.166 15 13.4642 15 13.6794 14.8311C13.8457 14.7007 13.9784 14.4341 13.9822 14.2228C13.9872 13.9493 13.8343 13.747 13.5285 13.3422C12.1076 11.4618 9.87582 10.25 7.36617 10.25Z"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                    <path d={"M7.36617 7.875C9.33369 7.875 10.9287 6.28001 10.9287 4.3125C10.9287 2.34499 9.33369 0.75 7.36617 0.75C5.39866 0.75 3.80367 2.34499 3.80367 4.3125C3.80367 6.28001 5.39866 7.875 7.36617 7.875Z"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                  </svg>
-                                  {" "}
-                                </span>
-                                {" "}
-                              </div>
-                              {" "}
-                              <div className={"elementor-icon-box-content"}>
-                                {" "}
-                                <p className={"elementor-icon-box-description"}>
-                                  {"\n\t\t\t\t\t\tAbout Mohamad Alsaadi\t\t\t\t\t"}
-                                </p>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-54cfb40 elementor-widget elementor-widget-text-editor"} data-id={"54cfb40"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                            {"\n\t\t\t\t\t\t\t\t\tMohamad Al Saadi is a DHA- and DOH-licensed Clinical Psychologist with experience working with children, adolescents, and adults. He holds a Master's degree in Clinical Psychology from United Arab Emirates University and a Bachelor's degree in Psychology from the American University in Dubai. He specializes in psychological assessment and evidence-based interventions, particularly Cognitive Behavioral Therapy (CBT). His areas of focus include anxiety, depression, ADHD, emotional regulation, and behavioral difficulties.\t\t\t\t\t\t\t\t"}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-0e3c53d elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box"} data-id={"0e3c53d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                            {" "}
-                            <div className={"elementor-icon-box-wrapper"}>
-                              {" "}
-                              <div className={"elementor-icon-box-icon"}>
-                                {" "}
-                                <span className={"elementor-icon"}>
-                                  {" "}
-                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"18"} height={"15"} viewBox={"0 0 18 15"} fill={"none"}>
-                                    <path d={"M3.125 5.84911V10.6079C3.125 10.8921 3.125 11.0342 3.16827 11.1596C3.20653 11.2706 3.26898 11.3716 3.35109 11.4554C3.44393 11.5502 3.57103 11.6138 3.8252 11.7409L8.1002 13.8784C8.30789 13.9822 8.41176 14.0342 8.52068 14.0546C8.61716 14.0727 8.71617 14.0727 8.81265 14.0546C8.92158 14.0342 9.02544 13.9822 9.23314 13.8784L13.5081 11.7409C13.7623 11.6138 13.8894 11.5502 13.9822 11.4554C14.0644 11.3716 14.1268 11.2706 14.1651 11.1596C14.2083 11.0342 14.2083 10.8921 14.2083 10.6079V5.84911M0.75 4.66161L8.38343 0.844896C8.48728 0.79297 8.53921 0.767006 8.59368 0.756788C8.64191 0.747737 8.69142 0.747737 8.73966 0.756788C8.79412 0.767006 8.84605 0.79297 8.9499 0.844896L16.5833 4.66161L8.9499 8.47833C8.84605 8.53025 8.79412 8.55622 8.73966 8.56644C8.69142 8.57549 8.64191 8.57549 8.59368 8.56644C8.53921 8.55622 8.48728 8.53025 8.38343 8.47833L0.75 4.66161Z"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                  </svg>
-                                  {" "}
-                                </span>
-                                {" "}
-                              </div>
-                              {" "}
-                              <div className={"elementor-icon-box-content"}>
-                                {" "}
-                                <p className={"elementor-icon-box-description"}>
-                                  {"\n\t\t\t\t\t\tEducation\t\t\t\t\t"}
-                                </p>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-0d8a486 elementor-widget elementor-widget-text-editor"} data-id={"0d8a486"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                            {" "}
-                            <div className={"therapist-edu-wrapper"}>
-                              <div className={"edu-item"}>
-                                <h4>
-                                  {"Master of Science in Clinical Psychology"}
-                                </h4>
-                                <p>
-                                  {"United Arab Emirates University (2022)"}
-                                </p>
-                              </div>
-                              <div className={"edu-item"}>
-                                <h4>
-                                  {"Bachelor of Arts in Psychology"}
-                                </h4>
-                                <p>
-                                  {"American University in Dubai (2022)"}
-                                </p>
-                              </div>
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-19b0b11 elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box"} data-id={"19b0b11"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                            {" "}
-                            <div className={"elementor-icon-box-wrapper"}>
-                              {" "}
-                              <div className={"elementor-icon-box-icon"}>
-                                {" "}
-                                <span className={"elementor-icon"}>
-                                  {" "}
-                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"18"} height={"18"} viewBox={"0 0 18 18"} fill={"none"}>
-                                    <path d={"M11.8333 5.5V3.125L14.2083 0.75L15 2.33333L16.5833 3.125L14.2083 5.5H11.8333ZM11.8333 5.5L8.66664 8.66662M16.5833 8.66667C16.5833 13.0389 13.0389 16.5833 8.66667 16.5833C4.29441 16.5833 0.75 13.0389 0.75 8.66667C0.75 4.29441 4.29441 0.75 8.66667 0.75M12.625 8.66667C12.625 10.8528 10.8528 12.625 8.66667 12.625C6.48054 12.625 4.70833 10.8528 4.70833 8.66667C4.70833 6.48054 6.48054 4.70833 8.66667 4.70833"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                  </svg>
-                                  {" "}
-                                </span>
-                                {" "}
-                              </div>
-                              {" "}
-                              <div className={"elementor-icon-box-content"}>
-                                {" "}
-                                <p className={"elementor-icon-box-description"}>
-                                  {"\n\t\t\t\t\t\tSpecializations\t\t\t\t\t"}
-                                </p>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-d184b9b elementor-widget elementor-widget-text-editor"} data-id={"d184b9b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                            {" "}
-                            <ul className={"therapist-specs-list"}>
-                              <li>
-                                {"Anxiety"}
-                              </li>
-                              <li>
-                                {"Depression"}
-                              </li>
-                              <li>
-                                {"Mood Disorders"}
-                              </li>
-                              <li>
-                                {"Stress"}
-                              </li>
-                              <li>
-                                {"ADHD"}
-                              </li>
-                            </ul>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-caa0b0c elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box"} data-id={"caa0b0c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                            {" "}
-                            <div className={"elementor-icon-box-wrapper"}>
-                              {" "}
-                              <div className={"elementor-icon-box-icon"}>
-                                {" "}
-                                <span className={"elementor-icon"}>
-                                  {" "}
-                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"18"} height={"18"} viewBox={"0 0 18 18"} fill={"none"}>
-                                    <path d={"M8.66667 16.5833C13.0389 16.5833 16.5833 13.0389 16.5833 8.66667C16.5833 4.29441 13.0389 0.75 8.66667 0.75C4.29441 0.75 0.75 4.29441 0.75 8.66667C0.75 13.0389 4.29441 16.5833 8.66667 16.5833Z"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                    <path d={"M10.1181 4.94583C10.1181 4.72415 10.1181 4.6133 10.0749 4.52863C10.037 4.45415 9.97641 4.39359 9.90193 4.35564C9.81725 4.3125 9.70641 4.3125 9.48472 4.3125H7.84861C7.62692 4.3125 7.51608 4.3125 7.43141 4.35564C7.35693 4.39359 7.29637 4.45415 7.25842 4.52863C7.21528 4.6133 7.21528 4.72415 7.21528 4.94583V6.58194C7.21528 6.80363 7.21528 6.91448 7.17213 6.99915C7.13418 7.07363 7.07363 7.13418 6.99915 7.17213C6.91448 7.21528 6.80363 7.21528 6.58194 7.21528H4.94583C4.72415 7.21528 4.6133 7.21528 4.52863 7.25842C4.45415 7.29637 4.39359 7.35692 4.35564 7.43141C4.3125 7.51608 4.3125 7.62692 4.3125 7.84861V9.48472C4.3125 9.70641 4.3125 9.81725 4.35564 9.90193C4.39359 9.97641 4.45415 10.037 4.52863 10.0749C4.6133 10.1181 4.72415 10.1181 4.94583 10.1181H6.58194C6.80363 10.1181 6.91448 10.1181 6.99915 10.1612C7.07363 10.1991 7.13418 10.2597 7.17213 10.3342C7.21528 10.4189 7.21528 10.5297 7.21528 10.7514V12.3875C7.21528 12.6092 7.21528 12.72 7.25842 12.8047C7.29637 12.8792 7.35693 12.9397 7.43141 12.9777C7.51608 13.0208 7.62692 13.0208 7.84861 13.0208H9.48472C9.70641 13.0208 9.81725 13.0208 9.90193 12.9777C9.97641 12.9397 10.037 12.8792 10.0749 12.8047C10.1181 12.72 10.1181 12.6092 10.1181 12.3875V10.7514C10.1181 10.5297 10.1181 10.4189 10.1612 10.3342C10.1991 10.2597 10.2597 10.1991 10.3342 10.1612C10.4189 10.1181 10.5297 10.1181 10.7514 10.1181H12.3875C12.6092 10.1181 12.72 10.1181 12.8047 10.0749C12.8792 10.037 12.9397 9.97641 12.9777 9.90193C13.0208 9.81725 13.0208 9.70641 13.0208 9.48472V7.84861C13.0208 7.62692 13.0208 7.51608 12.9777 7.43141C12.9397 7.35693 12.8792 7.29637 12.8047 7.25842C12.72 7.21528 12.6092 7.21528 12.3875 7.21528H10.7514C10.5297 7.21528 10.4189 7.21528 10.3342 7.17213C10.2597 7.13418 10.1991 7.07363 10.1612 6.99915C10.1181 6.91448 10.1181 6.80363 10.1181 6.58194V4.94583Z"} stroke={"#222222"} strokeWidth={"1.5"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                                  </svg>
-                                  {" "}
-                                </span>
-                                {" "}
-                              </div>
-                              {" "}
-                              <div className={"elementor-icon-box-content"}>
-                                {" "}
-                                <p className={"elementor-icon-box-description"}>
-                                  {"\n\t\t\t\t\t\tWork Experience\t\t\t\t\t"}
-                                </p>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-528e5a7 elementor-widget elementor-widget-text-editor"} data-id={"528e5a7"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                            {" "}
-                            <div className={"therapist-exp-wrapper"}>
-                              <div className={"exp-item"}>
-                                <h4>
-                                  {"Clinical Psychologist"}
-                                </h4>
-                                <p>
-                                  {"American Center for Psychiatry & Neurology – Al Ain – 1 yrs"}
-                                </p>
-                              </div>
-                              <div className={"exp-item"}>
-                                <h4>
-                                  {"Clinical Training"}
-                                </h4>
-                                <p>
-                                  {"American Center for Psychiatry & Neurology – Dubai – 1 yrs"}
-                                </p>
-                              </div>
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-6e63b01 elementor-widget elementor-widget-icon-box"} data-id={"6e63b01"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-box.default"}>
-                            {" "}
-                            <div className={"elementor-icon-box-wrapper"}>
-                              {" "}
-                              <div className={"elementor-icon-box-content"}>
-                                {" "}
-                                <p className={"elementor-icon-box-description"}>
-                                  {"\n\t\t\t\t\t\tReviews & Ratings\t\t\t\t\t"}
-                                </p>
-                                {" "}
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                          <div className={"elementor-element elementor-element-0e7f002 e-con-full e-flex e-con e-child"} data-id={"0e7f002"} data-element_type={"container"} data-e-type={"container"}>
-                            {" "}
-                            <div className={"elementor-element elementor-element-6724cd2 elementor-widget elementor-widget-text-editor"} data-id={"6724cd2"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                              {"\n\t\t\t\t\t\t\t\t\t1\t\t\t\t\t\t\t\t"}
-                            </div>
-                            {" "}
-                            <div className={"elementor-element elementor-element-abfb163 elementor-position-top elementor-widget elementor-widget-image-box"} data-id={"abfb163"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image-box.default"}>
-                              {" "}
-                              <div className={"elementor-image-box-wrapper"}>
-                                <figure className={"elementor-image-box-img"}>
-                                  <img loading={"lazy"} decoding={"async"} width={"152"} height={"24"} src={new String("/wp-content/uploads/2026/08/Frame-1410105927-1.svg")} className={"attachment-full size-full wp-image-672"} alt={"Frame stars"} />
-                                </figure>
-                                <div className={"elementor-image-box-content"}>
-                                  <p className={"elementor-image-box-description"}>
-                                    {"Based on 291 reviews"}
-                                  </p>
-                                </div>
-                              </div>
-                              {" "}
-                            </div>
-                            {" "}
-                          </div>
-                          {" "}
-                        </div>
+                        <div className={"elementor-element elementor-element-e92afb6 e-con-full e-flex e-con e-child"} data-id={"e92afb6"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_e92afb6 }} />
                         {" "}
                         <div className={"elementor-element elementor-element-5f0a9e9 e-con-full e-flex e-con e-child"} data-id={"5f0a9e9"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}
@@ -286,7 +61,7 @@ export default function ContentR1f6d4ca4() {
                                   <div className={"elementor-icon-box-content"}>
                                     {" "}
                                     <p className={"elementor-icon-box-description"}>
-                                      {"\n\t\t\t\t\t\t5.0\t\t\t\t\t"}
+                                      {String(p.iconBoxText)}
                                     </p>
                                     {" "}
                                   </div>
@@ -297,27 +72,13 @@ export default function ContentR1f6d4ca4() {
                               {" "}
                             </div>
                             {" "}
-                            <div className={"elementor-element elementor-element-b295dda elementor-widget elementor-widget-shortcode"} data-id={"b295dda"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"}>
-                              {" "}
-                              <div className={"elementor-shortcode"}>
-                                <img loading={"lazy"} decoding={"async"} src={new String("/vendor/441ade4107bae49b04a9.png")} alt={"Mohamad Alsaadi"} className={"therapist-profile-img"} />
-                              </div>
-                              {" "}
-                            </div>
+                            <div className={"elementor-element elementor-element-b295dda elementor-widget elementor-widget-shortcode"} data-id={"b295dda"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"} dangerouslySetInnerHTML={{ __html: p.html_b295dda }} />
                             {" "}
                             <div className={"elementor-element elementor-element-8ce21c8 e-con-full e-flex e-con e-child"} data-id={"8ce21c8"} data-element_type={"container"} data-e-type={"container"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading"} data-id={"bbdda5c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                                {" "}
-                                <h1 className={"elementor-heading-title elementor-size-default"}>
-                                  {"Mohamad Alsaadi"}
-                                </h1>
-                                {" "}
-                              </div>
+                              <div className={"elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading"} data-id={"bbdda5c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"} dangerouslySetInnerHTML={{ __html: p.html_bbdda5c }} />
                               {" "}
-                              <div className={"elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor"} data-id={"6538bde"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                                {"\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t"}
-                              </div>
+                              <div className={"elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor"} data-id={"6538bde"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"} dangerouslySetInnerHTML={{ __html: p.html_6538bde }} />
                               {" "}
                               <div className={"elementor-element elementor-element-ecd9f1e e-con-full e-flex e-con e-child"} data-id={"ecd9f1e"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
@@ -340,7 +101,7 @@ export default function ContentR1f6d4ca4() {
                                     <div className={"elementor-icon-box-content"}>
                                       {" "}
                                       <p className={"elementor-icon-box-description"}>
-                                        {"\n\t\t\t\t\t\t2  yrs\t\t\t\t\t"}
+                                        {String(p.iconBoxText2)}
                                       </p>
                                       {" "}
                                     </div>
@@ -368,7 +129,7 @@ export default function ContentR1f6d4ca4() {
                                     <div className={"elementor-icon-box-content"}>
                                       {" "}
                                       <p className={"elementor-icon-box-description"}>
-                                        {"\n\t\t\t\t\t\tEN, AR   \t\t\t\t\t"}
+                                        {String(p.iconBoxText3)}
                                       </p>
                                       {" "}
                                     </div>
@@ -381,7 +142,7 @@ export default function ContentR1f6d4ca4() {
                               {" "}
                               <div className={"elementor-element elementor-element-c4666e2 elementor-align-justify elementor-widget elementor-widget-button"} data-id={"c4666e2"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
                                 {" "}
-                                <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mohamad%20Alsaadi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F"}>
+                                <a className={"elementor-button elementor-button-link elementor-size-sm"} href={String(p.buttonHref)}>
                                   {" "}
                                   <span className={"elementor-button-content-wrapper"}>
                                     {" "}
@@ -394,7 +155,7 @@ export default function ContentR1f6d4ca4() {
                                     </span>
                                     {" "}
                                     <span className={"elementor-button-text"}>
-                                      {"Book on WhatsApp"}
+                                      {"احجز عبر واتساب"}
                                     </span>
                                     {" "}
                                   </span>
@@ -438,7 +199,7 @@ export default function ContentR1f6d4ca4() {
                                 <div className={"elementor-icon-box-content"}>
                                   {" "}
                                   <p className={"elementor-icon-box-description"}>
-                                    {"\n\t\t\t\t\t\t5.0\t\t\t\t\t"}
+                                    {String(p.iconBoxText4)}
                                   </p>
                                   {" "}
                                 </div>
@@ -447,27 +208,13 @@ export default function ContentR1f6d4ca4() {
                               {" "}
                             </div>
                             {" "}
-                            <div className={"elementor-element elementor-element-4fe81a3 elementor-widget-mobile__width-initial elementor-absolute elementor-widget elementor-widget-shortcode"} data-id={"4fe81a3"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_position\":\"absolute\"}"} data-widget_type={"shortcode.default"}>
-                              {" "}
-                              <div className={"elementor-shortcode"}>
-                                <img loading={"lazy"} decoding={"async"} src={new String("/vendor/441ade4107bae49b04a9.png")} alt={"Mohamad Alsaadi"} className={"therapist-profile-img"} />
-                              </div>
-                              {" "}
-                            </div>
+                            <div className={"elementor-element elementor-element-4fe81a3 elementor-widget-mobile__width-initial elementor-absolute elementor-widget elementor-widget-shortcode"} data-id={"4fe81a3"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_position\":\"absolute\"}"} data-widget_type={"shortcode.default"} dangerouslySetInnerHTML={{ __html: p.html_4fe81a3 }} />
                             {" "}
                             <div className={"elementor-element elementor-element-87bbe03 e-con-full e-flex e-con e-child"} data-id={"87bbe03"} data-element_type={"container"} data-e-type={"container"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading"} data-id={"1a7542c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                                {" "}
-                                <h2 className={"elementor-heading-title elementor-size-default"}>
-                                  {"Mohamad Alsaadi"}
-                                </h2>
-                                {" "}
-                              </div>
+                              <div className={"elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading"} data-id={"1a7542c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"} dangerouslySetInnerHTML={{ __html: p.html_1a7542c }} />
                               {" "}
-                              <div className={"elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor"} data-id={"7043e1b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                                {"\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t"}
-                              </div>
+                              <div className={"elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor"} data-id={"7043e1b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"} dangerouslySetInnerHTML={{ __html: p.html_7043e1b }} />
                               {" "}
                               <div className={"elementor-element elementor-element-ce0e9b2 e-con-full e-flex e-con e-child"} data-id={"ce0e9b2"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
@@ -490,7 +237,7 @@ export default function ContentR1f6d4ca4() {
                                     <div className={"elementor-icon-box-content"}>
                                       {" "}
                                       <p className={"elementor-icon-box-description"}>
-                                        {"\n\t\t\t\t\t\t2  yrs\t\t\t\t\t"}
+                                        {String(p.iconBoxText5)}
                                       </p>
                                       {" "}
                                     </div>
@@ -518,7 +265,7 @@ export default function ContentR1f6d4ca4() {
                                     <div className={"elementor-icon-box-content"}>
                                       {" "}
                                       <p className={"elementor-icon-box-description"}>
-                                        {"\n\t\t\t\t\t\tEN, AR   \t\t\t\t\t"}
+                                        {String(p.iconBoxText6)}
                                       </p>
                                       {" "}
                                     </div>
@@ -565,11 +312,11 @@ export default function ContentR1f6d4ca4() {
                               {" "}
                             </div>
                             {" "}
-                            <div className={"elementor-element elementor-element-1b62770 e-con-full animated-fast e-flex elementor-invisible e-con e-child"} data-id={"1b62770"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\",\"position\":\"absolute\",\"animation\":\"slideInUp\"}"}>
+                            <div className={"elementor-element elementor-element-e1db6e5 e-con-full animated-fast e-flex elementor-invisible e-con e-child"} data-id={"e1db6e5"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\",\"position\":\"absolute\",\"animation\":\"slideInUp\"}"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-8aca9ac e-con-full e-flex e-con e-child"} data-id={"8aca9ac"} data-element_type={"container"} data-e-type={"container"}>
+                              <div className={"elementor-element elementor-element-c694486 e-con-full e-flex e-con e-child"} data-id={"c694486"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
-                                <div className={"elementor-element elementor-element-ee2aaba elementor-widget elementor-widget-heading"} data-id={"ee2aaba"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                                <div className={"elementor-element elementor-element-cd1b5c5 elementor-widget elementor-widget-heading"} data-id={"cd1b5c5"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                   {" "}
                                   <h2 className={"elementor-heading-title elementor-size-default"}>
                                     {"Select a time"}
@@ -577,7 +324,7 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </div>
                                 {" "}
-                                <div className={"elementor-element elementor-element-c905e7e elementor-widget elementor-widget-heading"} data-id={"c905e7e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                                <div className={"elementor-element elementor-element-f1172a4 elementor-widget elementor-widget-heading"} data-id={"f1172a4"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                   {" "}
                                   <h2 className={"elementor-heading-title elementor-size-default"}>
                                     {"8 Slots"}
@@ -587,7 +334,7 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </div>
                               {" "}
-                              <div className={"elementor-element elementor-element-96df415 elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"96df415"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
+                              <div className={"elementor-element elementor-element-a4964ac elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"a4964ac"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                                 {" "}
                                 <ul className={"elementor-icon-list-items elementor-inline-items"}>
                                   {" "}
@@ -663,7 +410,7 @@ export default function ContentR1f6d4ca4() {
                             {" "}
                             <div className={"elementor-element elementor-element-42b359b e-con-full animated-fast e-flex elementor-invisible e-con e-child"} data-id={"42b359b"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\",\"position\":\"absolute\",\"animation\":\"slideInUp\"}"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-db137c1 elementor-widget elementor-widget-html"} data-id={"db137c1"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"} dangerouslySetInnerHTML={{ __html: "\n\t\t\t\t\t\n\n\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Mini Calendar Widget</title>\n    <link href=\"/vendor/cc177830e4f46bc9563f.css\" rel=\"stylesheet\">\n    \n    <style>\n        .calendar-card {\n            border-radius: 12px;\n            box-shadow: none;\n            background: transparent;\n        }\n        .calendar-header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 2px;\n        }\n\n        .calendar-title {\n            font-size: 8.72px;\n            font-weight: 600;\n            color: #1c1d1f;\n        }\n\n        .calendar-nav {\n            display: flex;\n            gap:3px;\n        }\n\n        .nav-btn {\n            background: none;\n            border: none;\n            cursor: pointer;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 2px;\n            color: #333333;\n            transition: opacity 0.2s ease;\n        }\n\n        .nav-btn:hover {\n            opacity: 0.6;\n        }\n\n        .nav-btn svg {\n            width: 6px;\n            height:6 px;\n            stroke-width: 2.5;\n        }\n\n       .calendar-grid {\n            display: grid;\n            grid-template-columns: repeat(7, 1fr);\n            row-gap: 2px;\n            text-align: center;\n        }\n\n        .day-name {\n            font-size: 8px;\n            font-weight: 600;\n            color: #1c1d1f;\n            margin-bottom: 4px;\n        }\n\n        .day-number {\n            font-size: 7.48px !important;\n            font-weight: 500;\n            color: #666666;\n            height: 18px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            cursor: pointer;\n            user-select: none;\n        }\n\n        .day-number.other-month {\n            color: #9e9e9e;\n        }\n\n        .day-number.selected {\n            color: #17b9c9;\n            font-weight: 600;\n            position: relative;\n        }\n\n        .day-number.selected::before {\n            content: '';\n            position: absolute;\n            width: 17px;\n            height: 17px;\n            border: 1px solid #2fd5e5;\n            border-radius: 50%;\n            top: 50%;\n            left: 50%;\n            transform: translate(-50%, -50%);\n        }\n    </style>\n\n\n\n    <div class=\"calendar-card\">\n        \n        <div class=\"calendar-header\">\n            <h2 class=\"calendar-title\">October 2026</h2>\n            <div class=\"calendar-nav\">\n                <button class=\"nav-btn\" aria-label=\"Previous month\">\n                    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                        <polyline points=\"15 18 9 12 15 6\"></polyline>\n                    </svg>\n                </button>\n                <button class=\"nav-btn\" aria-label=\"Next month\">\n                    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                        <polyline points=\"9 18 15 12 9 6\"></polyline>\n                    </svg>\n                </button>\n            </div>\n        </div>\n\n        \n        <div class=\"calendar-grid\">\n            \n            <div class=\"day-name\">Mo</div>\n            <div class=\"day-name\">Tu</div>\n            <div class=\"day-name\">We</div>\n            <div class=\"day-name\">Th</div>\n            <div class=\"day-name\">Fr</div>\n            <div class=\"day-name\">Sa</div>\n            <div class=\"day-name\">Su</div>\n\n            \n            <div class=\"day-number other-month\">28</div>\n            <div class=\"day-number other-month\">29</div>\n            <div class=\"day-number other-month\">30</div>\n            <div class=\"day-number\">1</div>\n            <div class=\"day-number\">2</div>\n            <div class=\"day-number\">3</div>\n            <div class=\"day-number\">4</div>\n\n            \n            <div class=\"day-number\">5</div>\n            <div class=\"day-number\">6</div>\n            <div class=\"day-number\">7</div>\n            <div class=\"day-number\">8</div>\n            <div class=\"day-number\">9</div>\n            <div class=\"day-number\">10</div>\n            <div class=\"day-number\">11</div>\n\n            \n            <div class=\"day-number\">12</div>\n            <div class=\"day-number\">13</div>\n            <div class=\"day-number\">14</div>\n            <div class=\"day-number\">15</div>\n            <div class=\"day-number selected\">16</div>\n            <div class=\"day-number\">17</div>\n            <div class=\"day-number\">18</div>\n\n            \n            <div class=\"day-number\">19</div>\n            <div class=\"day-number\">20</div>\n            <div class=\"day-number\">21</div>\n            <div class=\"day-number\">22</div>\n            <div class=\"day-number\">23</div>\n            <div class=\"day-number\">24</div>\n            <div class=\"day-number\">25</div>\n\n            \n            <div class=\"day-number\">26</div>\n            <div class=\"day-number\">27</div>\n            <div class=\"day-number\">28</div>\n            <div class=\"day-number\">29</div>\n            <div class=\"day-number\">30</div>\n            <div class=\"day-number\">31</div>\n            <div class=\"day-number other-month\">1</div>\n        </div>\n    </div>\n\n\n\t\t\t\t" }} />
+                              <div className={"elementor-element elementor-element-db137c1 elementor-widget elementor-widget-html"} data-id={"db137c1"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"} dangerouslySetInnerHTML={{ __html: "\n\t\t\t\t\t\n\n\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Mini Calendar Widget</title>\n    <link href=\"/vendor/cc177830e4f46bc9563f.css\" rel=\"stylesheet\">\n    \n    <style>\n        .calendar-card {\n            border-radius: 12px;\n            box-shadow: none;\n            background: transparent;\n        }\n        .calendar-header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 2px;\n        }\n\n        .calendar-title {\n            font-size: 8.72px;\n            font-weight: 600;\n            color: #1c1d1f;\n        }\n\n        .calendar-nav {\n            display: flex;\n            gap: 3px;\n        }\n\n        .nav-btn {\n            background: none;\n            border: none;\n            cursor: pointer;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 2px;\n            color: #333333;\n            transition: opacity 0.2s ease;\n        }\n\n        .nav-btn:hover {\n            opacity: 0.6;\n        }\n\n        .nav-btn svg {\n            width: 6px;\n            height: 6px;\n            stroke-width: 2.5;\n        }\n\n       .calendar-grid {\n            display: grid;\n            grid-template-columns: repeat(7, 1fr);\n            row-gap: 4px;\n            text-align: center;\n        }\n\n        .day-name {\n            font-size: 8px;\n            font-weight: 600;\n            color: #1c1d1f;\n            margin-bottom: 4px;\n        }\n\n        .day-number {\n            font-size: 7.48px !important;\n            font-weight: 500;\n            color: #666666;\n            height: 18px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            cursor: pointer;\n            user-select: none;\n        }\n\n        .day-number.other-month {\n            color: #9e9e9e;\n        }\n\n        .day-number.selected {\n            color: #17b9c9;\n            font-weight: 600;\n            position: relative;\n        }\n\n        .day-number.selected::before {\n            content: '';\n            position: absolute;\n            width: 17px;\n            height: 17px;\n            border: 1px solid #2fd5e5;\n            border-radius: 50%;\n            top: 50%;\n            left: 50%;\n            transform: translate(-50%, -50%);\n        }\n    </style>\n\n\n\n    <div class=\"calendar-card\">\n        \n        <div class=\"calendar-header\">\n            <h2 class=\"calendar-title\">October 2026</h2>\n            <div class=\"calendar-nav\">\n                <button class=\"nav-btn\" aria-label=\"Previous month\">\n                    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                        <polyline points=\"15 18 9 12 15 6\"></polyline>\n                    </svg>\n                </button>\n                <button class=\"nav-btn\" aria-label=\"Next month\">\n                    <svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                        <polyline points=\"9 18 15 12 9 6\"></polyline>\n                    </svg>\n                </button>\n            </div>\n        </div>\n\n        \n        <div class=\"calendar-grid\">\n            \n            <div class=\"day-name\">Mo</div>\n            <div class=\"day-name\">Tu</div>\n            <div class=\"day-name\">We</div>\n            <div class=\"day-name\">Th</div>\n            <div class=\"day-name\">Fr</div>\n            <div class=\"day-name\">Sa</div>\n            <div class=\"day-name\">Su</div>\n\n            \n            <div class=\"day-number other-month\">28</div>\n            <div class=\"day-number other-month\">29</div>\n            <div class=\"day-number other-month\">30</div>\n            <div class=\"day-number\">1</div>\n            <div class=\"day-number\">2</div>\n            <div class=\"day-number\">3</div>\n            <div class=\"day-number\">4</div>\n\n            \n            <div class=\"day-number\">5</div>\n            <div class=\"day-number\">6</div>\n            <div class=\"day-number\">7</div>\n            <div class=\"day-number\">8</div>\n            <div class=\"day-number\">9</div>\n            <div class=\"day-number\">10</div>\n            <div class=\"day-number\">11</div>\n\n            \n            <div class=\"day-number\">12</div>\n            <div class=\"day-number\">13</div>\n            <div class=\"day-number\">14</div>\n            <div class=\"day-number\">15</div>\n            <div class=\"day-number selected\">16</div>\n            <div class=\"day-number\">17</div>\n            <div class=\"day-number\">18</div>\n\n            \n            <div class=\"day-number\">19</div>\n            <div class=\"day-number\">20</div>\n            <div class=\"day-number\">21</div>\n            <div class=\"day-number\">22</div>\n            <div class=\"day-number\">23</div>\n            <div class=\"day-number\">24</div>\n            <div class=\"day-number\">25</div>\n\n            \n            <div class=\"day-number\">26</div>\n            <div class=\"day-number\">27</div>\n            <div class=\"day-number\">28</div>\n            <div class=\"day-number\">29</div>\n            <div class=\"day-number\">30</div>\n            <div class=\"day-number\">31</div>\n            <div class=\"day-number other-month\">1</div>\n        </div>\n    </div>\n\n\n\t\t\t\t" }} />
                               {" "}
                             </div>
                             {" "}
@@ -678,7 +425,7 @@ export default function ContentR1f6d4ca4() {
                         <div className={"elementor-element elementor-element-53721f8 elementor-widget elementor-widget-heading"} data-id={"53721f8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                           {" "}
                           <h2 className={"elementor-heading-title elementor-size-default"}>
-                            {"Book on the Nafsi App"}
+                            {"احجز على تطبيق نفسي"}
                           </h2>
                           {" "}
                         </div>
@@ -686,7 +433,7 @@ export default function ContentR1f6d4ca4() {
                         <div className={"elementor-element elementor-element-5d692db elementor-widget elementor-widget-text-editor"} data-id={"5d692db"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                           {" "}
                           <p>
-                            {"Choose your preferred therapist, view open appointments, and book instantly in just a few taps."}
+                            {"اختر المعالج الذي تفضله، شاهد المواعيد المتاحة، واحجز فورًا ببضع نقرات فقط."}
                           </p>
                           {" "}
                         </div>
@@ -706,7 +453,7 @@ export default function ContentR1f6d4ca4() {
                               </span>
                               {" "}
                               <span className={"elementor-icon-list-text"}>
-                                {"See Available Slots: Browse updated dates and time slots directly in the app without needing to message on WhatsApp."}
+                                {"اطلع على الأوقات المتاحة: تصفح التواريخ والأوقات المحدثة مباشرة في التطبيق دون الحاجة إلى إرسال رسالة عبر واتساب."}
                               </span>
                               {" "}
                             </li>
@@ -722,7 +469,7 @@ export default function ContentR1f6d4ca4() {
                               </span>
                               {" "}
                               <span className={"elementor-icon-list-text"}>
-                                {"Book Faster: Confirm your session instantly through the app for a smoother, easier booking experience"}
+                                {"احجز بشكل أسرع: أكّد جلستك فورًا عبر التطبيق لتجربة حجز أكثر سلاسة وسهولة."}
                               </span>
                               {" "}
                             </li>
@@ -738,7 +485,7 @@ export default function ContentR1f6d4ca4() {
                               </span>
                               {" "}
                               <span className={"elementor-icon-list-text"}>
-                                {"View Session Prices: Check session fees and available discounts before booking, so you can choose the option that suits you best."}
+                                {"عرض أسعار الجلسات: تحقق من رسوم الجلسات والخصومات المتاحة قبل الحجز، حتى تتمكن من اختيار الخيار الأنسب لك."}
                               </span>
                               {" "}
                             </li>
@@ -747,12 +494,12 @@ export default function ContentR1f6d4ca4() {
                           {" "}
                         </div>
                         {" "}
-                        <a className={"elementor-element elementor-element-c63db9e e-con-full buttons e-flex e-con e-child"} data-id={"c63db9e"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mohamad%20Alsaadi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F"}>
+                        <a className={"elementor-element elementor-element-c63db9e e-con-full buttons e-flex e-con e-child"} data-id={"c63db9e"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={String(p.postHref)}>
                           {" "}
                           <div className={"elementor-element elementor-element-b323f60 headi elementor-widget elementor-widget-heading"} data-id={"b323f60"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                             {" "}
                             <h2 className={"elementor-heading-title elementor-size-default"}>
-                              {"Book Your Session"}
+                              {"احجز جلستك"}
                             </h2>
                             {" "}
                           </div>
@@ -765,8 +512,10 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                                 <div className={"elementor-icon"}>
                                   {" "}
-                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"14"} height={"14"} viewBox={"0 0 14 14"} fill={"none"}>
-                                    <path d={"M7.47934 13.8016C7.21483 14.0662 6.78599 14.0661 6.52143 13.8016C6.25688 13.5371 6.25688 13.1083 6.52143 12.8437L11.6874 7.67773L0.677413 7.67772C0.303463 7.67761 0.000118835 7.37426 -1.29542e-06 7.0003C-1.26271e-06 6.62625 0.303388 6.323 0.677413 6.32288L11.6874 6.32288L6.52143 1.15622C6.25689 0.89167 6.25689 0.462852 6.52143 0.198303C6.786 -0.0660273 7.21486 -0.0661741 7.47934 0.198303L13.8016 6.52135C14.0661 6.7859 14.0662 7.21475 13.8016 7.47926L7.47934 13.8016Z"} fill={"#222222"} />
+                                  <svg xmlns={"http://www.w3.org/2000/svg"} width={"14.000000pt"} height={"14.000000pt"} viewBox={"0 0 14.000000 14.000000"} preserveAspectRatio={"xMidYMid meet"}>
+                                    <g transform={"translate(0.000000,14.000000) scale(0.100000,-0.100000)"} fill={"#000000"} stroke={"none"}>
+                                      <path d={"M30 105 l-34 -35 34 -35 c18 -19 36 -33 39 -30 2 3 -6 16 -19 30 l-23 25 56 0 c31 0 57 5 57 10 0 6 -26 10 -57 10 l-56 0 23 25 c13 14 21 27 19 30 -3 3 -21 -11 -39 -30z"} />
+                                    </g>
                                   </svg>
                                   {" "}
                                 </div>
@@ -789,56 +538,62 @@ export default function ContentR1f6d4ca4() {
                     {" "}
                     <div className={"e-con-inner"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-d168261 e-con-full e-flex e-con e-child"} data-id={"d168261"} data-element_type={"container"} data-e-type={"container"}>
+                      <div className={"elementor-element elementor-element-64e8a45 e-con-full e-flex e-con e-child"} data-id={"64e8a45"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-212b2f3 e-con-full e-flex e-con e-child"} data-id={"212b2f3"} data-element_type={"container"} data-e-type={"container"}>
+                        <div className={"elementor-element elementor-element-7251e01 e-con-full e-flex e-con e-child"} data-id={"7251e01"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}
-                          <div className={"elementor-element elementor-element-0196185 e-con-full e-flex e-con e-child"} data-id={"0196185"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"sticky\":\"top\",\"sticky_offset\":90,\"sticky_parent\":\"yes\",\"sticky_on\":[\"desktop\",\"tablet\",\"mobile\"],\"sticky_effects_offset\":0,\"sticky_anchor_link_offset\":0}"}>
+                          <div className={"elementor-element elementor-element-0688ea0 e-con-full e-flex e-con e-child"} data-id={"0688ea0"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"sticky\":\"top\",\"sticky_offset\":90,\"sticky_parent\":\"yes\",\"sticky_on\":[\"desktop\",\"tablet\",\"mobile\"],\"sticky_effects_offset\":0,\"sticky_anchor_link_offset\":0}"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-44e0972 elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"44e0972"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                            <div className={"elementor-element elementor-element-7ee586a elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"7ee586a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                               {" "}
                               <h2 className={"elementor-heading-title elementor-size-default"}>
-                                {"Everything you need to know"}
+                                {"كل ما تحتاج إلى معرفته"}
                               </h2>
                               {" "}
                             </div>
                             {" "}
-                            <div className={"elementor-element elementor-element-9c4e82a e-con-full e-flex e-con e-child"} data-id={"9c4e82a"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
+                            <div className={"elementor-element elementor-element-6cf190a e-con-full e-flex e-con e-child"} data-id={"6cf190a"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                               {" "}
-                              <div className={"elementor-element elementor-element-ebc8244 elementor-widget elementor-widget-heading"} data-id={"ebc8244"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                              <div className={"elementor-element elementor-element-94d7d07 elementor-widget elementor-widget-heading"} data-id={"94d7d07"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                 {" "}
                                 <h2 className={"elementor-heading-title elementor-size-default"}>
-                                  {"Still Have Questions ?"}
+                                  {"هل لديك أي أسئلة أخرى؟ "}
                                 </h2>
                                 {" "}
                               </div>
                               {" "}
-                              <div className={"elementor-element elementor-element-8578bfd elementor-widget elementor-widget-text-editor"} data-id={"8578bfd"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                                {"\n\t\t\t\t\t\t\t\t\tFeel free to chat with our friendly team anytime —we’re here to help!\t\t\t\t\t\t\t\t"}
+                              <div className={"elementor-element elementor-element-7d73509 elementor-widget elementor-widget-text-editor"} data-id={"7d73509"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                {" "}
+                                <p>
+                                  {"لا تتردد في التواصل مع فريقنا في أي وقت، فنحن هنا لمساعدتك."}
+                                </p>
+                                {" "}
                               </div>
                               {" "}
-                              <div className={"elementor-element elementor-element-7dabcb4 e-con-full e-flex e-con e-child"} data-id={"7dabcb4"} data-element_type={"container"} data-e-type={"container"}>
+                              <div className={"elementor-element elementor-element-a7a674f e-con-full e-flex e-con e-child"} data-id={"a7a674f"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
-                                <a className={"elementor-element elementor-element-26b633f e-con-full buttons elementor-hidden-mobile e-flex e-con e-child"} data-id={"26b633f"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/#download"}>
+                                <a className={"elementor-element elementor-element-ee3f9cc e-con-full buttons elementor-hidden-mobile e-flex e-con e-child"} data-id={"ee3f9cc"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/ar/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/#download"}>
                                   {" "}
-                                  <div className={"elementor-element elementor-element-cb3a163 headi elementor-widget elementor-widget-heading"} data-id={"cb3a163"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                                  <div className={"elementor-element elementor-element-aa8315c headi elementor-widget elementor-widget-heading"} data-id={"aa8315c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                     {" "}
                                     <h2 className={"elementor-heading-title elementor-size-default"}>
-                                      {"Get in Touch"}
+                                      {"تواصل معنا"}
                                     </h2>
                                     {" "}
                                   </div>
                                   {" "}
-                                  <div className={"elementor-element elementor-element-9db7cac e-con-full box-svg e-flex e-con e-child"} data-id={"9db7cac"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
+                                  <div className={"elementor-element elementor-element-9e204a0 e-con-full box-svg e-flex e-con e-child"} data-id={"9e204a0"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-fd8030c svg-btn  elementor-view-default elementor-widget elementor-widget-icon"} data-id={"fd8030c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon.default"}>
+                                    <div className={"elementor-element elementor-element-0c353ee svg-btn  elementor-view-default elementor-widget elementor-widget-icon"} data-id={"0c353ee"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon.default"}>
                                       {" "}
                                       <div className={"elementor-icon-wrapper"}>
                                         {" "}
                                         <div className={"elementor-icon"}>
                                           {" "}
-                                          <svg xmlns={"http://www.w3.org/2000/svg"} width={"14"} height={"14"} viewBox={"0 0 14 14"} fill={"none"}>
-                                            <path d={"M7.47934 13.8016C7.21483 14.0662 6.78599 14.0661 6.52143 13.8016C6.25688 13.5371 6.25688 13.1083 6.52143 12.8437L11.6874 7.67773L0.677413 7.67772C0.303463 7.67761 0.000118835 7.37426 -1.29542e-06 7.0003C-1.26271e-06 6.62625 0.303388 6.323 0.677413 6.32288L11.6874 6.32288L6.52143 1.15622C6.25689 0.89167 6.25689 0.462852 6.52143 0.198303C6.786 -0.0660273 7.21486 -0.0661741 7.47934 0.198303L13.8016 6.52135C14.0661 6.7859 14.0662 7.21475 13.8016 7.47926L7.47934 13.8016Z"} fill={"#222222"} />
+                                          <svg xmlns={"http://www.w3.org/2000/svg"} width={"14.000000pt"} height={"14.000000pt"} viewBox={"0 0 14.000000 14.000000"} preserveAspectRatio={"xMidYMid meet"}>
+                                            <g transform={"translate(0.000000,14.000000) scale(0.100000,-0.100000)"} fill={"#000000"} stroke={"none"}>
+                                              <path d={"M30 105 l-34 -35 34 -35 c18 -19 36 -33 39 -30 2 3 -6 16 -19 30 l-23 25 56 0 c31 0 57 5 57 10 0 6 -26 10 -57 10 l-56 0 23 25 c13 14 21 27 19 30 -3 3 -21 -11 -39 -30z"} />
+                                            </g>
                                           </svg>
                                           {" "}
                                         </div>
@@ -851,26 +606,28 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </a>
                                 {" "}
-                                <a className={"elementor-element elementor-element-ef07c38 e-con-full buttons elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child"} data-id={"ef07c38"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"https://onelink.to/z798kn"}>
+                                <a className={"elementor-element elementor-element-58a1114 e-con-full buttons elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child"} data-id={"58a1114"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"https://onelink.to/z798kn"}>
                                   {" "}
-                                  <div className={"elementor-element elementor-element-9246786 headi elementor-widget elementor-widget-heading"} data-id={"9246786"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                                  <div className={"elementor-element elementor-element-3109300 headi elementor-widget elementor-widget-heading"} data-id={"3109300"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                     {" "}
                                     <h2 className={"elementor-heading-title elementor-size-default"}>
-                                      {"Get in Touch"}
+                                      {"تواصل معنا"}
                                     </h2>
                                     {" "}
                                   </div>
                                   {" "}
-                                  <div className={"elementor-element elementor-element-6af7707 e-con-full box-svg e-flex e-con e-child"} data-id={"6af7707"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
+                                  <div className={"elementor-element elementor-element-b5b26f9 e-con-full box-svg e-flex e-con e-child"} data-id={"b5b26f9"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-bc83c9d svg-btn  elementor-view-default elementor-widget elementor-widget-icon"} data-id={"bc83c9d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon.default"}>
+                                    <div className={"elementor-element elementor-element-8a08f8f svg-btn  elementor-view-default elementor-widget elementor-widget-icon"} data-id={"8a08f8f"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon.default"}>
                                       {" "}
                                       <div className={"elementor-icon-wrapper"}>
                                         {" "}
                                         <div className={"elementor-icon"}>
                                           {" "}
-                                          <svg xmlns={"http://www.w3.org/2000/svg"} width={"14"} height={"14"} viewBox={"0 0 14 14"} fill={"none"}>
-                                            <path d={"M7.47934 13.8016C7.21483 14.0662 6.78599 14.0661 6.52143 13.8016C6.25688 13.5371 6.25688 13.1083 6.52143 12.8437L11.6874 7.67773L0.677413 7.67772C0.303463 7.67761 0.000118835 7.37426 -1.29542e-06 7.0003C-1.26271e-06 6.62625 0.303388 6.323 0.677413 6.32288L11.6874 6.32288L6.52143 1.15622C6.25689 0.89167 6.25689 0.462852 6.52143 0.198303C6.786 -0.0660273 7.21486 -0.0661741 7.47934 0.198303L13.8016 6.52135C14.0661 6.7859 14.0662 7.21475 13.8016 7.47926L7.47934 13.8016Z"} fill={"#222222"} />
+                                          <svg xmlns={"http://www.w3.org/2000/svg"} width={"14.000000pt"} height={"14.000000pt"} viewBox={"0 0 14.000000 14.000000"} preserveAspectRatio={"xMidYMid meet"}>
+                                            <g transform={"translate(0.000000,14.000000) scale(0.100000,-0.100000)"} fill={"#000000"} stroke={"none"}>
+                                              <path d={"M30 105 l-34 -35 34 -35 c18 -19 36 -33 39 -30 2 3 -6 16 -19 30 l-23 25 56 0 c31 0 57 5 57 10 0 6 -26 10 -57 10 l-56 0 23 25 c13 14 21 27 19 30 -3 3 -21 -11 -39 -30z"} />
+                                            </g>
                                           </svg>
                                           {" "}
                                         </div>
@@ -891,27 +648,27 @@ export default function ContentR1f6d4ca4() {
                           {" "}
                         </div>
                         {" "}
-                        <div className={"elementor-element elementor-element-f70e9a2 e-con-full e-flex e-con e-child"} data-id={"f70e9a2"} data-element_type={"container"} data-e-type={"container"}>
+                        <div className={"elementor-element elementor-element-50aa01d e-con-full e-flex e-con e-child"} data-id={"50aa01d"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}
-                          <div className={"elementor-element elementor-element-63dd647 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"63dd647"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
+                          <div className={"elementor-element elementor-element-cc62ba1 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"cc62ba1"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                             {" "}
                             <h2 className={"elementor-heading-title elementor-size-default"}>
-                              {"Everything you need to know"}
+                              {"كل ما تحتاج إلى معرفته"}
                             </h2>
                             {" "}
                           </div>
                           {" "}
-                          <div className={"elementor-element elementor-element-90a8028 elementor-widget elementor-widget-n-accordion"} data-id={"90a8028"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"default_state\":\"expanded\",\"max_items_expended\":\"one\",\"n_accordion_animation_duration\":{\"unit\":\"ms\",\"size\":400,\"sizes\":[]}}"} data-widget_type={"nested-accordion.default"}>
+                          <div className={"elementor-element elementor-element-2f1b719 elementor-widget elementor-widget-n-accordion"} data-id={"2f1b719"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"default_state\":\"expanded\",\"max_items_expended\":\"one\",\"n_accordion_animation_duration\":{\"unit\":\"ms\",\"size\":400,\"sizes\":[]}}"} data-widget_type={"nested-accordion.default"}>
                             {" "}
                             <div className={"e-n-accordion"} aria-label={"Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys"}>
                               {" "}
-                              <details id={"e-n-accordion-item-1510"} className={"e-n-accordion-item"} open>
+                              <details id={"e-n-accordion-item-4930"} className={"e-n-accordion-item"} open>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"1"} tabIndex={"0"} aria-expanded={"true"} aria-controls={"e-n-accordion-item-1510"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"1"} tabIndex={"0"} aria-expanded={"true"} aria-controls={"e-n-accordion-item-4930"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {" How does Nafsi work? "}
+                                      {" كيف يعمل تطبيق نفسي؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -935,14 +692,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1510"} className={"elementor-element elementor-element-ee200c1 e-con-full e-flex e-con e-child"} data-id={"ee200c1"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4930"} className={"elementor-element elementor-element-6c3564b e-con-full e-flex e-con e-child"} data-id={"6c3564b"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1510"} className={"elementor-element elementor-element-16fd2f7 e-con-full e-flex e-con e-child"} data-id={"16fd2f7"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4930"} className={"elementor-element elementor-element-8ac3a56 e-con-full e-flex e-con e-child"} data-id={"8ac3a56"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-2ca9230 elementor-widget elementor-widget-text-editor"} data-id={"2ca9230"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-bf14a38 elementor-widget elementor-widget-text-editor"} data-id={"bf14a38"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"We make it easy for you to find the right help for you. We will start by asking you some questions to identify your needs, preferences, and the issues you are dealing with; Alternatively, you can browse our professionals’ profiles and select the therapist you believe is right for you. Once you match with a therapist, you can schedule a video session at any available slots convenient for you."}
+                                        {"نجعل العثور على الدعم النفسي المناسب لك أمراً سهلاً، إذ نبدأ بطرح بعض الأسئلة لفهم احتياجاتك، وتفضيلاتك، والتحديات التي تواجهها؛ كما يمكنك تصفّح ملفات الأخصائيين لدينا واختيار المعالج الذي تراه الأنسب لك. يمكنك بعد اختيار المعالج المناسب حجز جلسة فيديو في أي موعد متاح يناسب جدولك بكل سهولة."}
                                       </p>
                                       {" "}
                                     </div>
@@ -953,13 +710,13 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </details>
                               {" "}
-                              <details id={"e-n-accordion-item-1511"} className={"e-n-accordion-item"}>
+                              <details id={"e-n-accordion-item-4931"} className={"e-n-accordion-item"}>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"2"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-1511"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"2"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-4931"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {" How will I communicate with my therapist? "}
+                                      {" كيف سأتواصل مع المعالج الخاص بي؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -983,14 +740,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1511"} className={"elementor-element elementor-element-c1c9ee1 e-con-full e-flex e-con e-child"} data-id={"c1c9ee1"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4931"} className={"elementor-element elementor-element-0446b4b e-con-full e-flex e-con e-child"} data-id={"0446b4b"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1511"} className={"elementor-element elementor-element-0eaaebc e-con-full e-flex e-con e-child"} data-id={"0eaaebc"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4931"} className={"elementor-element elementor-element-7b2a61f e-con-full e-flex e-con e-child"} data-id={"7b2a61f"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-5b6d219 elementor-widget elementor-widget-text-editor"} data-id={"5b6d219"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-14315d3 elementor-widget elementor-widget-text-editor"} data-id={"14315d3"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"You will have a video session with your therapist through a private & confidential tele-consultation platform – that is certified by the regulators. You can remain in touch with your therapist via email or chat between your sessions."}
+                                        {" يمكنك التواصل مع معالجك بسهولة وأمان من خلال جلسات فيديو خاصة عبر تطبيق نفسي، ستتمكن بعد حجز الموعد من الانضمام إلى الجلسة في الوقت المحدد والتواصل مع معالجك أينما كنت، مع الحفاظ الكامل على الخصوصية والسرية."}
                                       </p>
                                       {" "}
                                     </div>
@@ -1001,13 +758,13 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </details>
                               {" "}
-                              <details id={"e-n-accordion-item-1512"} className={"e-n-accordion-item"}>
+                              <details id={"e-n-accordion-item-4932"} className={"e-n-accordion-item"}>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"3"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-1512"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"3"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-4932"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {" Why choose Nafsi? "}
+                                      {" لماذا تختار نفسي؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -1031,14 +788,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1512"} className={"elementor-element elementor-element-188fe3e e-con-full e-flex e-con e-child"} data-id={"188fe3e"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4932"} className={"elementor-element elementor-element-945533e e-con-full e-flex e-con e-child"} data-id={"945533e"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1512"} className={"elementor-element elementor-element-f07191e e-con-full e-flex e-con e-child"} data-id={"f07191e"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4932"} className={"elementor-element elementor-element-1b75e80 e-con-full e-flex e-con e-child"} data-id={"1b75e80"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-0734490 elementor-widget elementor-widget-text-editor"} data-id={"0734490"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-96147fd elementor-widget elementor-widget-text-editor"} data-id={"96147fd"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"Our passionate and compassionate professionals are driven by the mission of helping people live better and happier lives every day. Nafsi’s values are empathy, inclusivity, confidentiality & community. The professionals we onboard are trained & vetted to adopt these values when they deliver high quality care on Nafsi. And we take the burden off you to find the right match for your mental health journey."}
+                                        {" نساعدك في الوصول إلى الدعم النفسي المناسب بطريقة بسيطة وآمنة، إذ يتيح لك تطبيق نفسي الاختيار من بين مجموعة من الأخصائيين المرخّصين، وحجز الجلسات بسهولة ومتابعة تقدّمك النفسي، مع تجربة مصممة لتناسب احتياجاتك وراحتك."}
                                       </p>
                                       {" "}
                                     </div>
@@ -1049,13 +806,13 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </details>
                               {" "}
-                              <details id={"e-n-accordion-item-1513"} className={"e-n-accordion-item"}>
+                              <details id={"e-n-accordion-item-4933"} className={"e-n-accordion-item"}>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"4"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-1513"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"4"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-4933"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {" What does being a DHA licensed platform mean? "}
+                                      {" ماذا تعني منصة مرخّصة من هيئة الصحة بدبي (DHA)؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -1079,14 +836,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1513"} className={"elementor-element elementor-element-294a01b e-con-full e-flex e-con e-child"} data-id={"294a01b"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4933"} className={"elementor-element elementor-element-79e0eb0 e-con-full e-flex e-con e-child"} data-id={"79e0eb0"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1513"} className={"elementor-element elementor-element-a34c950 e-con-full e-flex e-con e-child"} data-id={"a34c950"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4933"} className={"elementor-element elementor-element-cd97e56 e-con-full e-flex e-con e-child"} data-id={"cd97e56"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-e51a3ba elementor-widget elementor-widget-text-editor"} data-id={"e51a3ba"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-d75f1be elementor-widget elementor-widget-text-editor"} data-id={"d75f1be"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"Nafsi had to meet high standards of security, performance & quality to acquire the DHA license. Adopting the high levels of care required by the user."}
+                                        {"يعني ذلك أن منصة نفسي تعمل وفق معايير ولوائح هيئة الصحة بدبي (DHA)، وتلتزم بتقديم خدمات الصحة النفسية ضمن إطار مهني وآمن، من خلال أخصائيين مؤهلين ومرخّصين لضمان جودة الرعاية وحماية خصوصية المستخدمين."}
                                       </p>
                                       {" "}
                                     </div>
@@ -1097,13 +854,13 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </details>
                               {" "}
-                              <details id={"e-n-accordion-item-1514"} className={"e-n-accordion-item"}>
+                              <details id={"e-n-accordion-item-4934"} className={"e-n-accordion-item"}>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"5"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-1514"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"5"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-4934"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {" What conditions does Nafsi treat? "}
+                                      {" ما الحالات التي يساعد نفسي (Nafsi) في علاجها؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -1127,14 +884,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1514"} className={"elementor-element elementor-element-c277508 e-con-full e-flex e-con e-child"} data-id={"c277508"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4934"} className={"elementor-element elementor-element-57eaf61 e-con-full e-flex e-con e-child"} data-id={"57eaf61"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1514"} className={"elementor-element elementor-element-045ae4b e-con-full e-flex e-con e-child"} data-id={"045ae4b"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4934"} className={"elementor-element elementor-element-8ca619e e-con-full e-flex e-con e-child"} data-id={"8ca619e"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-0784a62 elementor-widget elementor-widget-text-editor"} data-id={"0784a62"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-2acf8b5 elementor-widget elementor-widget-text-editor"} data-id={"2acf8b5"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"Our therapists specialize in providing consultation and professional help for a wide range of issues, including stress, anxiety, depression, grief, trauma, anger, addictions, sleeping disorders, parenting difficulties, relationship problems, family conflicts, and more."}
+                                        {"نساعدك في الوصول إلى الدعم النفسي المناسب لمجموعة واسعة من الحالات والتحديات النفسية، بما في ذلك القلق، والاكتئاب، والتوتر، واضطرابات النوم، ومشكلات العلاقات، وضغوط الحياة، وغيرها من التحديات التي تؤثر على صحتك النفسية وجودة حياتك، إذ يبدأ الأمر بفهم احتياجاتك من خلال بعض الأسئلة البسيطة، أو يمكنك تصفّح ملفات الأخصائيين لدينا واختيار المعالج الأنسب لك؛ بعد اختيار المعالج، يمكنك حجز جلسة فيديو في الموعد الذي يناسبك بكل سهولة وأمان."}
                                       </p>
                                       {" "}
                                     </div>
@@ -1145,13 +902,13 @@ export default function ContentR1f6d4ca4() {
                                 {" "}
                               </details>
                               {" "}
-                              <details id={"e-n-accordion-item-1515"} className={"e-n-accordion-item"}>
+                              <details id={"e-n-accordion-item-4935"} className={"e-n-accordion-item"}>
                                 {" "}
-                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"6"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-1515"}>
+                                <summary className={"e-n-accordion-item-title"} data-accordion-index={"6"} tabIndex={"-1"} aria-expanded={"false"} aria-controls={"e-n-accordion-item-4935"}>
                                   {" "}
                                   <span className={"e-n-accordion-item-title-header"}>
                                     <div className={"e-n-accordion-item-title-text"}>
-                                      {"  Does Nafsi offer mental health services for children? "}
+                                      {" هل يقدم نفسي (Nafsi) خدمات الصحة النفسية للأطفال؟ "}
                                     </div>
                                   </span>
                                   {" "}
@@ -1175,14 +932,14 @@ export default function ContentR1f6d4ca4() {
                                   {" "}
                                 </summary>
                                 {" "}
-                                <div role={"region"} aria-labelledby={"e-n-accordion-item-1515"} className={"elementor-element elementor-element-a3dd58c e-con-full e-flex e-con e-child"} data-id={"a3dd58c"} data-element_type={"container"} data-e-type={"container"}>
+                                <div role={"region"} aria-labelledby={"e-n-accordion-item-4935"} className={"elementor-element elementor-element-83b53d1 e-con-full e-flex e-con e-child"} data-id={"83b53d1"} data-element_type={"container"} data-e-type={"container"}>
                                   {" "}
-                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-1515"} className={"elementor-element elementor-element-bf3058a e-con-full e-flex e-con e-child"} data-id={"bf3058a"} data-element_type={"container"} data-e-type={"container"}>
+                                  <div role={"region"} aria-labelledby={"e-n-accordion-item-4935"} className={"elementor-element elementor-element-c9c3657 e-con-full e-flex e-con e-child"} data-id={"c9c3657"} data-element_type={"container"} data-e-type={"container"}>
                                     {" "}
-                                    <div className={"elementor-element elementor-element-3d31830 elementor-widget elementor-widget-text-editor"} data-id={"3d31830"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
+                                    <div className={"elementor-element elementor-element-d471f9d elementor-widget elementor-widget-text-editor"} data-id={"d471f9d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
                                       {" "}
                                       <p>
-                                        {"Currently no. We are onboarding child psychiatrists, psychologists & therapists to provide this service. However, we have professionals that specialize in supporting and guiding parents."}
+                                        {" نعم، يوفر نفسي دعماً متخصصاً للصحة النفسية للأطفال من خلال أخصائيين مؤهلين، لمساعدتهم في التعامل مع التحديات النفسية والعاطفية والسلوكية بما يتناسب مع أعمارهم واحتياجاتهم، إذ يمكنك البدء بالإجابة عن بعض الأسئلة لفهم احتياجات طفلك، أو تصفّح ملفات الأخصائيين واختيار المعالج الأنسب له. بعد ذلك، يمكنك حجز جلسة فيديو في الوقت المناسب لك، والحصول على الدعم من أي مكان بطريقة آمنة وسرّية."}
                                       </p>
                                       {" "}
                                     </div>
@@ -1211,7 +968,7 @@ export default function ContentR1f6d4ca4() {
                       {" "}
                       <div className={"elementor-element elementor-element-e36d25e elementor-align-justify elementor-widget elementor-widget-button"} data-id={"e36d25e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
                         {" "}
-                        <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Mohamad%20Alsaadi%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F"}>
+                        <a className={"elementor-button elementor-button-link elementor-size-sm"} href={String(p.buttonHref2)}>
                           {" "}
                           <span className={"elementor-button-content-wrapper"}>
                             {" "}
@@ -1224,7 +981,7 @@ export default function ContentR1f6d4ca4() {
                             </span>
                             {" "}
                             <span className={"elementor-button-text"}>
-                              {"Book on WhatsApp"}
+                              {"احجز عبر الواتساب"}
                             </span>
                             {" "}
                           </span>

@@ -16,7 +16,7 @@ export function templateKey(content) {
   const find = n => {
     for (const c of n.childNodes ?? []) {
       const type = attr(c, "data-elementor-type");
-      if (type && ["single-post", "single-page", "single"].includes(type)) return `${pascal(type)}${attr(c, "data-elementor-id")}`;
+      if (type && ["single-post", "single-page", "single", "wp-page", "archive"].includes(type)) return `${pascal(type)}${attr(c, "data-elementor-id")}`;
       const inner = c.tagName && find(c);
       if (inner) return inner;
     }

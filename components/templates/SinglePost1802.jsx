@@ -17,7 +17,7 @@ export default function SinglePost1802({ p }) {
                 {" "}
                 <div className={"elementor-element elementor-element-0cfbc3d elementor-widget elementor-widget-button"} data-id={"0cfbc3d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
                   {" "}
-                  <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"/blogs/"}>
+                  <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"/articles/"}>
                     {" "}
                     <span className={"elementor-button-content-wrapper"}>
                       {" "}
@@ -160,7 +160,7 @@ export default function SinglePost1802({ p }) {
                   {" "}
                 </div>
                 {" "}
-                <a className={"elementor-element elementor-element-04c8620 e-con-full buttons e-flex e-con e-child"} data-id={"04c8620"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"#"}>
+                <a className={"elementor-element elementor-element-04c8620 e-con-full buttons e-flex e-con e-child"} data-id={"04c8620"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/articles/"}>
                   {" "}
                   <div className={"elementor-element elementor-element-eff5b05 headi elementor-widget elementor-widget-heading"} data-id={"eff5b05"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                     {" "}
