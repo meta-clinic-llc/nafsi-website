@@ -1,4 +1,5 @@
 // /ar/الرئيسية/
+import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 export default function ContentP1910() {
   return (
     <div id={"content"} className={"site-content"}>
@@ -20,45 +21,7 @@ export default function ContentP1910() {
                 {" "}
                 <div className={"elementor-element elementor-element-c9fbadd e-con-full e-flex e-con e-child"} data-id={"c9fbadd"} data-element_type={"container"} data-e-type={"container"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-e87462a elementor-position-inline-start elementor-view-default elementor-mobile-position-block-start elementor-invisible elementor-widget elementor-widget-icon-box"} data-id={"e87462a"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_animation\":\"fadeIn\"}"} data-widget_type={"icon-box.default"}>
-                    {" "}
-                    <div className={"elementor-icon-box-wrapper"}>
-                      {" "}
-                      <div className={"elementor-icon-box-icon"}>
-                        {" "}
-                        <span className={"elementor-icon"}>
-                          {" "}
-                          <svg aria-hidden={"true"} className={"e-font-icon-svg e-fas-circle"} viewBox={"0 0 512 512"} xmlns={"http://www.w3.org/2000/svg"}>
-                            <path d={"M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"} />
-                          </svg>
-                          {" "}
-                        </span>
-                        {" "}
-                      </div>
-                      {" "}
-                      <div className={"elementor-icon-box-content"}>
-                        {" "}
-                        <h3 className={"elementor-icon-box-title"}>
-                          {" "}
-                          <span>
-                            {"\n\t\t\t\t\t\t\tمتاح في أي مكان.\t\t\t\t\t\t"}
-                          </span>
-                          {" "}
-                        </h3>
-                        {" "}
-                      </div>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                  <div className={"elementor-element elementor-element-b0c3a7a elementor-widget elementor-widget-text-editor"} data-id={"b0c3a7a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                    {" "}
-                    <p>
-                      {"منصتك الموثوقة لدعم الصحة النفسية."}
-                    </p>
-                    {" "}
-                  </div>
+                  <HomeHeroIntro locale={"ar"} />
                   {" "}
                   <div className={"elementor-element elementor-element-a32c1a8 elementor-widget elementor-widget-html"} data-id={"a32c1a8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
@@ -328,45 +291,7 @@ export default function ContentP1910() {
                 {" "}
                 <div className={"elementor-element elementor-element-32ae0d3 e-con-full e-flex e-con e-child"} data-id={"32ae0d3"} data-element_type={"container"} data-e-type={"container"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-0d6833b elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-invisible elementor-widget elementor-widget-icon-box"} data-id={"0d6833b"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_animation\":\"fadeIn\"}"} data-widget_type={"icon-box.default"}>
-                    {" "}
-                    <div className={"elementor-icon-box-wrapper"}>
-                      {" "}
-                      <div className={"elementor-icon-box-icon"}>
-                        {" "}
-                        <span className={"elementor-icon"}>
-                          {" "}
-                          <svg aria-hidden={"true"} className={"e-font-icon-svg e-fas-circle"} viewBox={"0 0 512 512"} xmlns={"http://www.w3.org/2000/svg"}>
-                            <path d={"M256 8C119 8 8 119 8 256s111 248 248 248 248-111 248-248S393 8 256 8z"} />
-                          </svg>
-                          {" "}
-                        </span>
-                        {" "}
-                      </div>
-                      {" "}
-                      <div className={"elementor-icon-box-content"}>
-                        {" "}
-                        <h3 className={"elementor-icon-box-title"}>
-                          {" "}
-                          <span>
-                            {"\n\t\t\t\t\t\t\tمتاح في أي مكان. \t\t\t\t\t\t"}
-                          </span>
-                          {" "}
-                        </h3>
-                        {" "}
-                      </div>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                  <div className={"elementor-element elementor-element-3b8e82d elementor-widget elementor-widget-text-editor"} data-id={"3b8e82d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                    {" "}
-                    <p>
-                      {"منصتك الموثوقة لدعم الصحة النفسية."}
-                    </p>
-                    {" "}
-                  </div>
+                  <HomeHeroIntro locale={"ar"} mobile />
                   {" "}
                   <div className={"elementor-element elementor-element-ca7172d elementor-widget elementor-widget-html"} data-id={"ca7172d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
