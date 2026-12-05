@@ -1,6 +1,7 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
 import { requestUrl } from "../../../lib/request-url.mjs";
 import { subscribe } from "../../../lib/subscriptions.mjs";
+import { BodyTooLargeError, readLimitedBody } from "../../../lib/limited-body.mjs";
 
 export const runtime = "nodejs";
 
@@ -26,17 +27,12 @@ export async function POST(request) {
   const origin = request.headers.get("origin");
   const requestOrigin = requestUrl(request).origin;
   if (origin && origin !== requestOrigin) return json({ success: false }, { status: 403 });
-  if (Number(request.headers.get("content-length")) > 8192) {
-    return json({ success: false }, { status: 413 });
-  }
-
   let data;
   try {
-    const bytes = await request.arrayBuffer();
-    if (bytes.byteLength > 8192) return json({ success: false }, { status: 413 });
+    const bytes = await readLimitedBody(request, 8192);
     data = await new Response(bytes, { headers: request.headers }).formData();
-  } catch {
-    return json({ success: false }, { status: 400 });
+  } catch (error) {
+    return json({ success: false }, { status: error instanceof BodyTooLargeError ? 413 : 400 });
   }
 
   const action = data.get("action");
