@@ -72,7 +72,9 @@ function menuItem(li) {
   const sub = li.childNodes.find(c => c.tagName === "ul");
   const liClass = classes(li).filter(c => !currentLi.test(c));
   const aAttrs = Object.fromEntries(a.attrs.filter(x => x.name !== "aria-current").map(x => [x.name, x.name === "class" ? x.value.split(/\s+/).filter(c => c !== "elementor-item-active").join(" ") : x.value]));
-  const item = { li: { ...Object.fromEntries(li.attrs.map(x => [x.name, x.value])), class: liClass.join(" ") }, a: aAttrs, html: innerHTML(a) };
+  if (a.childNodes.some(node => node.nodeName !== "#text")) throw new Error("Navigation label contains unsupported markup");
+  const label = a.childNodes.map(node => node.value).join("");
+  const item = { li: { ...Object.fromEntries(li.attrs.map(x => [x.name, x.value])), class: liClass.join(" ") }, a: aAttrs, label };
   if (liClass.includes("lang-item")) {
     item.lang = true;
     if (classes(li).includes("no-translation")) item.fallbackHref = aAttrs.href;

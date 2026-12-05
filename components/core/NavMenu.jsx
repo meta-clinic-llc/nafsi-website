@@ -28,7 +28,7 @@ function Item({ item, p }) {
   const anchorClass = active ? aClass.replace(/\belementor-item\b/, "elementor-item elementor-item-active") : aClass;
   return (
     <li {...reactProps({ ...item.li, class: liClasses.join(" ") })}>
-      <a {...reactProps(restA)} {...(current ? { "aria-current": "page" } : {})} className={anchorClass} dangerouslySetInnerHTML={{ __html: item.html }} />
+      <a {...reactProps(restA)} {...(current ? { "aria-current": "page" } : {})} className={anchorClass}>{item.label}</a>
       {item.sub && <ul {...reactProps(item.sub.attrs)}>{item.sub.items.map((sub, i) => <Item key={i} item={sub} p={p} />)}</ul>}
     </li>
   );
