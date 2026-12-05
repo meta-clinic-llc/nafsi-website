@@ -48,13 +48,12 @@ const viewports = {
 // Same normalisation on both sides: finished animations, carousels at slide 0.
 const settle = async page => {
   await page.evaluate(async () => {
-    const families = new Set();
-    for (const sheet of document.styleSheets) {
-      let rules; try { rules = sheet.cssRules; } catch { continue; }
-      for (const rule of rules) if (rule instanceof CSSFontFaceRule) families.add(rule.style.getPropertyValue("font-family"));
-    }
-    await Promise.all([...families].flatMap(f => ["400", "500", "600", "700"].map(w => document.fonts.load(`${w} 16px ${f}`).catch(() => {}))));
-    await document.fonts.ready;
+    // Wait for the fonts the page actually uses. Loading every declared
+    // family and weight creates artificial requests and can stall live sites.
+    await Promise.race([
+      document.fonts.ready,
+      new Promise((_, reject) => setTimeout(() => reject(new Error("Timed out waiting for page fonts")), 20000)),
+    ]);
   });
   await page.addStyleTag({ content: `*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important;caret-color:transparent!important}
     .elementor-invisible{visibility:visible!important}` }).catch(() => {});
