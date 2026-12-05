@@ -19,6 +19,7 @@ import { legalContent } from "./legal-content.mjs";
 import { homeWorks } from "./home-works.mjs";
 import { homeCounters } from "./home-counters.mjs";
 import { homeFaq } from "./home-faq.mjs";
+import { homeArticleCards } from "./home-article-cards.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
@@ -266,6 +267,7 @@ const legal = {};
 const works = {};
 const counters = {};
 const faq = {};
+const articles = {};
 for (const { name, route, node } of contents) {
   const migrated = legalContent(node, name);
   if (migrated) legal[name] = migrated.widgets;
@@ -276,8 +278,10 @@ for (const { name, route, node } of contents) {
   if (homeStats) counters[locale] = homeStats.copy;
   const homeQuestions = locale && homeFaq(node, locale);
   if (homeQuestions) faq[locale] = homeQuestions.copy;
-  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : "";
-  const hook = migrated?.hook ?? (home && ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context)));
+  const homeArticles = locale && homeArticleCards(node, locale);
+  if (homeArticles) articles[locale] = homeArticles.copy;
+  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport homeArticleCardsContent from "../../content/site/home-article-cards.json";\nimport HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : "";
+  const hook = migrated?.hook ?? (home && ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context)));
   let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
   await writeFile(`components/content/${name}.jsx`, fixArabicHomeProfileLinks(directoryContent(source, name), name));
@@ -286,6 +290,7 @@ await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n"
 await writeFile("content/site/home-works.json", JSON.stringify(works, null, 2) + "\n");
 await writeFile("content/site/home-counters.json", JSON.stringify(counters, null, 2) + "\n");
 await writeFile("content/site/home-faq.json", JSON.stringify(faq, null, 2) + "\n");
+await writeFile("content/site/home-article-cards.json", JSON.stringify(articles, null, 2) + "\n");
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
 await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
