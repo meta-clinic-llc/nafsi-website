@@ -15,6 +15,7 @@ import { articleBlocks } from "./article-blocks.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
 import { directoryContent } from "./directory-content.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
+import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
@@ -244,7 +245,7 @@ for (const [name, chunk] of chunks) {
 for (const { name, route, node } of contents) {
   let source = `// ${route}\nexport default function ${name}() {\n  return (\n${toJSX(node, { indent: 2 })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
-  await writeFile(`components/content/${name}.jsx`, directoryContent(source, name));
+  await writeFile(`components/content/${name}.jsx`, fixArabicHomeProfileLinks(directoryContent(source, name), name));
 }
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
 await rm("components/templates", { recursive: true, force: true });

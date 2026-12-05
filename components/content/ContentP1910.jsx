@@ -940,7 +940,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6ade6dcace2302c21fb79967"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6ade6dcace2302c21fb79967"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1022,7 +1022,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6a686d90df2787af76ec31a9"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6a686d90df2787af76ec31a9"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1104,7 +1104,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=665aeddc023d0b1a2f5bbcfd"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=665aeddc023d0b1a2f5bbcfd"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1186,7 +1186,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6acdd5c680bd05527160fe3e"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6acdd5c680bd05527160fe3e"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1268,7 +1268,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6a35110ddf2787af76ec31a1"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6a35110ddf2787af76ec31a1"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1350,7 +1350,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6640d952fb71e306c5c8489a"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6640d952fb71e306c5c8489a"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1432,7 +1432,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=66fc02eeb5ed104fd0b915ea"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=66fc02eeb5ed104fd0b915ea"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1514,7 +1514,7 @@ export default function ContentP1910() {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/المعالج/?id=6a9ee2c40e6d54331df3fb74"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالج/?id=6a9ee2c40e6d54331df3fb74"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
