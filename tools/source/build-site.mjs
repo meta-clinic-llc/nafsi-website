@@ -14,6 +14,7 @@ import { fixGeneratedSearchRatings } from "./search-rating-fix.mjs";
 import { articleBlocks } from "./article-blocks.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
 import { directoryContent } from "./directory-content.mjs";
+import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
@@ -119,7 +120,7 @@ function makeChunk(node, facts, context, templateId) {
       return `<NavMenu menu={menus[${js(key)}]} p={p} />`;
     }
   };
-  const body = fixGeneratedSearchRatings(toJSX(copy, { hook, indent: 2 }));
+  const body = fixArabicFilterIcons(fixGeneratedSearchRatings(toJSX(copy, { hook, indent: 2 })));
   const signature = hash(body);
   const label = pascal(chunkLabel(node, context));
   let name = label;

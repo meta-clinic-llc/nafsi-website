@@ -31,7 +31,7 @@ export default function Popup2188({ p }) {
                   <div className={"filter-section half"}>
                     {" "}
                     <h4>
-                      <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2025/04/Icon-Stroke-7.png")} />
+                      <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2026/09/Icon-Stroke-16.svg")} />
                       {" نوع الجلسة"}
                     </h4>
                     {" "}
@@ -64,7 +64,7 @@ export default function Popup2188({ p }) {
                   <div className={"filter-section half"}>
                     {" "}
                     <h4>
-                      <img alt={"Vector"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2025/04/Vector-22.png")} />
+                      <img alt={"Vector"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2026/09/Vector-33.svg")} />
                       {" نوع الأخصائي"}
                     </h4>
                     {" "}
@@ -99,7 +99,7 @@ export default function Popup2188({ p }) {
                 <div className={"filter-section"}>
                   {" "}
                   <h4>
-                    <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2025/04/Icon-Stroke-8.png")} />
+                    <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2026/09/Icon-Stroke-18.svg")} />
                     {" التخصصات"}
                   </h4>
                   {" "}
@@ -426,7 +426,7 @@ export default function Popup2188({ p }) {
                 <div className={"filter-section"}>
                   {" "}
                   <h4>
-                    <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2025/04/Icon-Stroke-9.png")} />
+                    <img alt={"Icon Stroke"} decoding={"async"} loading={"lazy"} style={{"width":"24px"}} src={new String("/wp-content/uploads/2026/09/Icon-Stroke-19.svg")} />
                     {" اللغة"}
                   </h4>
                   {" "}
