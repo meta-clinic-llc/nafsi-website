@@ -28,8 +28,10 @@ const candidate = option("--candidate", "http://127.0.0.1:3207");
 const out = option("--out", "verification/visual");
 const only = option("--viewports", "desktop,tablet,mobile").split(",");
 const cacheDir = option("--cache", "verification/wp-cache");
+const loadTimeout = Number(option("--load-timeout", "300000"));
 const liveReference = flag("--live-reference");
 const paths = args.length ? args : ["/"];
+if (!Number.isInteger(loadTimeout) || loadTimeout < 1000 || loadTimeout > 900000) throw new Error("--load-timeout must be 1000 to 900000 milliseconds");
 // Reference requests are answered from disk when available. Cache misses and
 // candidate requests go through the same shared queue; there are no retries.
 const snapshot = JSON.parse(await readFile("source/wordpress/index.json", "utf8").catch(() => "{}"));
@@ -94,10 +96,17 @@ const settle = async page => {
 
 const capture = async (browser, base, path, name, cached) => {
   const context = await browser.newContext({ ...viewports[name], locale: "en-US", reducedMotion: "reduce", serviceWorkers: "block" });
-  await installVisualRoutes(context, { fetchSerially, cacheDir, snapshot, mobile: name === "mobile", useCache: cached });
+  const failures = [];
+  const started = Date.now();
+  const timer = setInterval(() => console.error(`Loading ${name} ${path}: ${Math.round((Date.now() - started) / 1000)}s; network ${JSON.stringify(fetchSerially.stats())}`), 15000);
+  try {
+  await installVisualRoutes(context, { fetchSerially, cacheDir, snapshot, mobile: name === "mobile", useCache: cached, onFailure: failure => failures.push(failure) });
   const page = await context.newPage();
-  const response = await page.goto(new URL(path, base).href, { waitUntil: "load", timeout: 90000 });
-  await page.waitForLoadState("networkidle", { timeout: 20000 }).catch(() => {});
+  // Request interception deliberately serializes every asset; waiting for
+  // `load` with a 90s budget fails on resource-heavy pages despite progress.
+  // Fail explicitly rather than writing a misleading partial comparison.
+  const response = await page.goto(new URL(path, base).href, { waitUntil: "load", timeout: loadTimeout });
+  clearInterval(timer);
   await settle(page);
   const { width, height, total } = await page.evaluate(() => ({
     width: window.innerWidth, height: window.innerHeight, total: document.documentElement.scrollHeight,
@@ -120,8 +129,11 @@ const capture = async (browser, base, path, name, cached) => {
     if (rows > 0) PNG.bitblt(shot, png, 0, skip, width, rows, 0, y);
   }
   const image = PNG.sync.write(png);
-  await context.close();
-  return { status: response?.status(), png: PNG.sync.read(image) };
+  return { status: response?.status(), png: PNG.sync.read(image), failures };
+  } finally {
+    clearInterval(timer);
+    await context.close();
+  }
 };
 
 const pad = (png, width, height) => {
@@ -134,6 +146,7 @@ const pad = (png, width, height) => {
 
 const browser = await chromium.launch();
 const results = [];
+try {
 for (const path of paths) {
   const slug = (decodeURIComponent(path).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "") || "home").slice(0, 80);
   for (const name of only) {
@@ -152,10 +165,13 @@ for (const path of paths) {
       path, viewport: name, status: [a.status, b.status],
       size: [`${a.png.width}x${a.png.height}`, `${b.png.width}x${b.png.height}`],
       differentPixels: different, percent: +(100 * different / (width * height)).toFixed(4),
+      resourceFailures: [a.failures, b.failures],
     };
     results.push(row);
     console.log(JSON.stringify(row));
   }
 }
-await browser.close();
 await writeFile(join(out, `results-${Date.now()}.json`), JSON.stringify(results, null, 2));
+} finally {
+  await browser.close();
+}

@@ -6,7 +6,7 @@ const blocked = /google-analytics\.com|googletagmanager\.com|facebook\.(net|com)
 
 // Browser contexts must also use serviceWorkers: 'block'; otherwise a service
 // worker could bypass Playwright's request interception.
-export async function installVisualRoutes(context, { fetchSerially, cacheDir, snapshot = {}, mobile = false, useCache = false }) {
+export async function installVisualRoutes(context, { fetchSerially, cacheDir, snapshot = {}, mobile = false, useCache = false, onFailure = () => {} }) {
   // Never open a real WebSocket, which would bypass HTTP route interception.
   await context.routeWebSocket('**/*', socket => socket.close());
   await context.route('**/*', async route => {
@@ -30,18 +30,22 @@ export async function installVisualRoutes(context, { fetchSerially, cacheDir, sn
         const meta = JSON.parse(await readFile(file + '.json', 'utf8'));
         // Old caches could contain a redirect that the browser follows without
         // interception; treat those entries as misses.
-        if (!(meta.status >= 300 && meta.status < 400 && meta.headers.location))
+        if (!(meta.status >= 300 && meta.status < 400 && meta.headers.location)) {
+          if (meta.status >= 400) onFailure({ url, kind: 'http', status: meta.status, cached: true });
           return route.fulfill({ status: meta.status, headers: meta.headers, body: await readFile(file) });
+        }
       } catch { /* cache miss */ }
     }
     let result;
     try {
       result = await fetchSerially(route);
-    } catch {
+    } catch (error) {
       // A failed request releases the queue and does not cause retries/load.
+      onFailure({ url, kind: 'network', message: String(error.message || error) });
       return route.abort().catch(() => {});
     }
     if (result.status >= 300 && result.status < 400 && result.headers.location) return route.abort();
+    if (result.status >= 400) onFailure({ url, kind: 'http', status: result.status });
     if (useCache && file && result.status < 500) {
       await mkdir(cacheDir, { recursive: true });
       await writeFile(file, result.body);
