@@ -10,6 +10,7 @@ import { pageModel, attr } from "./page-model.mjs";
 import { toJSX, outerHTML, innerHTML, MARK, js } from "./jsx.mjs";
 import { pageFacts } from "./analyze-shared.mjs";
 import { templateKey, buildCards, buildTemplate } from "./templates.mjs";
+import { fixGeneratedSearchRatings } from "./search-rating-fix.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
@@ -112,7 +113,7 @@ function makeChunk(node, facts, context, templateId) {
       return `<NavMenu menu={menus[${js(key)}]} p={p} />`;
     }
   };
-  const body = toJSX(copy, { hook, indent: 2 });
+  const body = fixGeneratedSearchRatings(toJSX(copy, { hook, indent: 2 }));
   const signature = hash(body);
   const label = pascal(chunkLabel(node, context));
   let name = label;
