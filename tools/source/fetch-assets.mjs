@@ -5,6 +5,7 @@
 import { mkdir, readFile, writeFile, readdir, stat } from "node:fs/promises";
 import { dirname, extname, join } from "node:path";
 import { createHash } from "node:crypto";
+import { patchLegacyAsset } from "./patch-legacy-assets.mjs";
 
 const origin = "https://nafsihealth.com";
 const chrome = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0 Safari/537.36";
@@ -70,7 +71,7 @@ async function mirror(url) {
     const result = await download(url);
     await sleep(250);
     if (result.status !== 200) { failed.push(`${result.status} ${url}`); done.set(url, null); return null; }
-    body = result.body;
+    body = /\.js$/i.test(path) ? Buffer.from(patchLegacyAsset(path, result.body.toString("utf8"))) : result.body;
     fetched++;
     await mkdir(dirname(file), { recursive: true });
     await writeFile(file, body);
