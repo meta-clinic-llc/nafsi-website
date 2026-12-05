@@ -1,0 +1,36 @@
+{
+  "en": [
+    {
+      "title": "Nafsi Users",
+      "value": "10000",
+      "suffix": "+"
+    },
+    {
+      "title": "Minutes of Therapy",
+      "value": "4",
+      "suffix": "Millions"
+    },
+    {
+      "title": "Testimonials",
+      "value": "1500",
+      "suffix": "+"
+    }
+  ],
+  "ar": [
+    {
+      "title": "مستخدمو نفسي",
+      "value": "10000",
+      "suffix": "+"
+    },
+    {
+      "title": "دقيقة من العلاج النفسي",
+      "value": "4",
+      "suffix": "ملايين "
+    },
+    {
+      "title": "شهادة من المستخدمين",
+      "value": "1500",
+      "suffix": "+"
+    }
+  ]
+}

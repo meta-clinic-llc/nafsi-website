@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import TherapistPortrait from "../therapists/TherapistPortrait.mjs";
+import TherapistBiography from "../therapists/TherapistBiography.mjs";
 import * as Cards from "./cards/index.js";
 
 export default function WpPage1437({ p }) {
@@ -29,7 +30,7 @@ export default function WpPage1437({ p }) {
                       {" "}
                       <div className={"elementor-element elementor-element-d31a2cb e-con-full e-flex e-con e-child"} data-id={"d31a2cb"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-e92afb6 e-con-full e-flex e-con e-child"} data-id={"e92afb6"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_e92afb6 }} />
+                        <div className={"elementor-element elementor-element-e92afb6 e-con-full e-flex e-con e-child"} data-id={"e92afb6"} data-element_type={"container"} data-e-type={"container"}><TherapistBiography sections={p.biographySections} /></div>
                         {" "}
                         <div className={"elementor-element elementor-element-5f0a9e9 e-con-full e-flex e-con e-child"} data-id={"5f0a9e9"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}

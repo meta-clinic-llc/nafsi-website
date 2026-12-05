@@ -3,6 +3,8 @@ import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
 import HomeWorksStep from "../core/HomeWorksStep.mjs";
 import homeWorksContent from "../../content/site/home-works.json";
+import HomeCounter from "../core/HomeCounter.mjs";
+import homeCountersContent from "../../content/site/home-counters.json";
 
 export default function ContentP1910() {
   return (
@@ -146,83 +148,11 @@ export default function ContentP1910() {
                   {" "}
                   <div className={"elementor-element elementor-element-dd6b902 e-con-full e-flex e-con e-child"} data-id={"dd6b902"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-eedf641 elementor-widget elementor-widget-counter"} data-id={"eedf641"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                      {" "}
-                      <div className={"elementor-counter"}>
-                        {" "}
-                        <div className={"elementor-counter-title"}>
-                          {"مستخدمو نفسي"}
-                        </div>
-                        {" "}
-                        <div className={"elementor-counter-number-wrapper"}>
-                          {" "}
-                          <span className={"elementor-counter-number-prefix"} />
-                          {" "}
-                          <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"10000"} data-from-value={"0"} data-delimiter={","}>
-                            {"0"}
-                          </span>
-                          {" "}
-                          <span className={"elementor-counter-number-suffix"}>
-                            {"+"}
-                          </span>
-                          {" "}
-                        </div>
-                        {" "}
-                      </div>
-                      {" "}
-                    </div>
+                    <HomeCounter copy={homeCountersContent["ar"]} variant={0} index={0} />
                     {" "}
-                    <div className={"elementor-element elementor-element-e32b70c elementor-widget elementor-widget-counter"} data-id={"e32b70c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                      {" "}
-                      <div className={"elementor-counter"}>
-                        {" "}
-                        <div className={"elementor-counter-title"}>
-                          {"دقيقة من العلاج النفسي"}
-                        </div>
-                        {" "}
-                        <div className={"elementor-counter-number-wrapper"}>
-                          {" "}
-                          <span className={"elementor-counter-number-prefix"} />
-                          {" "}
-                          <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"4"} data-from-value={"0"} data-delimiter={","}>
-                            {"0"}
-                          </span>
-                          {" "}
-                          <span className={"elementor-counter-number-suffix"}>
-                            {"ملايين "}
-                          </span>
-                          {" "}
-                        </div>
-                        {" "}
-                      </div>
-                      {" "}
-                    </div>
+                    <HomeCounter copy={homeCountersContent["ar"]} variant={0} index={1} />
                     {" "}
-                    <div className={"elementor-element elementor-element-9f7daf9 elementor-widget elementor-widget-counter"} data-id={"9f7daf9"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                      {" "}
-                      <div className={"elementor-counter"}>
-                        {" "}
-                        <div className={"elementor-counter-title"}>
-                          {"شهادة من المستخدمين"}
-                        </div>
-                        {" "}
-                        <div className={"elementor-counter-number-wrapper"}>
-                          {" "}
-                          <span className={"elementor-counter-number-prefix"} />
-                          {" "}
-                          <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"1500"} data-from-value={"0"} data-delimiter={","}>
-                            {"0"}
-                          </span>
-                          {" "}
-                          <span className={"elementor-counter-number-suffix"}>
-                            {"+"}
-                          </span>
-                          {" "}
-                        </div>
-                        {" "}
-                      </div>
-                      {" "}
-                    </div>
+                    <HomeCounter copy={homeCountersContent["ar"]} variant={0} index={2} />
                     {" "}
                   </div>
                   {" "}
@@ -472,83 +402,11 @@ export default function ContentP1910() {
               {" "}
               <div className={"elementor-element elementor-element-df01585 e-con-full elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child"} data-id={"df01585"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                 {" "}
-                <div className={"elementor-element elementor-element-b28841e elementor-widget elementor-widget-counter"} data-id={"b28841e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                  {" "}
-                  <div className={"elementor-counter"}>
-                    {" "}
-                    <div className={"elementor-counter-title"}>
-                      {"مستخدمو نفسي"}
-                    </div>
-                    {" "}
-                    <div className={"elementor-counter-number-wrapper"}>
-                      {" "}
-                      <span className={"elementor-counter-number-prefix"} />
-                      {" "}
-                      <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"10000"} data-from-value={"0"} data-delimiter={","}>
-                        {"0"}
-                      </span>
-                      {" "}
-                      <span className={"elementor-counter-number-suffix"}>
-                        {"+"}
-                      </span>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
+                <HomeCounter copy={homeCountersContent["ar"]} variant={1} index={0} />
                 {" "}
-                <div className={"elementor-element elementor-element-aa3a850 elementor-widget elementor-widget-counter"} data-id={"aa3a850"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                  {" "}
-                  <div className={"elementor-counter"}>
-                    {" "}
-                    <div className={"elementor-counter-title"}>
-                      {"دقيقة من العلاج النفسي"}
-                    </div>
-                    {" "}
-                    <div className={"elementor-counter-number-wrapper"}>
-                      {" "}
-                      <span className={"elementor-counter-number-prefix"} />
-                      {" "}
-                      <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"4"} data-from-value={"0"} data-delimiter={","}>
-                        {"0"}
-                      </span>
-                      {" "}
-                      <span className={"elementor-counter-number-suffix"}>
-                        {"ملايين "}
-                      </span>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
+                <HomeCounter copy={homeCountersContent["ar"]} variant={1} index={1} />
                 {" "}
-                <div className={"elementor-element elementor-element-8af8472 elementor-widget elementor-widget-counter"} data-id={"8af8472"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"counter.default"}>
-                  {" "}
-                  <div className={"elementor-counter"}>
-                    {" "}
-                    <div className={"elementor-counter-title"}>
-                      {"شهادة من المستخدمين"}
-                    </div>
-                    {" "}
-                    <div className={"elementor-counter-number-wrapper"}>
-                      {" "}
-                      <span className={"elementor-counter-number-prefix"} />
-                      {" "}
-                      <span className={"elementor-counter-number"} data-duration={"2000"} data-to-value={"1500"} data-from-value={"0"} data-delimiter={","}>
-                        {"0"}
-                      </span>
-                      {" "}
-                      <span className={"elementor-counter-number-suffix"}>
-                        {"+"}
-                      </span>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
+                <HomeCounter copy={homeCountersContent["ar"]} variant={1} index={2} />
                 {" "}
               </div>
               {" "}
