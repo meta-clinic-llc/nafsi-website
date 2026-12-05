@@ -20,6 +20,7 @@ import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
+import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
@@ -238,6 +239,7 @@ for (const [name, group] of groups) {
       delete page.data[field];
       delete page.data[name === "SinglePost3164" ? "html_14089da" : "html_025028f"];
     }
+    if (["WpPage1437", "WpPage2449"].includes(name)) page.data = migratePortraitData(page.data);
     delete page.content;
     contents.splice(contents.indexOf(c), 1);
   }
@@ -271,10 +273,11 @@ await writeFile("components/templates/cards/index.js", [...cards.values()].map(c
 for (const t of templates) {
   const hasArticleBlocks = ["SinglePost1802", "SinglePost2384"].includes(t.name);
   const hasNewsContent = ["SinglePost3164", "SinglePost3172"].includes(t.name);
-  const jsx = migrateArticleTemplate(t.name, t.jsx);
+  const jsx = migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx));
   const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\n' : "";
+  const portraitImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistPortrait from "../therapists/TherapistPortrait.mjs";\n' : "";
   const newsImport = hasNewsContent ? 'import NewsContent from "../core/NewsContent.mjs";\n' : "";
-  await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\n${articleImport}${newsImport}import * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${jsx}\n  );\n}\n`);
+  await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\n${articleImport}${newsImport}${portraitImport}import * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${jsx}\n  );\n}\n`);
 }
 await writeFile("components/templates/index.js", templates.map(t => `export { default as ${t.name} } from "./${t.name}.jsx";`).join("\n") + "\n");
 await writeFile("components/content/index.js", contents.map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
