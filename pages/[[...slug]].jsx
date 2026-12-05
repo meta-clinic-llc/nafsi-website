@@ -5,6 +5,7 @@ import * as Templates from "../components/templates/index.js";
 import { isMobileAgent } from "../lib/device.mjs";
 import { hasTherapistProfile, loadPage, resolve } from "../lib/pages.mjs";
 import { prepareProfileRatings } from "../lib/profile-ratings.mjs";
+import { profileLanguageHref } from "../lib/profile-language.mjs";
 import { reactProps } from "../lib/html-attrs.mjs";
 import { directoryQuery, loadTherapistDirectory } from "../lib/therapist-directory.mjs";
 import { getTherapists } from "../lib/therapist-upstream.mjs";
@@ -45,6 +46,9 @@ export async function getServerSideProps({ req, res, resolvedUrl }) {
   if (found.redirect) return { redirect: { destination: found.redirect + url.search, statusCode: 301 } };
   if (!found.key) return { notFound: true };
   const page = prepareProfileRatings(await loadPage(found.key));
+  if (found.status === 200 && typeof page.facts.langHref === "string") {
+    page.facts.langHref = profileLanguageHref(page.facts.langHref, url.pathname, url.searchParams.get("id"), hasTherapistProfile);
+  }
   if (["ContentP1353", "ContentP2144"].includes(page.content)) {
     page.directoryQuery = directoryQuery(url.searchParams, isMobileAgent(req.headers["user-agent"]));
     page.directory = await loadTherapistDirectory({ ...page.directoryQuery, get: getTherapists });

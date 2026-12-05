@@ -14,6 +14,7 @@ import { fixGeneratedSearchRatings } from "./search-rating-fix.mjs";
 import { articleBlocks } from "./article-blocks.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
 import { directoryContent } from "./directory-content.mjs";
+import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
@@ -240,7 +241,7 @@ for (const [key, page] of pagesData) await writeFile(`content/site/pages/${key}.
 for (const [name, chunk] of chunks) {
   const keep = chunk.body.includes("onLoad={keep}") ? `import { keep } from "../core/keep.mjs";\n` : "";
   const imports = keep + (chunk.usesMenu ? `import NavMenu from "../core/NavMenu.jsx";\nimport menus from "../../content/site/menus.json";\n\n` : (keep ? "\n" : ""));
-  await writeFile(`components/site/${name}.jsx`, `${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`);
+  await writeFile(`components/site/${name}.jsx`, fixLegacyScripts(`${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`, name));
 }
 for (const { name, route, node } of contents) {
   let source = `// ${route}\nexport default function ${name}() {\n  return (\n${toJSX(node, { indent: 2 })}\n  );\n}\n`;
