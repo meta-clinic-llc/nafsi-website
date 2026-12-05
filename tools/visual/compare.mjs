@@ -9,6 +9,7 @@ import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { createSerialNetwork } from "./serial-network.mjs";
 import { installVisualRoutes } from "./routes.mjs";
+import { waitForSerialIdle } from "./network-idle.mjs";
 
 const args = process.argv.slice(2);
 const flag = name => {
@@ -115,6 +116,7 @@ const capture = async (browser, base, path, name, cached) => {
       new Promise((_, reject) => { settleTimer = setTimeout(() => reject(new Error(`Timed out settling ${name} ${path}`)), 60000); }),
     ]);
   } finally { clearTimeout(settleTimer); }
+  await waitForSerialIdle(fetchSerially.stats);
   console.error(`Capturing ${name} ${path}`);
   const { width, height, total } = await page.evaluate(() => ({
     width: window.innerWidth, height: window.innerHeight, total: document.documentElement.scrollHeight,
@@ -124,6 +126,7 @@ const capture = async (browser, base, path, name, cached) => {
     const top = Math.min(y, total - height);
     await page.evaluate(t => window.scrollTo(0, t), top);
     await page.waitForTimeout(250);
+    await waitForSerialIdle(fetchSerially.stats);
     if (y > 0) await page.evaluate(() => {
       for (const element of document.querySelectorAll("body *")) {
         const position = getComputedStyle(element).position;
