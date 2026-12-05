@@ -74,10 +74,9 @@ function normalizeHead(list) {
 let failures = 0;
 for (const route of routes) {
   const entry = index[route];
-  // WordPress's mobile markup equals desktop apart from random loop order and the
-  // device body class, so the desktop capture with the phone class is the reference.
-  const reference = pageModel(await readFile(`source/wordpress/${entry.desktop.file}`, "utf8"));
-  if (mobile && reference.bodyAttrs.class) reference.body.attrs.find(a => a.name === "class").value = reference.bodyAttrs.class.replace("ast-desktop", "ast-header-break-point");
+  const capture = mobile ? entry.mobile : entry.desktop;
+  if (!capture?.file) throw new Error(`Missing ${mobile ? "mobile" : "desktop"} reference for ${route}`);
+  const reference = pageModel(await readFile(`source/wordpress/${capture.file}`, "utf8"));
   const expected = normalizeHead(tokens({ childNodes: [{ tagName: "html", attrs: Object.entries(reference.htmlAttrs).map(([name, value]) => ({ name, value })), childNodes: [reference.head, reference.body] }] }));
   const response = await fetch(base + encodeURI(route).replace(/%25/g, "%"), { headers: { "user-agent": agent } });
   const actual = normalizeHead(tokens(parse(await response.text())));
@@ -91,7 +90,7 @@ for (const route of routes) {
       if (differences.length > 5) break;
     }
   }
-  if (first === -1 && response.status === (entry.desktop.status ?? 200)) { if (verbose) console.log("OK  ", route); continue; }
+  if (first === -1 && response.status === (capture.status ?? 200)) { if (verbose) console.log("OK  ", route); continue; }
   failures++;
   console.log(`DIFF ${response.status} ${route} (${expected.length} vs ${actual.length} tokens)`);
   for (const i of differences.slice(0, verbose ? 6 : 2)) {
