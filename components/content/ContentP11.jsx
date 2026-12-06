@@ -1,6 +1,8 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeSectionCopy from "../core/HomeSectionCopy.mjs";
+import homeSectionCopyContent from "../../content/site/home-section-copy.json";
 import HomeBusinessText from "../core/HomeBusinessText.mjs";
 import homeBusinessContent from "../../content/site/home-business.json";
 import HomeReviewCard from "../core/HomeReviewCard.mjs";
@@ -3945,21 +3947,9 @@ export default function ContentP11({ mobile }) {
                 {" "}
                 <div className={"e-con-inner"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-d3c9751 elementor-widget elementor-widget-heading"} data-id={"d3c9751"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                    {" "}
-                    <h2 className={"elementor-heading-title elementor-size-default"}>
-                      {"News & Media Spotlight"}
-                    </h2>
-                    {" "}
-                  </div>
+                  <HomeSectionCopy widget={homeSectionCopyContent["en"]["d3c9751"]} />
                   {" "}
-                  <div className={"elementor-element elementor-element-8773041 elementor-widget elementor-widget-text-editor"} data-id={"8773041"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                    {" "}
-                    <p>
-                      {"Stay updated with the latest insights and breakthroughs in mental health."}
-                    </p>
-                    {" "}
-                  </div>
+                  <HomeSectionCopy widget={homeSectionCopyContent["en"]["8773041"]} />
                   {" "}
                   <div className={"elementor-element elementor-element-b1ef294 elementor-widget__width-inherit elementor-widget elementor-widget-loop-carousel"} data-id={"b1ef294"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"template_id\":961,\"slides_to_show\":\"2\",\"image_spacing_custom\":{\"unit\":\"px\",\"size\":32,\"sizes\":[]},\"_skin\":\"post\",\"slides_to_show_tablet\":\"2\",\"slides_to_show_mobile\":\"1\",\"slides_to_scroll\":\"1\",\"edit_handle_selector\":\".elementor-loop-container\",\"autoplay\":\"yes\",\"autoplay_speed\":5000,\"pause_on_hover\":\"yes\",\"pause_on_interaction\":\"yes\",\"infinite\":\"yes\",\"speed\":500,\"offset_sides\":\"none\",\"image_spacing_custom_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"image_spacing_custom_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}"} data-widget_type={"loop-carousel.post"}>
                     {" "}
@@ -3999,21 +3989,9 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-f1841d0 e-con-full e-flex e-con e-child"} data-id={"f1841d0"} data-element_type={"container"} data-e-type={"container"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-1c67dbd elementor-widget elementor-widget-heading"} data-id={"1c67dbd"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Our Recent Articles"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeSectionCopy widget={homeSectionCopyContent["en"]["1c67dbd"]} />
                       {" "}
-                      <div className={"elementor-element elementor-element-4013c0e elementor-widget elementor-widget-text-editor"} data-id={"4013c0e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                        {" "}
-                        <p>
-                          {"At Nafsi Health Blog, we share authentic recovery journeys and evidence-based mental wellness strategies."}
-                        </p>
-                        {" "}
-                      </div>
+                      <HomeSectionCopy widget={homeSectionCopyContent["en"]["4013c0e"]} />
                       {" "}
                     </div>
                     {" "}
@@ -4021,13 +3999,7 @@ export default function ContentP11({ mobile }) {
                       {" "}
                       <a className={"elementor-element elementor-element-5cae1c4 e-con-full buttons e-flex e-con e-child"} data-id={"5cae1c4"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/articles/"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-e1023cd headi elementor-widget elementor-widget-heading"} data-id={"e1023cd"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                          {" "}
-                          <h2 className={"elementor-heading-title elementor-size-default"}>
-                            {"See More Articles"}
-                          </h2>
-                          {" "}
-                        </div>
+                        <HomeSectionCopy widget={homeSectionCopyContent["en"]["e1023cd"]} />
                         {" "}
                         <div className={"elementor-element elementor-element-dbad630 e-con-full box-svg e-flex e-con e-child"} data-id={"dbad630"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                           {" "}
@@ -4085,13 +4057,7 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <a className={"elementor-element elementor-element-fc4f818 e-con-full buttons elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child"} data-id={"fc4f818"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/articles/"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-466e0b5 headi elementor-widget elementor-widget-heading"} data-id={"466e0b5"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"See More Articles"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeSectionCopy widget={homeSectionCopyContent["en"]["466e0b5"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-1671e98 e-con-full box-svg e-flex e-con e-child"} data-id={"1671e98"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                         {" "}
@@ -4129,39 +4095,19 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-bef9f13 e-con-full e-flex e-con e-child"} data-id={"bef9f13"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"sticky\":\"top\",\"sticky_offset\":90,\"sticky_parent\":\"yes\",\"sticky_on\":[\"desktop\",\"tablet\",\"mobile\"],\"sticky_effects_offset\":0,\"sticky_anchor_link_offset\":0}"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-44c250d elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"44c250d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Everything you need to know"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeSectionCopy widget={homeSectionCopyContent["en"]["44c250d"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-f2c36cc e-con-full e-flex e-con e-child"} data-id={"f2c36cc"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                         {" "}
-                        <div className={"elementor-element elementor-element-6b81d35 elementor-widget elementor-widget-heading"} data-id={"6b81d35"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                          {" "}
-                          <h2 className={"elementor-heading-title elementor-size-default"}>
-                            {"Still Have Questions ?"}
-                          </h2>
-                          {" "}
-                        </div>
+                        <HomeSectionCopy widget={homeSectionCopyContent["en"]["6b81d35"]} />
                         {" "}
-                        <div className={"elementor-element elementor-element-3f63843 elementor-widget elementor-widget-text-editor"} data-id={"3f63843"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                          {"\n\t\t\t\t\t\t\t\t\tFeel free to chat with our friendly team anytime —we’re here to help!\t\t\t\t\t\t\t\t"}
-                        </div>
+                        <HomeSectionCopy widget={homeSectionCopyContent["en"]["3f63843"]} />
                         {" "}
                         <div className={"elementor-element elementor-element-2c43cd4 e-con-full e-flex e-con e-child"} data-id={"2c43cd4"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}
                           <a className={"elementor-element elementor-element-d536208 e-con-full buttons elementor-hidden-mobile e-flex e-con e-child"} data-id={"d536208"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"#download"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-488f8cc headi elementor-widget elementor-widget-heading"} data-id={"488f8cc"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                              {" "}
-                              <h2 className={"elementor-heading-title elementor-size-default"}>
-                                {"Get in Touch"}
-                              </h2>
-                              {" "}
-                            </div>
+                            <HomeSectionCopy widget={homeSectionCopyContent["en"]["488f8cc"]} />
                             {" "}
                             <div className={"elementor-element elementor-element-ba4e0c4 e-con-full box-svg e-flex e-con e-child"} data-id={"ba4e0c4"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                               {" "}
@@ -4187,13 +4133,7 @@ export default function ContentP11({ mobile }) {
                           {" "}
                           <a className={"elementor-element elementor-element-c799e1d e-con-full buttons elementor-hidden-desktop elementor-hidden-tablet e-flex e-con e-child"} data-id={"c799e1d"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"https://onelink.to/z798kn"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-10aa041 headi elementor-widget elementor-widget-heading"} data-id={"10aa041"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                              {" "}
-                              <h2 className={"elementor-heading-title elementor-size-default"}>
-                                {"Get in Touch"}
-                              </h2>
-                              {" "}
-                            </div>
+                            <HomeSectionCopy widget={homeSectionCopyContent["en"]["10aa041"]} />
                             {" "}
                             <div className={"elementor-element elementor-element-62b74a3 e-con-full box-svg e-flex e-con e-child"} data-id={"62b74a3"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                               {" "}
@@ -4227,13 +4167,7 @@ export default function ContentP11({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-d794b2a e-con-full e-flex e-con e-child"} data-id={"d794b2a"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-f4d6507 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"f4d6507"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                      {" "}
-                      <h2 className={"elementor-heading-title elementor-size-default"}>
-                        {"Everything you need to know"}
-                      </h2>
-                      {" "}
-                    </div>
+                    <HomeSectionCopy widget={homeSectionCopyContent["en"]["f4d6507"]} />
                     {" "}
                     <HomeFaq items={homeFaqContent["en"]} />
                     {" "}

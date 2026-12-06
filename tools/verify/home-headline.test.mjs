@@ -13,6 +13,7 @@ import { homeArticleCards } from '../source/home-article-cards.mjs';
 import { homeNewsCards } from '../source/home-news-cards.mjs';
 import { homeReviewCards } from '../source/home-review-cards.mjs';
 import { homeBusiness } from '../source/home-business.mjs';
+import { homeSectionCopy } from '../source/home-section-copy.mjs';
 import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
 function allById(node, id) {
@@ -135,6 +136,26 @@ async function restoreBusiness(source,locale){
  return source;
 }
 
+// Restore only extracted copy in the news, articles and FAQ sections.
+async function restoreSectionCopy(source,locale){
+ const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
+ const path=locale==='en'?'/':'/ar/الرئيسية/';
+ const {body}=pageModel(await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8'));
+ const data=JSON.parse(await readFile('content/site/home-section-copy.json','utf8'))[locale];
+ assert.deepEqual(homeSectionCopy(body,locale).copy,data,`unexpected ${locale} section copy`);
+ const nodes=new Map();function scan(n){const id=attr(n,'data-id');if(id&&Object.hasOwn(data,id)){assert.ok(!nodes.has(id),`duplicate section id ${id}`);nodes.set(id,n)}for(const c of n.childNodes??[])scan(c)}scan(body);
+ assert.equal(nodes.size,Object.keys(data).length);
+ for(const [id,node] of nodes){
+  const token=`<HomeSectionCopy widget={homeSectionCopyContent["${locale}"]["${id}"]} />`;
+  const lines=source.split('\n').filter(x=>x.trim()===token);assert.equal(lines.length,1,`unexpected section widget ${id}`);
+  const indent=lines[0].length-token.length;assert.equal(indent%2,0);source=source.replace(lines[0],toJSX(node,{indent:indent/2}));
+ }
+ for(const line of ['import HomeSectionCopy from "../core/HomeSectionCopy.mjs";\n','import homeSectionCopyContent from "../../content/site/home-section-copy.json";\n']){
+  assert.equal(source.split(line).length,2,'section copy import missing or duplicated');source=source.replace(line,'');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
@@ -143,7 +164,7 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
-  const restoredCards = await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale);
+  const restoredCards = await restoreSectionCopy(await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale),locale);
   const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);
@@ -180,4 +201,11 @@ test('business restoration rejects missing or duplicated text markers',async()=>
  await assert.rejects(restoreBusiness(original.replace(token,`${token}\n${token}`),'en'),/business widget/);
 });
 
-test('unsupported locales are rejected'  ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
+test('section copy restoration rejects missing or duplicated markers',async()=>{
+ const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const token='<HomeSectionCopy widget={homeSectionCopyContent["en"]["d3c9751"]} />';
+ await assert.rejects(restoreSectionCopy(original.replace(token,''),'en'),/section widget/);
+ await assert.rejects(restoreSectionCopy(original.replace(token,`${token}\n${token}`),'en'),/section widget/);
+});
+
+test('unsupported locales are rejected'   ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
