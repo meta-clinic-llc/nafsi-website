@@ -1,3 +1,4 @@
+import DirectorySearch from "../therapists/DirectorySearch.mjs";
 import DirectoryFilterChips from "../therapists/DirectoryFilterChips.mjs";
 import TherapistDirectory from "../therapists/TherapistDirectory.mjs";
 // /ar/المعالجون/
@@ -53,11 +54,7 @@ export default function ContentP2144({ directory, directoryQuery }) {
                           {" "}
                           <div className={"elementor-element elementor-element-880f684 elementor-widget elementor-widget-html"} data-id={"880f684"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                             {" "}
-                            <form className={"search-container"} action={"/ar/المعالجون/"} method={"get"} dir="rtl">
-                              <input type="search" name="q" aria-label="ابحث عن أخصائي" placeholder="ابحث عن أخصائي" defaultValue={directoryQuery?.q || ""} />
-                              {Object.entries(directoryQuery?.filters || {}).flatMap(([key, values]) => values.map(value => <input key={key + value} type="hidden" name={key} value={value} />))}
-                              <button type="submit" aria-label="بحث" style={{background:"transparent",border:0,padding:0,cursor:"pointer"}}><img alt="" src="/wp-content/uploads/2026/08/Frame-1984077401-1.svg" /></button>
-                            </form>
+                            <DirectorySearch locale="ar" query={directoryQuery} />
                             {" "}
                           </div>
                           {" "}

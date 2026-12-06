@@ -1,0 +1,63 @@
+{
+  "en": {
+    "heading": [
+      [
+        "Unlock 24/7 Care"
+      ]
+    ],
+    "tagline": [
+      [
+        "Right at your fingertips."
+      ]
+    ],
+    "desktop": [
+      [
+        "With Nafsi Health, you can access mental health tools wherever and whenever you are."
+      ],
+      [
+        "Everything you need for mental balance is at your fingertips."
+      ]
+    ],
+    "mobile": [
+      [
+        "With Nafsi Health, you can access mental health tools wherever and whenever you are. Everything you need for mental balance is at your fingertips."
+      ]
+    ],
+    "trusted": [
+      [
+        "Trusted by organizations around the world"
+      ]
+    ]
+  },
+  "ar": {
+    "heading": [
+      [
+        "احصل على رعاية نفسية على مدار الساعة"
+      ]
+    ],
+    "tagline": [
+      [
+        " بين يديك، في أي وقت."
+      ]
+    ],
+    "desktop": [
+      [
+        "مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت.",
+        null,
+        " كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."
+      ]
+    ],
+    "mobile": [
+      [
+        "مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت.",
+        null,
+        " كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."
+      ]
+    ],
+    "trusted": [
+      [
+        "موثوق به من قِبل المؤسسات حول العالم"
+      ]
+    ]
+  }
+}

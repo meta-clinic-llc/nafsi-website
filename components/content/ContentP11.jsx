@@ -1,6 +1,8 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeCareCopy from "../core/HomeCareCopy.mjs";
+import homeCareContent from "../../content/site/home-care-copy.json";
 import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";
 import homeTherapistsContent from "../../content/site/home-therapists.json";
 import HomeSectionCopy from "../core/HomeSectionCopy.mjs";
@@ -448,21 +450,9 @@ export default function ContentP11({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-95f99f2 e-con-full e-flex e-con e-child"} data-id={"95f99f2"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-97591cf elementor-widget elementor-widget-heading"} data-id={"97591cf"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                      {" "}
-                      <h2 className={"elementor-heading-title elementor-size-default"}>
-                        {"Unlock 24/7 Care"}
-                      </h2>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"en"} field={"heading"} copy={homeCareContent["en"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-9e489c7 elementor-widget elementor-widget-text-editor"} data-id={"9e489c7"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"Right at your fingertips."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"en"} field={"tagline"} copy={homeCareContent["en"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-8a2ca68 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"8a2ca68"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                       {" "}
@@ -552,34 +542,13 @@ export default function ContentP11({ mobile }) {
                       {" "}
                     </div>
                     {" "}
-                    <div className={"elementor-element elementor-element-a3003ee elementor-hidden-mobile elementor-widget elementor-widget-text-editor"} data-id={"a3003ee"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"With Nafsi Health, you can access mental health tools wherever and whenever you are."}
-                      </p>
-                      <p>
-                        {"Everything you need for mental balance is at your fingertips."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"en"} field={"desktop"} copy={homeCareContent["en"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-57f625e elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-text-editor"} data-id={"57f625e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"With Nafsi Health, you can access mental health tools wherever and whenever you are. Everything you need for mental balance is at your fingertips."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"en"} field={"mobile"} copy={homeCareContent["en"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-d830dd6 e-con-full e-flex e-con e-child"} data-id={"d830dd6"} data-element_type={"container"} data-e-type={"container"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-a476aeb elementor-widget elementor-widget-heading"} data-id={"a476aeb"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Trusted by organizations around the world"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeCareCopy locale={"en"} field={"trusted"} copy={homeCareContent["en"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-602863d elementor-widget elementor-widget-html"} data-id={"602863d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                         {" "}

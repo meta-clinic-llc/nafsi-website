@@ -1,6 +1,8 @@
 // /ar/الرئيسية/
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeCareCopy from "../core/HomeCareCopy.mjs";
+import homeCareContent from "../../content/site/home-care-copy.json";
 import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";
 import homeTherapistsContent from "../../content/site/home-therapists.json";
 import HomeSectionCopy from "../core/HomeSectionCopy.mjs";
@@ -448,21 +450,9 @@ export default function ContentP1910({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-95f99f2 e-con-full e-flex e-con e-child"} data-id={"95f99f2"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-9a04cc0 elementor-widget elementor-widget-heading"} data-id={"9a04cc0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                      {" "}
-                      <h2 className={"elementor-heading-title elementor-size-default"}>
-                        {"احصل على رعاية نفسية على مدار الساعة"}
-                      </h2>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"heading"} copy={homeCareContent["ar"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-9e489c7 elementor-widget elementor-widget-text-editor"} data-id={"9e489c7"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {" بين يديك، في أي وقت."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"tagline"} copy={homeCareContent["ar"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-8a2ca68 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"8a2ca68"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                       {" "}
@@ -552,35 +542,13 @@ export default function ContentP1910({ mobile }) {
                       {" "}
                     </div>
                     {" "}
-                    <div className={"elementor-element elementor-element-a3003ee elementor-hidden-mobile elementor-widget elementor-widget-text-editor"} data-id={"a3003ee"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت."}
-                        <br />
-                        {" كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"desktop"} copy={homeCareContent["ar"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-57f625e elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-text-editor"} data-id={"57f625e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت."}
-                        <br />
-                        {" كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"mobile"} copy={homeCareContent["ar"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-d830dd6 e-con-full e-flex e-con e-child"} data-id={"d830dd6"} data-element_type={"container"} data-e-type={"container"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-a476aeb elementor-widget elementor-widget-heading"} data-id={"a476aeb"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"موثوق به من قِبل المؤسسات حول العالم"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeCareCopy locale={"ar"} field={"trusted"} copy={homeCareContent["ar"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-602863d elementor-widget elementor-widget-html"} data-id={"602863d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                         {" "}
