@@ -12,7 +12,7 @@ import { getTherapists } from "../lib/therapist-upstream.mjs";
 
 export const config = { unstable_runtimeJS: false };
 
-function Layout({ items, page }) {
+function Layout({ items, page, mobile }) {
   return items.map((item, i) => {
     if (item.content) {
       if (page.template) {
@@ -20,22 +20,22 @@ function Layout({ items, page }) {
         return <Template key={i} p={{ ...page.facts, ...page.data }} />;
       }
       const Main = Content[page.content];
-      return <Main key={i} directory={page.directory} directoryQuery={page.directoryQuery} />;
+      return <Main key={i} directory={page.directory} directoryQuery={page.directoryQuery} mobile={mobile} />;
     }
-    if (item.wrap) return <div key={i} {...reactProps(item.wrap)}><Layout items={item.items} page={page} /></div>;
+    if (item.wrap) return <div key={i} {...reactProps(item.wrap)}><Layout items={item.items} page={page} mobile={mobile} /></div>;
     if (page.directory && ["BodyScriptV23", "BodyScriptV25"].includes(item.chunk)) return null;
     const Chunk = Site[item.chunk];
     return <Chunk key={i} p={page.facts} />;
   });
 }
 
-export default function Page({ page }) {
+export default function Page({ page, mobile }) {
   return (
     <>
       <NextHead>
         <meta name="viewport" content={page.document.viewport} key="viewport" />
       </NextHead>
-      <Layout items={page.layout} page={page} />
+      <Layout items={page.layout} page={page} mobile={mobile} />
     </>
   );
 }
