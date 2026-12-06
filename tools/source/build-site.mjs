@@ -21,6 +21,7 @@ import { homeCounters } from "./home-counters.mjs";
 import { homeFaq } from "./home-faq.mjs";
 import { homeArticleCards } from "./home-article-cards.mjs";
 import { homeNewsCards } from "./home-news-cards.mjs";
+import { migrateNewsCards } from "./news-card-logo.mjs";
 import { arabicBlogListing } from "./arabic-blog-listing.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
@@ -229,7 +230,7 @@ for (const c of contents) {
 const loopItems = [];
 const collect = n => { for (const c of n.childNodes ?? []) { if (attr(c, "data-elementor-type") === "loop-item") loopItems.push(c); else collect(c); } };
 for (const [, group] of groups) if (group.length > 1) group.forEach(c => collect(c.node));
-const cards = buildCards(loopItems);
+const cards = migrateNewsCards(buildCards(loopItems));
 const templates = [];
 for (const [name, group] of groups) {
   if (group.length < 2) continue;
@@ -307,7 +308,8 @@ await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export 
 await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
 for (const card of cards.values()) {
-  await writeFile(`components/templates/cards/${card.name}.jsx`, `export default function ${card.name}({ p }) {\n  return (\n${card.jsx}\n  );\n}\n`);
+  const logoImport = ["Card961", "Card2371"].includes(card.name) ? 'import NewsCardLogo from "../../core/NewsCardLogo.mjs";\n' : "";
+  await writeFile(`components/templates/cards/${card.name}.jsx`, `${logoImport}export default function ${card.name}({ p }) {\n  return (\n${card.jsx}\n  );\n}\n`);
 }
 await writeFile("components/templates/cards/index.js", [...cards.values()].map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
 for (const t of templates) {

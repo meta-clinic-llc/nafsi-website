@@ -1,3 +1,4 @@
+import NewsCardLogo from "../../core/NewsCardLogo.mjs";
 export default function Card2371({ p }) {
   return (
     <div data-elementor-type={"loop-item"} data-elementor-id={"2371"} className={String(p.postClass)} data-elementor-post-type={"elementor_library"} role={"group"} aria-roledescription={"slide"} data-custom-edit-handle={"1"}>
@@ -64,7 +65,7 @@ export default function Card2371({ p }) {
             {" "}
             <div className={"elementor-element elementor-element-2a388ed e-con-full e-flex e-con e-child"} data-id={"2a388ed"} data-element_type={"container"} data-e-type={"container"}>
               {" "}
-              <div className={"elementor-element elementor-element-22d47d2 e-con-full e-flex e-con e-child"} data-id={"22d47d2"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_22d47d2 }} />
+              <div className={"elementor-element elementor-element-22d47d2 e-con-full e-flex e-con e-child"} data-id={"22d47d2"} data-element_type={"container"} data-e-type={"container"}><NewsCardLogo logo={p.publisherLogo} /></div>
               {" "}
               <div className={"elementor-element elementor-element-86ee674 e-con-full e-flex e-con e-child"} data-id={"86ee674"} data-element_type={"container"} data-e-type={"container"}>
                 {" "}
