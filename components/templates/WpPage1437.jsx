@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import TherapistPortrait from "../therapists/TherapistPortrait.mjs";
 import TherapistBiography from "../therapists/TherapistBiography.mjs";
+import TherapistHero from "../therapists/TherapistHero.mjs";
 import * as Cards from "./cards/index.js";
 
 export default function WpPage1437({ p }) {
@@ -76,7 +77,7 @@ export default function WpPage1437({ p }) {
                             {" "}
                             <div className={"elementor-element elementor-element-b295dda elementor-widget elementor-widget-shortcode"} data-id={"b295dda"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"}><TherapistPortrait value={p.portraitDesktop} /></div>
                             {" "}
-                            <div className={"elementor-element elementor-element-8ce21c8 e-con-full e-flex e-con e-child"} data-id={"8ce21c8"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_8ce21c8 }} />
+                            <div className={"elementor-element elementor-element-8ce21c8 e-con-full e-flex e-con e-child"} data-id={"8ce21c8"} data-element_type={"container"} data-e-type={"container"}><TherapistHero sections={p.heroDesktop} /></div>
                             {" "}
                             <div className={"elementor-element elementor-element-d054a8d e-con-full e-flex e-con e-child"} data-id={"d054a8d"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"gradient\",\"position\":\"absolute\"}"}>
                               {" "}
@@ -122,7 +123,7 @@ export default function WpPage1437({ p }) {
                             {" "}
                             <div className={"elementor-element elementor-element-4fe81a3 elementor-widget-mobile__width-initial elementor-absolute elementor-widget elementor-widget-shortcode"} data-id={"4fe81a3"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_position\":\"absolute\"}"} data-widget_type={"shortcode.default"}><TherapistPortrait value={p.portraitMobile} /></div>
                             {" "}
-                            <div className={"elementor-element elementor-element-87bbe03 e-con-full e-flex e-con e-child"} data-id={"87bbe03"} data-element_type={"container"} data-e-type={"container"} dangerouslySetInnerHTML={{ __html: p.html_87bbe03 }} />
+                            <div className={"elementor-element elementor-element-87bbe03 e-con-full e-flex e-con e-child"} data-id={"87bbe03"} data-element_type={"container"} data-e-type={"container"}><TherapistHero sections={p.heroMobile} /></div>
                             {" "}
                             <div className={"elementor-element elementor-element-cd10d2d e-con-full e-flex e-con e-child"} data-id={"cd10d2d"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"gradient\",\"position\":\"absolute\"}"}>
                               {" "}

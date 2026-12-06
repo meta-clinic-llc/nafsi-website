@@ -778,8 +778,6 @@
     "iconBoxText2": "\n\t\t\t\t\t\t4.8\t\t\t\t\t",
     "postHref": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Safa%20Abdul%20Javad%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
     "buttonHref": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Safa%20Abdul%20Javad%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F",
-    "html_8ce21c8": "\n\t\t\t\t<div class=\"elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading\" data-id=\"bbdda5c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Safa Abdul Javad</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor\" data-id=\"6538bde\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ecd9f1e e-con-full e-flex e-con e-child\" data-id=\"ecd9f1e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-b6a7859 elementor-position-inline-start elementor-view-default elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box\" data-id=\"b6a7859\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-box.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"13\" viewBox=\"0 0 15 13\" fill=\"none\"><path d=\"M13.1595 5.28959C13.1595 4.9122 13.1594 4.6622 13.1438 4.47056C13.1286 4.28537 13.102 4.20332 13.0766 4.15348C13.0034 4.01 12.8862 3.89383 12.7427 3.82071C12.6928 3.79532 12.6108 3.76861 12.4256 3.75348C12.2339 3.73786 11.9838 3.73668 11.6066 3.73668H10.3169V11.8441H11.6066C11.9839 11.8441 12.2339 11.8429 12.4256 11.8273C12.6108 11.8122 12.6928 11.7855 12.7427 11.7601C12.8862 11.6869 13.0034 11.5708 13.0766 11.4273C13.102 11.3775 13.1287 11.2955 13.1438 11.1102C13.1594 10.9186 13.1595 10.6686 13.1595 10.2912V5.28959ZM5.05316 11.8441H9.2122V3.73668H5.05316V11.8441ZM7.13268 1.10478C6.48517 1.10478 6.26938 1.1104 6.10636 1.15408C5.61603 1.28558 5.23273 1.66873 5.10133 2.15911C5.07362 2.26283 5.06493 2.38795 5.05988 2.63193H9.20547C9.20041 2.38784 9.19064 2.26286 9.1629 2.15911C9.03148 1.66864 8.64834 1.2855 8.15787 1.15408C7.9949 1.11046 7.77967 1.10478 7.13268 1.10478ZM1.10476 10.2912C1.10476 10.6686 1.1059 10.9186 1.12156 11.1102C1.1367 11.2954 1.16339 11.3775 1.18879 11.4273C1.26191 11.5706 1.37829 11.687 1.52156 11.7601C1.5714 11.7855 1.6534 11.8122 1.83864 11.8273C2.0303 11.843 2.28021 11.8441 2.65767 11.8441H3.94729V3.73668H2.65767C2.28021 3.73668 2.0303 3.73782 1.83864 3.75348C1.6534 3.76862 1.5714 3.79531 1.52156 3.82071C1.37829 3.89381 1.26192 4.01023 1.18879 4.15348C1.1634 4.20331 1.1367 4.2854 1.12156 4.47056C1.1059 4.6622 1.10476 4.9122 1.10476 5.28959V10.2912ZM14.2653 10.2912C14.2653 10.6503 14.2653 10.9528 14.2452 11.1999C14.2245 11.4535 14.1795 11.6976 14.0614 11.9293C13.8823 12.2807 13.5961 12.5658 13.2446 12.7449C13.013 12.863 12.7699 12.9091 12.5163 12.9298C12.2692 12.95 11.966 12.9489 11.6066 12.9489H2.65767C2.29861 12.9489 1.99603 12.95 1.749 12.9298C1.49538 12.9091 1.25126 12.863 1.0196 12.7449C0.668274 12.5658 0.381885 12.2806 0.202809 11.9293C0.084773 11.6976 0.0397806 11.4535 0.0190585 11.1999C-0.00110088 10.9528 1.08658e-05 10.6503 1.11571e-05 10.2912V5.28959C1.08213e-05 4.93053 -0.0011045 4.62795 0.0190585 4.38092C0.0397806 4.1273 0.084773 3.88318 0.202809 3.65152C0.38189 3.30016 0.668278 3.01499 1.0196 2.83585C1.25126 2.71781 1.49538 2.6717 1.749 2.65098C1.99603 2.63082 2.29862 2.63193 2.65767 2.63193H3.95401C3.96002 2.33315 3.97505 2.09065 4.03356 1.87228C4.26723 1.00038 4.94873 0.319941 5.82065 0.0863114C6.15967 -0.00451146 6.55638 3.82095e-05 7.13268 3.82095e-05C7.70886 3.66741e-05 8.10572 -0.00451735 8.4447 0.0863114C9.31635 0.320041 9.99701 1.00059 10.2307 1.87228C10.2892 2.09065 10.3042 2.33315 10.3102 2.63193H11.6066C11.966 2.63193 12.2692 2.63078 12.5163 2.65098C12.7699 2.67171 13.013 2.71784 13.2446 2.83585C13.5961 3.01494 13.8823 3.30011 14.0614 3.65152C14.1795 3.88318 14.2245 4.1273 14.2452 4.38092C14.2653 4.62796 14.2653 4.9305 14.2653 5.28959V10.2912Z\" fill=\"#25A6AA\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t8  yrs\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-5720c1e elementor-position-inline-start elementor-view-default elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box\" data-id=\"5720c1e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-box.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"13\" viewBox=\"0 0 15 13\" fill=\"none\"><path d=\"M9.72244 4.79993C9.93931 4.69521 10.1879 4.68227 10.4126 4.76071L10.5079 4.79993L10.5829 4.8425C10.7482 4.9469 10.8447 5.09541 10.8989 5.18648C10.9664 5.29991 11.0363 5.44805 11.1073 5.59655L14.2512 12.1701C14.3879 12.4559 14.267 12.7987 13.9812 12.9354C13.6956 13.0717 13.3538 12.9508 13.2171 12.6654L12.1134 10.3595H8.11687L7.01324 12.6654C6.87652 12.9508 6.53473 13.0717 6.24911 12.9354C5.96329 12.7987 5.84239 12.4559 5.97908 12.1701L9.12301 5.59655C9.19404 5.44805 9.26394 5.29991 9.33141 5.18648C9.39338 5.08234 9.51034 4.90235 9.72244 4.79993ZM3.94886 0.573661C3.94886 0.256837 4.2057 0 4.52252 0C4.83917 0.000211741 5.09618 0.256967 5.09618 0.573661V1.31651H8.4698C8.78662 1.31651 9.04346 1.57334 9.04346 1.89017C9.04319 2.20676 8.78646 2.46383 8.4698 2.46383H7.30007C6.96247 4.10474 6.32587 5.61515 5.43343 6.93659C5.64943 7.07413 5.86343 7.19416 6.0732 7.2884C6.3622 7.41824 6.49099 7.75794 6.36115 8.04694C6.23123 8.33577 5.89154 8.46469 5.60262 8.33489C5.31344 8.20494 5.02609 8.04183 4.74437 7.85758C3.68612 9.13858 2.36445 10.195 0.829581 10.9578C0.545868 11.0988 0.200836 10.9827 0.0598448 10.699C-0.0809455 10.4154 0.0352289 10.0714 0.318664 9.93038C1.69708 9.24537 2.88229 8.30087 3.83346 7.15843C3.06683 6.47763 2.39228 5.62739 2.01948 4.74503C1.89617 4.45318 2.03351 4.11652 2.32536 3.99322C2.61692 3.8703 2.95261 4.00665 3.07605 4.29797C3.35875 4.9671 3.88957 5.65743 4.52252 6.2352C5.26707 5.11691 5.81507 3.84689 6.1281 2.46383H0.574123C0.257467 2.46383 0.000734192 2.20676 0.000461908 1.89017C0.000461908 1.57334 0.257299 1.31651 0.574123 1.31651H3.94886V0.573661ZM8.66588 9.21218H11.5644L10.1146 6.1803L8.66588 9.21218Z\" fill=\"#25A6AA\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tEN, HI   \t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c4666e2 elementor-align-justify elementor-widget elementor-widget-button\" data-id=\"c4666e2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Safa%20Abdul%20Javad%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t<span class=\"elementor-button-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fab-whatsapp\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z\"></path></svg>\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Book on WhatsApp</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t",
-    "html_87bbe03": "\n\t\t\t\t<div class=\"elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading\" data-id=\"1a7542c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Safa Abdul Javad</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor\" data-id=\"7043e1b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ce0e9b2 e-con-full e-flex e-con e-child\" data-id=\"ce0e9b2\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-880c8bb elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box\" data-id=\"880c8bb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-box.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"13\" viewBox=\"0 0 15 13\" fill=\"none\"><path d=\"M13.1595 5.28959C13.1595 4.9122 13.1594 4.6622 13.1438 4.47056C13.1286 4.28537 13.102 4.20332 13.0766 4.15348C13.0034 4.01 12.8862 3.89383 12.7427 3.82071C12.6928 3.79532 12.6108 3.76861 12.4256 3.75348C12.2339 3.73786 11.9838 3.73668 11.6066 3.73668H10.3169V11.8441H11.6066C11.9839 11.8441 12.2339 11.8429 12.4256 11.8273C12.6108 11.8122 12.6928 11.7855 12.7427 11.7601C12.8862 11.6869 13.0034 11.5708 13.0766 11.4273C13.102 11.3775 13.1287 11.2955 13.1438 11.1102C13.1594 10.9186 13.1595 10.6686 13.1595 10.2912V5.28959ZM5.05316 11.8441H9.2122V3.73668H5.05316V11.8441ZM7.13268 1.10478C6.48517 1.10478 6.26938 1.1104 6.10636 1.15408C5.61603 1.28558 5.23273 1.66873 5.10133 2.15911C5.07362 2.26283 5.06493 2.38795 5.05988 2.63193H9.20547C9.20041 2.38784 9.19064 2.26286 9.1629 2.15911C9.03148 1.66864 8.64834 1.2855 8.15787 1.15408C7.9949 1.11046 7.77967 1.10478 7.13268 1.10478ZM1.10476 10.2912C1.10476 10.6686 1.1059 10.9186 1.12156 11.1102C1.1367 11.2954 1.16339 11.3775 1.18879 11.4273C1.26191 11.5706 1.37829 11.687 1.52156 11.7601C1.5714 11.7855 1.6534 11.8122 1.83864 11.8273C2.0303 11.843 2.28021 11.8441 2.65767 11.8441H3.94729V3.73668H2.65767C2.28021 3.73668 2.0303 3.73782 1.83864 3.75348C1.6534 3.76862 1.5714 3.79531 1.52156 3.82071C1.37829 3.89381 1.26192 4.01023 1.18879 4.15348C1.1634 4.20331 1.1367 4.2854 1.12156 4.47056C1.1059 4.6622 1.10476 4.9122 1.10476 5.28959V10.2912ZM14.2653 10.2912C14.2653 10.6503 14.2653 10.9528 14.2452 11.1999C14.2245 11.4535 14.1795 11.6976 14.0614 11.9293C13.8823 12.2807 13.5961 12.5658 13.2446 12.7449C13.013 12.863 12.7699 12.9091 12.5163 12.9298C12.2692 12.95 11.966 12.9489 11.6066 12.9489H2.65767C2.29861 12.9489 1.99603 12.95 1.749 12.9298C1.49538 12.9091 1.25126 12.863 1.0196 12.7449C0.668274 12.5658 0.381885 12.2806 0.202809 11.9293C0.084773 11.6976 0.0397806 11.4535 0.0190585 11.1999C-0.00110088 10.9528 1.08658e-05 10.6503 1.11571e-05 10.2912V5.28959C1.08213e-05 4.93053 -0.0011045 4.62795 0.0190585 4.38092C0.0397806 4.1273 0.084773 3.88318 0.202809 3.65152C0.38189 3.30016 0.668278 3.01499 1.0196 2.83585C1.25126 2.71781 1.49538 2.6717 1.749 2.65098C1.99603 2.63082 2.29862 2.63193 2.65767 2.63193H3.95401C3.96002 2.33315 3.97505 2.09065 4.03356 1.87228C4.26723 1.00038 4.94873 0.319941 5.82065 0.0863114C6.15967 -0.00451146 6.55638 3.82095e-05 7.13268 3.82095e-05C7.70886 3.66741e-05 8.10572 -0.00451735 8.4447 0.0863114C9.31635 0.320041 9.99701 1.00059 10.2307 1.87228C10.2892 2.09065 10.3042 2.33315 10.3102 2.63193H11.6066C11.966 2.63193 12.2692 2.63078 12.5163 2.65098C12.7699 2.67171 13.013 2.71784 13.2446 2.83585C13.5961 3.01494 13.8823 3.30011 14.0614 3.65152C14.1795 3.88318 14.2245 4.1273 14.2452 4.38092C14.2653 4.62796 14.2653 4.9305 14.2653 5.28959V10.2912Z\" fill=\"#25A6AA\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\t8  yrs\t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-2454270 elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box\" data-id=\"2454270\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-box.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-icon-box-wrapper\">\n\n\t\t\t\t\t\t<div class=\"elementor-icon-box-icon\">\n\t\t\t\t<span class=\"elementor-icon\">\n\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"13\" viewBox=\"0 0 15 13\" fill=\"none\"><path d=\"M9.72244 4.79993C9.93931 4.69521 10.1879 4.68227 10.4126 4.76071L10.5079 4.79993L10.5829 4.8425C10.7482 4.9469 10.8447 5.09541 10.8989 5.18648C10.9664 5.29991 11.0363 5.44805 11.1073 5.59655L14.2512 12.1701C14.3879 12.4559 14.267 12.7987 13.9812 12.9354C13.6956 13.0717 13.3538 12.9508 13.2171 12.6654L12.1134 10.3595H8.11687L7.01324 12.6654C6.87652 12.9508 6.53473 13.0717 6.24911 12.9354C5.96329 12.7987 5.84239 12.4559 5.97908 12.1701L9.12301 5.59655C9.19404 5.44805 9.26394 5.29991 9.33141 5.18648C9.39338 5.08234 9.51034 4.90235 9.72244 4.79993ZM3.94886 0.573661C3.94886 0.256837 4.2057 0 4.52252 0C4.83917 0.000211741 5.09618 0.256967 5.09618 0.573661V1.31651H8.4698C8.78662 1.31651 9.04346 1.57334 9.04346 1.89017C9.04319 2.20676 8.78646 2.46383 8.4698 2.46383H7.30007C6.96247 4.10474 6.32587 5.61515 5.43343 6.93659C5.64943 7.07413 5.86343 7.19416 6.0732 7.2884C6.3622 7.41824 6.49099 7.75794 6.36115 8.04694C6.23123 8.33577 5.89154 8.46469 5.60262 8.33489C5.31344 8.20494 5.02609 8.04183 4.74437 7.85758C3.68612 9.13858 2.36445 10.195 0.829581 10.9578C0.545868 11.0988 0.200836 10.9827 0.0598448 10.699C-0.0809455 10.4154 0.0352289 10.0714 0.318664 9.93038C1.69708 9.24537 2.88229 8.30087 3.83346 7.15843C3.06683 6.47763 2.39228 5.62739 2.01948 4.74503C1.89617 4.45318 2.03351 4.11652 2.32536 3.99322C2.61692 3.8703 2.95261 4.00665 3.07605 4.29797C3.35875 4.9671 3.88957 5.65743 4.52252 6.2352C5.26707 5.11691 5.81507 3.84689 6.1281 2.46383H0.574123C0.257467 2.46383 0.000734192 2.20676 0.000461908 1.89017C0.000461908 1.57334 0.257299 1.31651 0.574123 1.31651H3.94886V0.573661ZM8.66588 9.21218H11.5644L10.1146 6.1803L8.66588 9.21218Z\" fill=\"#25A6AA\"></path></svg>\t\t\t\t</span>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t\t\t<div class=\"elementor-icon-box-content\">\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t<p class=\"elementor-icon-box-description\">\n\t\t\t\t\t\tEN, HI   \t\t\t\t\t</p>\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t",
     "portraitDesktop": {
       "before": "\n\t\t\t\t\t\t\t",
       "children": [
@@ -1755,6 +1753,711 @@
                 },
                 {
                   "text": "\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "text": "\n\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t\t\t"
+      }
+    ],
+    "heroDesktop": [
+      {
+        "text": "\n\t\t\t\t"
+      },
+      {
+        "name": "name",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-bbdda5c elementor-widget elementor-widget-heading",
+            "data-id": "bbdda5c",
+            "data-element_type": "widget",
+            "data-e-type": "widget",
+            "data-widget_type": "heading.default"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t\t"
+            },
+            {
+              "tag": "h1",
+              "attributes": {
+                "class": "elementor-heading-title elementor-size-default"
+              },
+              "children": [
+                {
+                  "text": "Safa Abdul Javad"
+                }
+              ]
+            },
+            {
+              "text": "\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t\t\t"
+      },
+      {
+        "name": "title",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-6538bde elementor-widget elementor-widget-text-editor",
+            "data-id": "6538bde",
+            "data-element_type": "widget",
+            "data-e-type": "widget",
+            "data-widget_type": "text-editor.default"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t"
+      },
+      {
+        "name": "details",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-ecd9f1e e-con-full e-flex e-con e-child",
+            "data-id": "ecd9f1e",
+            "data-element_type": "container",
+            "data-e-type": "container"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t"
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "elementor-element elementor-element-b6a7859 elementor-position-inline-start elementor-view-default elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box",
+                "data-id": "b6a7859",
+                "data-element_type": "widget",
+                "data-e-type": "widget",
+                "data-widget_type": "icon-box.default"
+              },
+              "children": [
+                {
+                  "text": "\n\t\t\t\t\t\t\t"
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "elementor-icon-box-wrapper"
+                  },
+                  "children": [
+                    {
+                      "text": "\n\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-icon"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\t\t\t\t"
+                        },
+                        {
+                          "tag": "span",
+                          "attributes": {
+                            "class": "elementor-icon"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t"
+                            },
+                            {
+                              "tag": "svg",
+                              "attributes": {
+                                "xmlns": "http://www.w3.org/2000/svg",
+                                "width": "15",
+                                "height": "13",
+                                "viewBox": "0 0 15 13",
+                                "fill": "none"
+                              },
+                              "children": [
+                                {
+                                  "tag": "path",
+                                  "attributes": {
+                                    "d": "M13.1595 5.28959C13.1595 4.9122 13.1594 4.6622 13.1438 4.47056C13.1286 4.28537 13.102 4.20332 13.0766 4.15348C13.0034 4.01 12.8862 3.89383 12.7427 3.82071C12.6928 3.79532 12.6108 3.76861 12.4256 3.75348C12.2339 3.73786 11.9838 3.73668 11.6066 3.73668H10.3169V11.8441H11.6066C11.9839 11.8441 12.2339 11.8429 12.4256 11.8273C12.6108 11.8122 12.6928 11.7855 12.7427 11.7601C12.8862 11.6869 13.0034 11.5708 13.0766 11.4273C13.102 11.3775 13.1287 11.2955 13.1438 11.1102C13.1594 10.9186 13.1595 10.6686 13.1595 10.2912V5.28959ZM5.05316 11.8441H9.2122V3.73668H5.05316V11.8441ZM7.13268 1.10478C6.48517 1.10478 6.26938 1.1104 6.10636 1.15408C5.61603 1.28558 5.23273 1.66873 5.10133 2.15911C5.07362 2.26283 5.06493 2.38795 5.05988 2.63193H9.20547C9.20041 2.38784 9.19064 2.26286 9.1629 2.15911C9.03148 1.66864 8.64834 1.2855 8.15787 1.15408C7.9949 1.11046 7.77967 1.10478 7.13268 1.10478ZM1.10476 10.2912C1.10476 10.6686 1.1059 10.9186 1.12156 11.1102C1.1367 11.2954 1.16339 11.3775 1.18879 11.4273C1.26191 11.5706 1.37829 11.687 1.52156 11.7601C1.5714 11.7855 1.6534 11.8122 1.83864 11.8273C2.0303 11.843 2.28021 11.8441 2.65767 11.8441H3.94729V3.73668H2.65767C2.28021 3.73668 2.0303 3.73782 1.83864 3.75348C1.6534 3.76862 1.5714 3.79531 1.52156 3.82071C1.37829 3.89381 1.26192 4.01023 1.18879 4.15348C1.1634 4.20331 1.1367 4.2854 1.12156 4.47056C1.1059 4.6622 1.10476 4.9122 1.10476 5.28959V10.2912ZM14.2653 10.2912C14.2653 10.6503 14.2653 10.9528 14.2452 11.1999C14.2245 11.4535 14.1795 11.6976 14.0614 11.9293C13.8823 12.2807 13.5961 12.5658 13.2446 12.7449C13.013 12.863 12.7699 12.9091 12.5163 12.9298C12.2692 12.95 11.966 12.9489 11.6066 12.9489H2.65767C2.29861 12.9489 1.99603 12.95 1.749 12.9298C1.49538 12.9091 1.25126 12.863 1.0196 12.7449C0.668274 12.5658 0.381885 12.2806 0.202809 11.9293C0.084773 11.6976 0.0397806 11.4535 0.0190585 11.1999C-0.00110088 10.9528 1.08658e-05 10.6503 1.11571e-05 10.2912V5.28959C1.08213e-05 4.93053 -0.0011045 4.62795 0.0190585 4.38092C0.0397806 4.1273 0.084773 3.88318 0.202809 3.65152C0.38189 3.30016 0.668278 3.01499 1.0196 2.83585C1.25126 2.71781 1.49538 2.6717 1.749 2.65098C1.99603 2.63082 2.29862 2.63193 2.65767 2.63193H3.95401C3.96002 2.33315 3.97505 2.09065 4.03356 1.87228C4.26723 1.00038 4.94873 0.319941 5.82065 0.0863114C6.15967 -0.00451146 6.55638 3.82095e-05 7.13268 3.82095e-05C7.70886 3.66741e-05 8.10572 -0.00451735 8.4447 0.0863114C9.31635 0.320041 9.99701 1.00059 10.2307 1.87228C10.2892 2.09065 10.3042 2.33315 10.3102 2.63193H11.6066C11.966 2.63193 12.2692 2.63078 12.5163 2.65098C12.7699 2.67171 13.013 2.71784 13.2446 2.83585C13.5961 3.01494 13.8823 3.30011 14.0614 3.65152C14.1795 3.88318 14.2245 4.1273 14.2452 4.38092C14.2653 4.62796 14.2653 4.9305 14.2653 5.28959V10.2912Z",
+                                    "fill": "#25A6AA"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "text": "\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-content"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t"
+                        },
+                        {
+                          "tag": "p",
+                          "attributes": {
+                            "class": "elementor-icon-box-description"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t\t\t8  yrs\t\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t\t\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t"
+                    }
+                  ]
+                },
+                {
+                  "text": "\n\t\t\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "text": "\n\t\t\t\t"
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "elementor-element elementor-element-5720c1e elementor-position-inline-start elementor-view-default elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box",
+                "data-id": "5720c1e",
+                "data-element_type": "widget",
+                "data-e-type": "widget",
+                "data-widget_type": "icon-box.default"
+              },
+              "children": [
+                {
+                  "text": "\n\t\t\t\t\t\t\t"
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "elementor-icon-box-wrapper"
+                  },
+                  "children": [
+                    {
+                      "text": "\n\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-icon"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\t\t\t\t"
+                        },
+                        {
+                          "tag": "span",
+                          "attributes": {
+                            "class": "elementor-icon"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t"
+                            },
+                            {
+                              "tag": "svg",
+                              "attributes": {
+                                "xmlns": "http://www.w3.org/2000/svg",
+                                "width": "15",
+                                "height": "13",
+                                "viewBox": "0 0 15 13",
+                                "fill": "none"
+                              },
+                              "children": [
+                                {
+                                  "tag": "path",
+                                  "attributes": {
+                                    "d": "M9.72244 4.79993C9.93931 4.69521 10.1879 4.68227 10.4126 4.76071L10.5079 4.79993L10.5829 4.8425C10.7482 4.9469 10.8447 5.09541 10.8989 5.18648C10.9664 5.29991 11.0363 5.44805 11.1073 5.59655L14.2512 12.1701C14.3879 12.4559 14.267 12.7987 13.9812 12.9354C13.6956 13.0717 13.3538 12.9508 13.2171 12.6654L12.1134 10.3595H8.11687L7.01324 12.6654C6.87652 12.9508 6.53473 13.0717 6.24911 12.9354C5.96329 12.7987 5.84239 12.4559 5.97908 12.1701L9.12301 5.59655C9.19404 5.44805 9.26394 5.29991 9.33141 5.18648C9.39338 5.08234 9.51034 4.90235 9.72244 4.79993ZM3.94886 0.573661C3.94886 0.256837 4.2057 0 4.52252 0C4.83917 0.000211741 5.09618 0.256967 5.09618 0.573661V1.31651H8.4698C8.78662 1.31651 9.04346 1.57334 9.04346 1.89017C9.04319 2.20676 8.78646 2.46383 8.4698 2.46383H7.30007C6.96247 4.10474 6.32587 5.61515 5.43343 6.93659C5.64943 7.07413 5.86343 7.19416 6.0732 7.2884C6.3622 7.41824 6.49099 7.75794 6.36115 8.04694C6.23123 8.33577 5.89154 8.46469 5.60262 8.33489C5.31344 8.20494 5.02609 8.04183 4.74437 7.85758C3.68612 9.13858 2.36445 10.195 0.829581 10.9578C0.545868 11.0988 0.200836 10.9827 0.0598448 10.699C-0.0809455 10.4154 0.0352289 10.0714 0.318664 9.93038C1.69708 9.24537 2.88229 8.30087 3.83346 7.15843C3.06683 6.47763 2.39228 5.62739 2.01948 4.74503C1.89617 4.45318 2.03351 4.11652 2.32536 3.99322C2.61692 3.8703 2.95261 4.00665 3.07605 4.29797C3.35875 4.9671 3.88957 5.65743 4.52252 6.2352C5.26707 5.11691 5.81507 3.84689 6.1281 2.46383H0.574123C0.257467 2.46383 0.000734192 2.20676 0.000461908 1.89017C0.000461908 1.57334 0.257299 1.31651 0.574123 1.31651H3.94886V0.573661ZM8.66588 9.21218H11.5644L10.1146 6.1803L8.66588 9.21218Z",
+                                    "fill": "#25A6AA"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "text": "\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-content"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t"
+                        },
+                        {
+                          "tag": "p",
+                          "attributes": {
+                            "class": "elementor-icon-box-description"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t\t\tEN, HI   \t\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t\t\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t"
+                    }
+                  ]
+                },
+                {
+                  "text": "\n\t\t\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "text": "\n\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t\t\t"
+      },
+      {
+        "name": "booking",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-c4666e2 elementor-align-justify elementor-widget elementor-widget-button",
+            "data-id": "c4666e2",
+            "data-element_type": "widget",
+            "data-e-type": "widget",
+            "data-widget_type": "button.default"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t\t\t\t\t\t\t"
+            },
+            {
+              "tag": "a",
+              "attributes": {
+                "class": "elementor-button elementor-button-link elementor-size-sm",
+                "href": "https://wa.me/97143930096?text=Hello%2C%20I%20want%20to%20book%20an%20appointment%20with%20Safa%20Abdul%20Javad%20on%20Nafsi.%20Could%20you%20please%20help%20me%20book%20a%20session%20at%20the%20earliest%20available%20time%3F"
+              },
+              "children": [
+                {
+                  "text": "\n\t\t\t\t\t\t"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "class": "elementor-button-content-wrapper"
+                  },
+                  "children": [
+                    {
+                      "text": "\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "span",
+                      "attributes": {
+                        "class": "elementor-button-icon"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\t\t\t\t"
+                        },
+                        {
+                          "tag": "svg",
+                          "attributes": {
+                            "aria-hidden": "true",
+                            "class": "e-font-icon-svg e-fab-whatsapp",
+                            "viewBox": "0 0 448 512",
+                            "xmlns": "http://www.w3.org/2000/svg"
+                          },
+                          "children": [
+                            {
+                              "tag": "path",
+                              "attributes": {
+                                "d": "M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "span",
+                      "attributes": {
+                        "class": "elementor-button-text"
+                      },
+                      "children": [
+                        {
+                          "text": "Book on WhatsApp"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "text": "\n\t\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "text": "\n\t\t\t\t\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t\t\t"
+      }
+    ],
+    "heroMobile": [
+      {
+        "text": "\n\t\t\t\t"
+      },
+      {
+        "name": "name",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-1a7542c elementor-widget elementor-widget-heading",
+            "data-id": "1a7542c",
+            "data-element_type": "widget",
+            "data-e-type": "widget",
+            "data-widget_type": "heading.default"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t\t"
+            },
+            {
+              "tag": "h2",
+              "attributes": {
+                "class": "elementor-heading-title elementor-size-default"
+              },
+              "children": [
+                {
+                  "text": "Safa Abdul Javad"
+                }
+              ]
+            },
+            {
+              "text": "\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t\t\t"
+      },
+      {
+        "name": "title",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-7043e1b elementor-widget elementor-widget-text-editor",
+            "data-id": "7043e1b",
+            "data-element_type": "widget",
+            "data-e-type": "widget",
+            "data-widget_type": "text-editor.default"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t\t\t\t\t\tClinical Psychologist\t\t\t\t\t\t\t\t"
+            }
+          ]
+        }
+      },
+      {
+        "text": "\n\t\t"
+      },
+      {
+        "name": "details",
+        "node": {
+          "tag": "div",
+          "attributes": {
+            "class": "elementor-element elementor-element-ce0e9b2 e-con-full e-flex e-con e-child",
+            "data-id": "ce0e9b2",
+            "data-element_type": "container",
+            "data-e-type": "container"
+          },
+          "children": [
+            {
+              "text": "\n\t\t\t\t"
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "elementor-element elementor-element-880c8bb elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box",
+                "data-id": "880c8bb",
+                "data-element_type": "widget",
+                "data-e-type": "widget",
+                "data-widget_type": "icon-box.default"
+              },
+              "children": [
+                {
+                  "text": "\n\t\t\t\t\t\t\t"
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "elementor-icon-box-wrapper"
+                  },
+                  "children": [
+                    {
+                      "text": "\n\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-icon"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\t\t\t\t"
+                        },
+                        {
+                          "tag": "span",
+                          "attributes": {
+                            "class": "elementor-icon"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t"
+                            },
+                            {
+                              "tag": "svg",
+                              "attributes": {
+                                "xmlns": "http://www.w3.org/2000/svg",
+                                "width": "15",
+                                "height": "13",
+                                "viewBox": "0 0 15 13",
+                                "fill": "none"
+                              },
+                              "children": [
+                                {
+                                  "tag": "path",
+                                  "attributes": {
+                                    "d": "M13.1595 5.28959C13.1595 4.9122 13.1594 4.6622 13.1438 4.47056C13.1286 4.28537 13.102 4.20332 13.0766 4.15348C13.0034 4.01 12.8862 3.89383 12.7427 3.82071C12.6928 3.79532 12.6108 3.76861 12.4256 3.75348C12.2339 3.73786 11.9838 3.73668 11.6066 3.73668H10.3169V11.8441H11.6066C11.9839 11.8441 12.2339 11.8429 12.4256 11.8273C12.6108 11.8122 12.6928 11.7855 12.7427 11.7601C12.8862 11.6869 13.0034 11.5708 13.0766 11.4273C13.102 11.3775 13.1287 11.2955 13.1438 11.1102C13.1594 10.9186 13.1595 10.6686 13.1595 10.2912V5.28959ZM5.05316 11.8441H9.2122V3.73668H5.05316V11.8441ZM7.13268 1.10478C6.48517 1.10478 6.26938 1.1104 6.10636 1.15408C5.61603 1.28558 5.23273 1.66873 5.10133 2.15911C5.07362 2.26283 5.06493 2.38795 5.05988 2.63193H9.20547C9.20041 2.38784 9.19064 2.26286 9.1629 2.15911C9.03148 1.66864 8.64834 1.2855 8.15787 1.15408C7.9949 1.11046 7.77967 1.10478 7.13268 1.10478ZM1.10476 10.2912C1.10476 10.6686 1.1059 10.9186 1.12156 11.1102C1.1367 11.2954 1.16339 11.3775 1.18879 11.4273C1.26191 11.5706 1.37829 11.687 1.52156 11.7601C1.5714 11.7855 1.6534 11.8122 1.83864 11.8273C2.0303 11.843 2.28021 11.8441 2.65767 11.8441H3.94729V3.73668H2.65767C2.28021 3.73668 2.0303 3.73782 1.83864 3.75348C1.6534 3.76862 1.5714 3.79531 1.52156 3.82071C1.37829 3.89381 1.26192 4.01023 1.18879 4.15348C1.1634 4.20331 1.1367 4.2854 1.12156 4.47056C1.1059 4.6622 1.10476 4.9122 1.10476 5.28959V10.2912ZM14.2653 10.2912C14.2653 10.6503 14.2653 10.9528 14.2452 11.1999C14.2245 11.4535 14.1795 11.6976 14.0614 11.9293C13.8823 12.2807 13.5961 12.5658 13.2446 12.7449C13.013 12.863 12.7699 12.9091 12.5163 12.9298C12.2692 12.95 11.966 12.9489 11.6066 12.9489H2.65767C2.29861 12.9489 1.99603 12.95 1.749 12.9298C1.49538 12.9091 1.25126 12.863 1.0196 12.7449C0.668274 12.5658 0.381885 12.2806 0.202809 11.9293C0.084773 11.6976 0.0397806 11.4535 0.0190585 11.1999C-0.00110088 10.9528 1.08658e-05 10.6503 1.11571e-05 10.2912V5.28959C1.08213e-05 4.93053 -0.0011045 4.62795 0.0190585 4.38092C0.0397806 4.1273 0.084773 3.88318 0.202809 3.65152C0.38189 3.30016 0.668278 3.01499 1.0196 2.83585C1.25126 2.71781 1.49538 2.6717 1.749 2.65098C1.99603 2.63082 2.29862 2.63193 2.65767 2.63193H3.95401C3.96002 2.33315 3.97505 2.09065 4.03356 1.87228C4.26723 1.00038 4.94873 0.319941 5.82065 0.0863114C6.15967 -0.00451146 6.55638 3.82095e-05 7.13268 3.82095e-05C7.70886 3.66741e-05 8.10572 -0.00451735 8.4447 0.0863114C9.31635 0.320041 9.99701 1.00059 10.2307 1.87228C10.2892 2.09065 10.3042 2.33315 10.3102 2.63193H11.6066C11.966 2.63193 12.2692 2.63078 12.5163 2.65098C12.7699 2.67171 13.013 2.71784 13.2446 2.83585C13.5961 3.01494 13.8823 3.30011 14.0614 3.65152C14.1795 3.88318 14.2245 4.1273 14.2452 4.38092C14.2653 4.62796 14.2653 4.9305 14.2653 5.28959V10.2912Z",
+                                    "fill": "#25A6AA"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "text": "\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-content"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t"
+                        },
+                        {
+                          "tag": "p",
+                          "attributes": {
+                            "class": "elementor-icon-box-description"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t\t\t8  yrs\t\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t\t\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t"
+                    }
+                  ]
+                },
+                {
+                  "text": "\n\t\t\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "text": "\n\t\t\t\t"
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "elementor-element elementor-element-2454270 elementor-position-inline-start elementor-mobile-position-inline-start elementor-view-default elementor-widget elementor-widget-icon-box",
+                "data-id": "2454270",
+                "data-element_type": "widget",
+                "data-e-type": "widget",
+                "data-widget_type": "icon-box.default"
+              },
+              "children": [
+                {
+                  "text": "\n\t\t\t\t\t\t\t"
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "elementor-icon-box-wrapper"
+                  },
+                  "children": [
+                    {
+                      "text": "\n\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-icon"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\t\t\t\t"
+                        },
+                        {
+                          "tag": "span",
+                          "attributes": {
+                            "class": "elementor-icon"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t"
+                            },
+                            {
+                              "tag": "svg",
+                              "attributes": {
+                                "xmlns": "http://www.w3.org/2000/svg",
+                                "width": "15",
+                                "height": "13",
+                                "viewBox": "0 0 15 13",
+                                "fill": "none"
+                              },
+                              "children": [
+                                {
+                                  "tag": "path",
+                                  "attributes": {
+                                    "d": "M9.72244 4.79993C9.93931 4.69521 10.1879 4.68227 10.4126 4.76071L10.5079 4.79993L10.5829 4.8425C10.7482 4.9469 10.8447 5.09541 10.8989 5.18648C10.9664 5.29991 11.0363 5.44805 11.1073 5.59655L14.2512 12.1701C14.3879 12.4559 14.267 12.7987 13.9812 12.9354C13.6956 13.0717 13.3538 12.9508 13.2171 12.6654L12.1134 10.3595H8.11687L7.01324 12.6654C6.87652 12.9508 6.53473 13.0717 6.24911 12.9354C5.96329 12.7987 5.84239 12.4559 5.97908 12.1701L9.12301 5.59655C9.19404 5.44805 9.26394 5.29991 9.33141 5.18648C9.39338 5.08234 9.51034 4.90235 9.72244 4.79993ZM3.94886 0.573661C3.94886 0.256837 4.2057 0 4.52252 0C4.83917 0.000211741 5.09618 0.256967 5.09618 0.573661V1.31651H8.4698C8.78662 1.31651 9.04346 1.57334 9.04346 1.89017C9.04319 2.20676 8.78646 2.46383 8.4698 2.46383H7.30007C6.96247 4.10474 6.32587 5.61515 5.43343 6.93659C5.64943 7.07413 5.86343 7.19416 6.0732 7.2884C6.3622 7.41824 6.49099 7.75794 6.36115 8.04694C6.23123 8.33577 5.89154 8.46469 5.60262 8.33489C5.31344 8.20494 5.02609 8.04183 4.74437 7.85758C3.68612 9.13858 2.36445 10.195 0.829581 10.9578C0.545868 11.0988 0.200836 10.9827 0.0598448 10.699C-0.0809455 10.4154 0.0352289 10.0714 0.318664 9.93038C1.69708 9.24537 2.88229 8.30087 3.83346 7.15843C3.06683 6.47763 2.39228 5.62739 2.01948 4.74503C1.89617 4.45318 2.03351 4.11652 2.32536 3.99322C2.61692 3.8703 2.95261 4.00665 3.07605 4.29797C3.35875 4.9671 3.88957 5.65743 4.52252 6.2352C5.26707 5.11691 5.81507 3.84689 6.1281 2.46383H0.574123C0.257467 2.46383 0.000734192 2.20676 0.000461908 1.89017C0.000461908 1.57334 0.257299 1.31651 0.574123 1.31651H3.94886V0.573661ZM8.66588 9.21218H11.5644L10.1146 6.1803L8.66588 9.21218Z",
+                                    "fill": "#25A6AA"
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "text": "\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t\t\t\t\t"
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "elementor-icon-box-content"
+                      },
+                      "children": [
+                        {
+                          "text": "\n\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t"
+                        },
+                        {
+                          "tag": "p",
+                          "attributes": {
+                            "class": "elementor-icon-box-description"
+                          },
+                          "children": [
+                            {
+                              "text": "\n\t\t\t\t\t\tEN, HI   \t\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "\n\t\t\t\t\n\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "\n\t\t\t\n\t\t"
+                    }
+                  ]
+                },
+                {
+                  "text": "\n\t\t\t\t\t\t"
                 }
               ]
             },
