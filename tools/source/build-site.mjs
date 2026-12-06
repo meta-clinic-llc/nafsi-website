@@ -30,6 +30,7 @@ import { migrateNewsCards } from "./news-card-logo.mjs";
 import { arabicBlogListing } from "./arabic-blog-listing.mjs";
 import { migrateArticleListingIntro } from "./article-listing-intro.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
+import { labelHeaderLinks } from "./header-a11y.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
@@ -276,7 +277,7 @@ for (const [key, page] of pagesData) await writeFile(`content/site/pages/${key}.
 for (const [name, chunk] of chunks) {
   const keep = chunk.body.includes("onLoad={keep}") ? `import { keep } from "../core/keep.mjs";\n` : "";
   const imports = keep + (chunk.usesMenu ? `import NavMenu from "../core/NavMenu.jsx";\nimport menus from "../../content/site/menus.json";\n\n` : (keep ? "\n" : ""));
-  await writeFile(`components/site/${name}.jsx`, fixLegacyScripts(`${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`, name));
+  await writeFile(`components/site/${name}.jsx`, labelHeaderLinks(name, fixLegacyScripts(`${imports}export default function ${name}({ p }) {\n  return (\n${chunk.body}\n  );\n}\n`, name)));
 }
 const legal = {};
 const works = {};

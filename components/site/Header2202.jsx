@@ -19,7 +19,7 @@ export default function Header2202({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} href={String(p.path)}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={String(p.path)}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"white"} />
@@ -45,7 +45,7 @@ export default function Header2202({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} href={String(p.path)}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={String(p.path)}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"#222222"} />
@@ -171,7 +171,7 @@ export default function Header2202({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} href={String(p.path)}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={String(p.path)}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"white"} />
@@ -191,7 +191,7 @@ export default function Header2202({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} href={String(p.path)}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={String(p.path)}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"#222222"} />
@@ -259,7 +259,7 @@ export default function Header2202({ p }) {
                 {" "}
                 <div className={"elementor-icon-wrapper"}>
                   {" "}
-                  <a className={"elementor-icon"} href={"#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIxODQiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"}>
+                  <a className={"elementor-icon"} aria-label={"فتح القائمة"} href={"#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIxODQiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"}>
                     {" "}
                     <svg xmlns={"http://www.w3.org/2000/svg"} width={"30"} height={"9"} viewBox={"0 0 30 9"} fill={"none"}>
                       <rect width={"30"} height={"2"} rx={"1"} fill={"#F7F7F7"} />
@@ -276,7 +276,7 @@ export default function Header2202({ p }) {
                 {" "}
                 <div className={"elementor-icon-wrapper"}>
                   {" "}
-                  <a className={"elementor-icon"} href={"#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI4MjQiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"}>
+                  <a className={"elementor-icon"} aria-label={"فتح القائمة"} href={"#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjI4MjQiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D"}>
                     {" "}
                     <svg xmlns={"http://www.w3.org/2000/svg"} width={"30"} height={"9"} viewBox={"0 0 30 9"} fill={"none"}>
                       <rect width={"30"} height={"2"} rx={"1"} fill={"#222222"} />
