@@ -51,3 +51,11 @@ export function recommendationTemplate(jsx) {
     .replace(fragmentImport, '')
     .replace(cardsImport, 'import RecommendedCards from "../core/RecommendedCards.jsx";');
 }
+
+// Article cards are subordinate to the current article's main title.
+export function recommendationCardHeading(name, jsx) {
+  if (!['Card1027', 'Card2362'].includes(name)) return jsx;
+  const open = '<h1 className={"elementor-heading-title elementor-size-default"}>';
+  if (jsx.split(open).length !== 2 || jsx.split('</h1>').length !== 2) throw new Error(`Unexpected recommendation heading in ${name}`);
+  return jsx.replace(open, open.replace('<h1', '<h2')).replace('</h1>', '</h2>');
+}

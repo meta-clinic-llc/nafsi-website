@@ -32,9 +32,9 @@ export default function Card2362({ p }) {
             {" "}
             <div className={"elementor-element elementor-element-89d03dd elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading"} data-id={"89d03dd"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"theme-post-title.default"}>
               {" "}
-              <h1 className={"elementor-heading-title elementor-size-default"}>
+              <h2 className={"elementor-heading-title elementor-size-default"}>
                 {String(p.postTitleText)}
-              </h1>
+              </h2>
               {" "}
             </div>
             {" "}

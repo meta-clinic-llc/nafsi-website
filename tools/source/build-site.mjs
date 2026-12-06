@@ -43,6 +43,7 @@ import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait
 import { migrateArabicProfileHeadings, migrateArabicProfileHeadingTemplate } from "./profile-arabic-heading.mjs";
 import { extractProfileMetadata } from "./profile-metadata-data.mjs";
 import { replaceAuthorArchive, replaceAuthorArchiveSecondPage } from "./author-archive.mjs";
+import { recommendationCardHeading } from "./recommendations.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const authorArchive = JSON.parse(await readFile("source/wordpress/author-nareman-cards.json", "utf8"));
@@ -340,7 +341,7 @@ await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
 for (const card of cards.values()) {
   const logoImport = ["Card961", "Card2371"].includes(card.name) ? 'import NewsCardLogo from "../../core/NewsCardLogo.mjs";\n' : "";
-  await writeFile(`components/templates/cards/${card.name}.jsx`, `${logoImport}export default function ${card.name}({ p }) {\n  return (\n${card.jsx}\n  );\n}\n`);
+  await writeFile(`components/templates/cards/${card.name}.jsx`, `${logoImport}export default function ${card.name}({ p }) {\n  return (\n${recommendationCardHeading(card.name, card.jsx)}\n  );\n}\n`);
 }
 await writeFile("components/templates/cards/index.js", [...cards.values()].map(c => `export { default as ${c.name} } from "./${c.name}.jsx";`).join("\n") + "\n");
 for (const t of templates) {

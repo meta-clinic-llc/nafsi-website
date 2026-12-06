@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { normalizeRecommendations, recommendationTemplate } from '../source/recommendations.mjs';
+import { normalizeRecommendations, recommendationTemplate, recommendationCardHeading } from '../source/recommendations.mjs';
 const observations = JSON.parse(await readFile(new URL('../../content/article-recommendation-observations.json', import.meta.url))).pages;
 
 test('all 22 pages preserve their captured card content and expected order', async () => {
@@ -43,6 +43,20 @@ test('template transform is precise and fails closed', () => {
   assert.equal(output,'import RecommendedCards from "../core/RecommendedCards.jsx";\n<RecommendedCards ids={p.recommendationIds} />\nother');
   assert.throws(() => recommendationTemplate(input.replace('import { Fragment } from "react";\n','')), /imports/);
   assert.throws(() => recommendationTemplate(input+'\n'+input), /template/);
+});
+
+test('recommendation titles are subordinate headings and regeneration preserves the change', async () => {
+  const source = '<h1 className={"elementor-heading-title elementor-size-default"}>{String(p.postTitleText)}</h1>';
+  const target = '<h2 className={"elementor-heading-title elementor-size-default"}>{String(p.postTitleText)}</h2>';
+  for (const name of ['Card1027', 'Card2362']) {
+    assert.equal(recommendationCardHeading(name, source), target);
+    assert.throws(() => recommendationCardHeading(name, source + source), /Unexpected/);
+    assert.throws(() => recommendationCardHeading(name, '<h1>bad</h1>'), /Unexpected/);
+    const component = await readFile(new URL(`../../components/templates/cards/${name}.jsx`, import.meta.url), 'utf8');
+    assert.equal((component.match(/<h2 className=\{"elementor-heading-title elementor-size-default"\}>/g) ?? []).length, 1);
+    assert.equal((component.match(/<h1\b/g) ?? []).length, 0);
+  }
+  assert.equal(recommendationCardHeading('Other', source), source);
 });
 
 
