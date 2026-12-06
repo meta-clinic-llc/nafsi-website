@@ -11,6 +11,7 @@ import { pageModel, attr } from '../source/page-model.mjs';
 import { toJSX } from '../source/jsx.mjs';
 import { homeArticleCards } from '../source/home-article-cards.mjs';
 import { homeNewsCards } from '../source/home-news-cards.mjs';
+import { homeReviewCards } from '../source/home-review-cards.mjs';
 import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
 function allById(node, id) {
@@ -87,6 +88,28 @@ async function restoreNewsCards(source,locale){
  return source;
 }
 
+// Restore only the homepage review cards after validating the data and DOM.
+async function restoreReviewCards(source,locale){
+ const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
+ const path=locale==='en'?'/':'/ar/الرئيسية/';
+ const raw=await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8');
+ const {body}=pageModel(raw);
+ const savedData=JSON.parse(await readFile('content/site/home-review-cards.json','utf8'));
+ assert.deepEqual(homeReviewCards(body,locale).copy,savedData[locale],`unexpected ${locale} review card data`);
+ const cards=[];
+ function scan(node){if((attr(node,'class')||'').split(/\s+/).includes('review'))cards.push(node);for(const child of node.childNodes??[])scan(child)}scan(body);
+ assert.equal(cards.length,11,`unexpected ${locale} review card count`);
+ for(const [i,card] of cards.entries()){
+  const marker=`                          <HomeReviewCard review={homeReviewCardsContent["${locale}"][${i}]} />`;
+  assert.equal(source.split(marker).length,2,`unexpected ${locale} review card marker ${i}`);
+  source=source.replace(marker,toJSX(card,{indent:13}));
+ }
+ for(const line of ['import HomeReviewCard from "../core/HomeReviewCard.mjs";\n','import homeReviewCardsContent from "../../content/site/home-review-cards.json";\n']){
+  assert.equal(source.split(line).length,2,'review card import missing or duplicated');source=source.replace(line,'');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
@@ -95,7 +118,7 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
-  const restoredCards = await restoreNewsCards(await restoreArticleCards(original,locale),locale);
+  const restoredCards = await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale);
   const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);
@@ -118,4 +141,11 @@ test('news card restoration rejects a missing or duplicated marker',async()=>{
  await assert.rejects(restoreNewsCards(original.replace(marker,`${marker}\n${marker}`),'en'),/news card marker/);
 });
 
-test('unsupported locales are rejected',()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
+test('review restoration rejects a missing or duplicated marker',async()=>{
+ const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const marker='                          <HomeReviewCard review={homeReviewCardsContent["en"][0]} />';
+ await assert.rejects(restoreReviewCards(original.replace(marker,''),'en'),/review card marker/);
+ await assert.rejects(restoreReviewCards(original.replace(marker,`${marker}\n${marker}`),'en'),/review card marker/);
+});
+
+test('unsupported locales are rejected' ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
