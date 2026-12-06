@@ -45,7 +45,11 @@ export default function Page({ page, mobile }) {
 
 export async function getServerSideProps({ req, res, resolvedUrl }) {
   const url = new URL(resolvedUrl, "http://local");
-  const found = resolve(url.pathname, url.searchParams);
+  // Next normalizes resolvedUrl by removing trailing slashes, but this one
+  // route must distinguish the two forms to avoid redirecting to itself.
+  const requestPath = new URL(req.url, "http://local").pathname;
+  const routePath = requestPath === "/therapists" || requestPath === "/therapists/" ? requestPath : url.pathname;
+  const found = resolve(routePath, url.searchParams);
   if (found.redirect) return { redirect: { destination: found.redirect + url.search, statusCode: 301 } };
   if (!found.key) return { notFound: true };
   const page = prepareProfileRatings(await loadPage(found.key));
