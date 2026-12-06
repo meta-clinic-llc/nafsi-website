@@ -30,8 +30,10 @@ import { migrateEnglishProfileHeroData, migrateEnglishProfileHeroTemplate } from
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
 import { migrateArabicProfileHeadings, migrateArabicProfileHeadingTemplate } from "./profile-arabic-heading.mjs";
 import { extractProfileMetadata } from "./profile-metadata-data.mjs";
+import { replaceAuthorArchive } from "./author-archive.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
+const authorArchive = JSON.parse(await readFile("source/wordpress/author-nareman-cards.json", "utf8"));
 const hash = value => createHash("sha1").update(value).digest("hex").slice(0, 8);
 const classes = node => (attr(node, "class") ?? "").split(/\s+/).filter(Boolean);
 const setAttr = (node, name, value) => {
@@ -272,6 +274,7 @@ const counters = {};
 const faq = {};
 const articles = {};
 for (const { name, route, node } of contents) {
+  if (route === '/author/nareman/') replaceAuthorArchive(node, authorArchive.cards);
   const migrated = legalContent(node, name);
   if (migrated) legal[name] = migrated.widgets;
   const locale = name === "ContentP11" ? "en" : name === "ContentP1910" ? "ar" : null;

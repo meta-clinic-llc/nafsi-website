@@ -99,6 +99,231 @@ export default function ContentRaa51e54f() {
                 {" "}
               </article>
               {" "}
+              <article className={"post-873 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-873"} itemType={"https://schema.org/CreativeWork"} itemScope>
+                {" "}
+                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
+                  {" "}
+                  <div className={"post-content ast-grid-common-col"}>
+                    {" "}
+                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
+                      <div className={"post-thumb-img-content post-thumb"}>
+                        <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} aria-label={"Read: What to Do When Fear of Missing Out Becomes Overwhelming?"}>
+                          <picture>
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
+                            <img loading={"lazy"} width={"988"} height={"549"} src={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png")} className={"attachment-large size-large wp-post-image"} alt={"What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w")} sizes={"(max-width: 988px) 100vw, 988px"} />
+                          </picture>
+                        </a>
+                      </div>
+                    </div>
+                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
+                      <a href={"/category/blogs/"} rel={"category tag"}>
+                        {"Blogs"}
+                      </a>
+                      {", "}
+                      <a href={"/category/uncategorized/"} rel={"category tag"}>
+                        {"Uncategorized"}
+                      </a>
+                    </span>
+                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
+                      <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} rel={"bookmark"}>
+                        {"What to Do When Fear of Missing Out Becomes Overwhelming?"}
+                      </a>
+                    </h2>
+                    {" "}
+                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
+                      {" "}
+                      <div className={"entry-meta"}>
+                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
+                          {" "}
+                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
+                            {" "}
+                            <span className={"author-name"} itemProp={"name"}>
+                              {"\n\t\t\t\tNareman syrex\t\t\t"}
+                            </span>
+                            {" "}
+                          </a>
+                          {" "}
+                        </span>
+                        {"\n\n\t\t / "}
+                        <span className={"posted-on"}>
+                          <span className={"published"} itemProp={"datePublished"}>
+                            {" August 6, 2026 "}
+                          </span>
+                        </span>
+                      </div>
+                      {" "}
+                    </header>
+                    {" "}
+                    <div className={"ast-excerpt-container ast-blog-single-element"}>
+                      {" "}
+                      <p>
+                        {"In the social media age, fear of missing out (FOMO) has become a genuine psychological phenomenon that affects life quality. A recent"}
+                      </p>
+                      {" "}
+                    </div>
+                    {" "}
+                    <div className={"entry-content clear"} itemProp={"text"}>
+                      {" "}
+                    </div>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+                {" "}
+              </article>
+              {" "}
+              <article className={"post-874 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-874"} itemType={"https://schema.org/CreativeWork"} itemScope>
+                {" "}
+                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
+                  {" "}
+                  <div className={"post-content ast-grid-common-col"}>
+                    {" "}
+                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
+                      <div className={"post-thumb-img-content post-thumb"}>
+                        <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} aria-label={"Read: Introducing Nafsi: Your Gateway to the Right Therapist"}>
+                          <picture>
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.avif 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.avif 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.avif 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.avif 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.webp 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.webp 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.webp 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.webp 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <img loading={"lazy"} width={"1024"} height={"449"} src={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png")} className={"attachment-large size-large wp-post-image"} alt={""} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                          </picture>
+                        </a>
+                      </div>
+                    </div>
+                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
+                      <a href={"/category/blogs/"} rel={"category tag"}>
+                        {"Blogs"}
+                      </a>
+                      {", "}
+                      <a href={"/category/uncategorized/"} rel={"category tag"}>
+                        {"Uncategorized"}
+                      </a>
+                    </span>
+                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
+                      <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} rel={"bookmark"}>
+                        {"Introducing Nafsi: Your Gateway to the Right Therapist"}
+                      </a>
+                    </h2>
+                    {" "}
+                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
+                      {" "}
+                      <div className={"entry-meta"}>
+                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
+                          {" "}
+                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
+                            {" "}
+                            <span className={"author-name"} itemProp={"name"}>
+                              {"\n\t\t\t\tNareman syrex\t\t\t"}
+                            </span>
+                            {" "}
+                          </a>
+                          {" "}
+                        </span>
+                        {"\n\n\t\t / "}
+                        <span className={"posted-on"}>
+                          <span className={"published"} itemProp={"datePublished"}>
+                            {" August 6, 2026 "}
+                          </span>
+                        </span>
+                      </div>
+                      {" "}
+                    </header>
+                    {" "}
+                    <div className={"ast-excerpt-container ast-blog-single-element"}>
+                      {" "}
+                      <p>
+                        {"In our fast-paced world, accessing specialized mental health support has never been easier thanks to Nafsi, the UAE’s leading online therapy platform. Why"}
+                      </p>
+                      {" "}
+                    </div>
+                    {" "}
+                    <div className={"entry-content clear"} itemProp={"text"}>
+                      {" "}
+                    </div>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+                {" "}
+              </article>
+              {" "}
+              <article className={"post-875 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-875"} itemType={"https://schema.org/CreativeWork"} itemScope>
+                {" "}
+                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
+                  {" "}
+                  <div className={"post-content ast-grid-common-col"}>
+                    {" "}
+                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
+                      <div className={"post-thumb-img-content post-thumb"}>
+                        <a href={"/guilty-pleasures-why-do-we-feel-bad-about-enjoyment/"} aria-label={"Read: Guilty Pleasures: Why Do We Feel Bad About Enjoyment?"}>
+                          <picture>
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.avif 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.avif 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.avif 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.avif 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.avif 1625w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.webp 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.webp 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.webp 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.webp 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.webp 1625w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <img loading={"lazy"} width={"1024"} height={"560"} src={new String("/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png")} className={"attachment-large size-large wp-post-image"} alt={"Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png 1625w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                          </picture>
+                        </a>
+                      </div>
+                    </div>
+                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
+                      <a href={"/category/blogs/"} rel={"category tag"}>
+                        {"Blogs"}
+                      </a>
+                      {", "}
+                      <a href={"/category/uncategorized/"} rel={"category tag"}>
+                        {"Uncategorized"}
+                      </a>
+                    </span>
+                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
+                      <a href={"/guilty-pleasures-why-do-we-feel-bad-about-enjoyment/"} rel={"bookmark"}>
+                        {"Guilty Pleasures: Why Do We Feel Bad About Enjoyment?"}
+                      </a>
+                    </h2>
+                    {" "}
+                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
+                      {" "}
+                      <div className={"entry-meta"}>
+                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
+                          {" "}
+                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
+                            {" "}
+                            <span className={"author-name"} itemProp={"name"}>
+                              {"\n\t\t\t\tNareman syrex\t\t\t"}
+                            </span>
+                            {" "}
+                          </a>
+                          {" "}
+                        </span>
+                        {"\n\n\t\t / "}
+                        <span className={"posted-on"}>
+                          <span className={"published"} itemProp={"datePublished"}>
+                            {" August 6, 2026 "}
+                          </span>
+                        </span>
+                      </div>
+                      {" "}
+                    </header>
+                    {" "}
+                    <div className={"ast-excerpt-container ast-blog-single-element"}>
+                      {" "}
+                      <p>
+                        {"Have you ever felt remorse after: An extra dessert? An unproductive relaxation day? Treating yourself? This “guilty pleasure” phenomenon has deep roots"}
+                      </p>
+                      {" "}
+                    </div>
+                    {" "}
+                    <div className={"entry-content clear"} itemProp={"text"}>
+                      {" "}
+                    </div>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+                {" "}
+              </article>
+              {" "}
               <article className={"post-876 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-876"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -534,231 +759,6 @@ export default function ContentRaa51e54f() {
                       {" "}
                       <p>
                         {"If you have booked your first session with an online therapy platform, or even thinking about scheduling a consultation with"}
-                      </p>
-                      {" "}
-                    </div>
-                    {" "}
-                    <div className={"entry-content clear"} itemProp={"text"}>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                {" "}
-              </article>
-              {" "}
-              <article className={"post-885 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-885"} itemType={"https://schema.org/CreativeWork"} itemScope>
-                {" "}
-                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
-                  {" "}
-                  <div className={"post-content ast-grid-common-col"}>
-                    {" "}
-                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
-                      <div className={"post-thumb-img-content post-thumb"}>
-                        <a href={"/are-online-therapy-sessions-effective/"} aria-label={"Read: Are Online Therapy Sessions Effective?"}>
-                          <picture>
-                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png.avif 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png.avif 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png.avif 768w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png.webp 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png.webp 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png.webp 768w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <img loading={"lazy"} width={"1024"} height={"804"} src={new String("/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png")} className={"attachment-large size-large wp-post-image"} alt={"Are Online Therapy Sessions Effective?"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png 768w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                          </picture>
-                        </a>
-                      </div>
-                    </div>
-                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
-                      <a href={"/category/blogs/"} rel={"category tag"}>
-                        {"Blogs"}
-                      </a>
-                      {", "}
-                      <a href={"/category/uncategorized/"} rel={"category tag"}>
-                        {"Uncategorized"}
-                      </a>
-                    </span>
-                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
-                      <a href={"/are-online-therapy-sessions-effective/"} rel={"bookmark"}>
-                        {"Are Online Therapy Sessions Effective?"}
-                      </a>
-                    </h2>
-                    {" "}
-                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
-                      {" "}
-                      <div className={"entry-meta"}>
-                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
-                          {" "}
-                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
-                            {" "}
-                            <span className={"author-name"} itemProp={"name"}>
-                              {"\n\t\t\t\tNareman syrex\t\t\t"}
-                            </span>
-                            {" "}
-                          </a>
-                          {" "}
-                        </span>
-                        {"\n\n\t\t / "}
-                        <span className={"posted-on"}>
-                          <span className={"published"} itemProp={"datePublished"}>
-                            {" August 6, 2026 "}
-                          </span>
-                        </span>
-                      </div>
-                      {" "}
-                    </header>
-                    {" "}
-                    <div className={"ast-excerpt-container ast-blog-single-element"}>
-                      {" "}
-                      <p>
-                        {"In recent years, online therapy, also known as teletherapy or virtual counseling, has become increasingly popular. With the advancement of"}
-                      </p>
-                      {" "}
-                    </div>
-                    {" "}
-                    <div className={"entry-content clear"} itemProp={"text"}>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                {" "}
-              </article>
-              {" "}
-              <article className={"post-873 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-873"} itemType={"https://schema.org/CreativeWork"} itemScope>
-                {" "}
-                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
-                  {" "}
-                  <div className={"post-content ast-grid-common-col"}>
-                    {" "}
-                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
-                      <div className={"post-thumb-img-content post-thumb"}>
-                        <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} aria-label={"Read: What to Do When Fear of Missing Out Becomes Overwhelming?"}>
-                          <picture>
-                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
-                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
-                            <img loading={"lazy"} width={"988"} height={"549"} src={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png")} className={"attachment-large size-large wp-post-image"} alt={"What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w")} sizes={"(max-width: 988px) 100vw, 988px"} />
-                          </picture>
-                        </a>
-                      </div>
-                    </div>
-                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
-                      <a href={"/category/blogs/"} rel={"category tag"}>
-                        {"Blogs"}
-                      </a>
-                      {", "}
-                      <a href={"/category/uncategorized/"} rel={"category tag"}>
-                        {"Uncategorized"}
-                      </a>
-                    </span>
-                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
-                      <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} rel={"bookmark"}>
-                        {"What to Do When Fear of Missing Out Becomes Overwhelming?"}
-                      </a>
-                    </h2>
-                    {" "}
-                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
-                      {" "}
-                      <div className={"entry-meta"}>
-                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
-                          {" "}
-                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
-                            {" "}
-                            <span className={"author-name"} itemProp={"name"}>
-                              {"\n\t\t\t\tNareman syrex\t\t\t"}
-                            </span>
-                            {" "}
-                          </a>
-                          {" "}
-                        </span>
-                        {"\n\n\t\t / "}
-                        <span className={"posted-on"}>
-                          <span className={"published"} itemProp={"datePublished"}>
-                            {" August 6, 2026 "}
-                          </span>
-                        </span>
-                      </div>
-                      {" "}
-                    </header>
-                    {" "}
-                    <div className={"ast-excerpt-container ast-blog-single-element"}>
-                      {" "}
-                      <p>
-                        {"In the social media age, fear of missing out (FOMO) has become a genuine psychological phenomenon that affects life quality. A recent"}
-                      </p>
-                      {" "}
-                    </div>
-                    {" "}
-                    <div className={"entry-content clear"} itemProp={"text"}>
-                      {" "}
-                    </div>
-                    {" "}
-                  </div>
-                  {" "}
-                </div>
-                {" "}
-                {" "}
-              </article>
-              {" "}
-              <article className={"post-874 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-874"} itemType={"https://schema.org/CreativeWork"} itemScope>
-                {" "}
-                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
-                  {" "}
-                  <div className={"post-content ast-grid-common-col"}>
-                    {" "}
-                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
-                      <div className={"post-thumb-img-content post-thumb"}>
-                        <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} aria-label={"Read: Introducing Nafsi: Your Gateway to the Right Therapist"}>
-                          <picture>
-                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.avif 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.avif 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.avif 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.avif 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.webp 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.webp 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.webp 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.webp 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <img loading={"lazy"} width={"1024"} height={"449"} src={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png")} className={"attachment-large size-large wp-post-image"} alt={""} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                          </picture>
-                        </a>
-                      </div>
-                    </div>
-                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
-                      <a href={"/category/blogs/"} rel={"category tag"}>
-                        {"Blogs"}
-                      </a>
-                      {", "}
-                      <a href={"/category/uncategorized/"} rel={"category tag"}>
-                        {"Uncategorized"}
-                      </a>
-                    </span>
-                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
-                      <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} rel={"bookmark"}>
-                        {"Introducing Nafsi: Your Gateway to the Right Therapist"}
-                      </a>
-                    </h2>
-                    {" "}
-                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
-                      {" "}
-                      <div className={"entry-meta"}>
-                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
-                          {" "}
-                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
-                            {" "}
-                            <span className={"author-name"} itemProp={"name"}>
-                              {"\n\t\t\t\tNareman syrex\t\t\t"}
-                            </span>
-                            {" "}
-                          </a>
-                          {" "}
-                        </span>
-                        {"\n\n\t\t / "}
-                        <span className={"posted-on"}>
-                          <span className={"published"} itemProp={"datePublished"}>
-                            {" August 6, 2026 "}
-                          </span>
-                        </span>
-                      </div>
-                      {" "}
-                    </header>
-                    {" "}
-                    <div className={"ast-excerpt-container ast-blog-single-element"}>
-                      {" "}
-                      <p>
-                        {"In our fast-paced world, accessing specialized mental health support has never been easier thanks to Nafsi, the UAE’s leading online therapy platform. Why"}
                       </p>
                       {" "}
                     </div>
