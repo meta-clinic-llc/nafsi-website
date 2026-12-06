@@ -38,6 +38,19 @@ export function normalizeRecommendations(pages) {
     }
     ascs.data.mobileRecommendationIds = mobileIds;
   }
+  // Arabic ASCS HTML responses observed on 2026-12-06; the mobile response
+  // was an uncached MISS. These fixed snapshots do not establish the source's
+  // ordering algorithm or guarantee that later requests return the same cards.
+  const ascsArabic = normalized['P3195.json'];
+  if (ascsArabic) {
+    const desktop = ['3195', '2347', '2349', '2351', '2353', '2355'].map(id => `Card2362:${id}`);
+    const mobile = ['3195', '2349', '2351', '2353', '2355', '2357'].map(id => `Card2362:${id}`);
+    for (const id of [...desktop, ...mobile]) {
+      if (!catalogue[id]) throw new Error(`Missing observed Arabic recommendation ${id}`);
+    }
+    ascsArabic.data.recommendationIds = desktop;
+    ascsArabic.data.mobileRecommendationIds = mobile;
+  }
   return { catalogue, pages: normalized };
 }
 

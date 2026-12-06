@@ -75,8 +75,27 @@ test('ASCS mobile recommendations match the observed snapshot and resolve locall
     assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
   }
   for (const file of await readdir(pagesDir)) {
-    if (file === 'P3190.json' || !file.endsWith('.json')) continue;
+    if (['P3190.json','P3195.json'].includes(file) || !file.endsWith('.json')) continue;
     const other = JSON.parse(await readFile(new URL(file,pagesDir)));
     assert.equal(other.data?.mobileRecommendationIds,undefined,`Unexpected mobile override in ${file}`);
   }
+});
+
+
+test('Arabic ASCS uses the observed desktop and uncached mobile recommendations with local links', async () => {
+  const page = JSON.parse(await readFile(new URL('../../content/site/pages/P3195.json', import.meta.url)));
+  const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
+  const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
+  assert.deepEqual(page.data.recommendationIds, ['3195','2347','2349','2351','2353','2355'].map(id => `Card2362:${id}`));
+  assert.deepEqual(page.data.mobileRecommendationIds, ['3195','2349','2351','2353','2355','2357'].map(id => `Card2362:${id}`));
+  for (const id of [...page.data.recommendationIds,...page.data.mobileRecommendationIds]) {
+    const card = catalogue[id];
+    assert.ok(card && card.postTitleText && card.imageSrcset, `Missing card ${id}`);
+    assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
+  }
+});
+
+test('Arabic ASCS override requires its observed cards', () => {
+  const card={card:'Card2362',postClass:'elementor e-loop-item-3195 post-3195',buttonHref:'/x'};
+  assert.throws(() => normalizeRecommendations({'P3195.json':{template:'SinglePost2384',data:{cards:[card]}}}), /Missing observed Arabic recommendation/);
 });
