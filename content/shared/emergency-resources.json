@@ -1,0 +1,20 @@
+{
+  "en": {
+    "heading": "If you or loved one is in emotional distress, here are some useful resources",
+    "supportTitle": "\n\t\t\t\t\t\t\t24/7 Nafsi Support Line\t\t\t\t\t\t",
+    "supportText": "\n\t\t\t\t\t\tCall or text +971 (4) 3930096 anytime.\t\t\t\t\t",
+    "crisisTitle": "\n\t\t\t\t\t\t\tCrisis/Suicide Text Line\t\t\t\t\t\t",
+    "crisisText": "\n\t\t\t\t\t\tText HOME to 800 4673 for free, confidential help.\t\t\t\t\t",
+    "buttonHref": "/#download",
+    "buttonText": "Crisis Resources"
+  },
+  "ar": {
+    "heading": "إذا كنت أنت أو أحد أحبائك يمرّ بضيق نفسي أو أزمة عاطفية، فإليك بعض الموارد المفيدة:",
+    "supportTitle": "\n\t\t\t\t\t\t\tخط دعم \"نفسي\" على مدار الساعة\t\t\t\t\t\t",
+    "supportText": "\n\t\t\t\t\t\t اتصل أو أرسل رسالة نصية إلى: +971 (4) 3930096 في أي وقت.\t\t\t\t\t",
+    "crisisTitle": "\n\t\t\t\t\t\t\tخط الدعم للأزمات والانتحار\t\t\t\t\t\t",
+    "crisisText": "\n\t\t\t\t\t\t أرسل كلمة HOME إلى الرقم 800 4673 للحصول على مساعدة مجانية وسرّية.\t\t\t\t\t",
+    "buttonHref": "#",
+    "buttonText": "موارد الأزمات"
+  }
+}

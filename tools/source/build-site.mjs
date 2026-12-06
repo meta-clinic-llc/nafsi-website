@@ -36,7 +36,7 @@ import { migrateEnglishProfileHeroData, migrateEnglishProfileHeroTemplate } from
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
 import { migrateArabicProfileHeadings, migrateArabicProfileHeadingTemplate } from "./profile-arabic-heading.mjs";
 import { extractProfileMetadata } from "./profile-metadata-data.mjs";
-import { replaceAuthorArchive } from "./author-archive.mjs";
+import { replaceAuthorArchive, replaceAuthorArchiveSecondPage } from "./author-archive.mjs";
 
 const index = JSON.parse(await readFile("source/wordpress/index.json", "utf8"));
 const authorArchive = JSON.parse(await readFile("source/wordpress/author-nareman-cards.json", "utf8"));
@@ -286,6 +286,8 @@ const sectionCopy = {};
 const therapists = {};
 for (const { name, route, node } of contents) {
   if (route === '/author/nareman/') replaceAuthorArchive(node, authorArchive.cards);
+  // Observed on WordPress on 2026-12-06; it can change independently later.
+  if (route === '/author/nareman/page/2/') replaceAuthorArchiveSecondPage(node, authorArchive.cards, 'post-883', 'If you have booked your first session with an online therapy platform, or even thinking about scheduling a consultation with […]');
   const migrated = legalContent(node, name);
   if (migrated) legal[name] = migrated.widgets;
   const locale = name === "ContentP11" ? "en" : name === "ContentP1910" ? "ar" : null;

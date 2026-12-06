@@ -17,3 +17,21 @@ export function replaceAuthorArchive(node, cards) {
   let index = 0;
   row.childNodes = row.childNodes.map(n => n.tagName === 'article' ? structuredClone(cards[index++]) : n);
 }
+
+// A separate, dated observation of the second page. WordPress itself returned
+// the same card on page one as well, so this deliberately preserves that
+// observation rather than attempting to infer a different order.
+export function replaceAuthorArchiveSecondPage(node, cards, observedId, observedExcerpt) {
+  const main = find(node, n => attr(n, 'id') === 'main');
+  const row = main && find(main, n => (attr(n, 'class') ?? '').split(/\s+/).includes('ast-row'));
+  if (!row) throw Error('Author archive row missing');
+  const slots = row.childNodes.filter(n => n.tagName === 'article');
+  const matches = cards.filter(card => card.tagName === 'article' && attr(card, 'id') === observedId);
+  if (slots.length !== 1 || matches.length !== 1 || !/^post-\d+$/.test(observedId ?? '') || row.childNodes.some(n => n.tagName && n.tagName !== 'article')) throw Error('Unexpected second author archive contents');
+  const card = structuredClone(matches[0]);
+  const excerpt = find(card, n => (attr(n, 'class') ?? '').split(/\s+/).includes('ast-excerpt-container'));
+  const paragraph = excerpt && find(excerpt, n => n.tagName === 'p');
+  if (!paragraph || paragraph.childNodes.length !== 1 || paragraph.childNodes[0].nodeName !== '#text' || typeof observedExcerpt !== 'string' || !observedExcerpt.startsWith(paragraph.childNodes[0].value)) throw Error('Unexpected author excerpt');
+  paragraph.childNodes[0].value = observedExcerpt;
+  row.childNodes = row.childNodes.map(n => n === slots[0] ? card : n);
+}

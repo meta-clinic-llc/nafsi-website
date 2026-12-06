@@ -1,6 +1,24 @@
 // Store shared legal labels as editable data without changing footer markup.
-// This transform deliberately leaves contact and emergency copy untouched.
+// Keep shared emergency content editable while preserving the generated markup.
+import { readFileSync } from 'node:fs';
 import copy from '../../content/shared/footer-copy.json' with { type: 'json' };
+import emergencyBaseline from './emergency-baseline.json' with { type: 'json' };
+
+const component = readFileSync(new URL('../../components/core/EmergencyResources.jsx', import.meta.url), 'utf8');
+const markup = component.match(/\/\* BEGIN EMERGENCY MARKUP \*\/\n([\s\S]*?)\n\/\* END EMERGENCY MARKUP \*\//)?.[1];
+if (!markup) throw new Error('Missing emergency markup');
+const emergencyImport = 'import EmergencyResources from "../core/EmergencyResources.jsx";\n';
+
+function emergencyMarkup(locale) {
+  let result = markup;
+  for (const [field, value] of Object.entries(emergencyBaseline[locale])) {
+    const pattern = `{copy.${field}}`;
+    if (result.split(pattern).length !== 2) throw new Error(`Unexpected emergency ${field}`);
+    result = result.replace(pattern, `{${JSON.stringify(value)}}`);
+  }
+  if (/\{copy\./.test(result)) throw new Error('Unexpected emergency field');
+  return result;
+}
 
 export function footerLocale(name) {
   if (/^Footer317(?:V\d+)?$/.test(name)) return 'en';
@@ -15,11 +33,19 @@ export function applyFooterCopy(name, source) {
     if (source.split(pattern).length - 1 !== count) throw new Error(`Unexpected ${name} ${field}`);
     source = source.split(pattern).join(`{footerCopy.${locale}.${field}}`);
   }
-  return 'import footerCopy from "../../content/shared/footer-copy.json";\n\n' + source;
+  const emergency = emergencyMarkup(locale);
+  if (source.split(emergency).length !== 2) throw new Error(`Unexpected ${name} emergency markup`);
+  source = source.replace(emergency, `            <EmergencyResources locale={"${locale}"} />`);
+  return emergencyImport + 'import footerCopy from "../../content/shared/footer-copy.json";\n\n' + source;
 }
 
 export function restoreFooterCopy(name, source) {
   const locale = footerLocale(name);
+  if (!source.startsWith(emergencyImport)) throw new Error(`Missing emergency import: ${name}`);
+  source = source.slice(emergencyImport.length);
+  const pattern = `            <EmergencyResources locale={"${locale}"} />`;
+  if (source.split(pattern).length !== 2) throw new Error(`Unexpected normalized ${name} emergency markup`);
+  source = source.replace(pattern, emergencyMarkup(locale));
   const prefix = 'import footerCopy from "../../content/shared/footer-copy.json";\n\n';
   if (!source.startsWith(prefix)) throw new Error(`Missing footer import: ${name}`);
   source = source.slice(prefix.length);

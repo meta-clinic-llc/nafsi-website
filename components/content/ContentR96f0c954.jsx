@@ -28,7 +28,7 @@ export default function ContentR96f0c954() {
           <main id={"main"} className={"site-main"}>
             {" "}
             <div className={"ast-row"}>
-              <article className={"post-877 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-877"} itemType={"https://schema.org/CreativeWork"} itemScope>
+              <article className={"post-883 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-883"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
                   {" "}
@@ -36,11 +36,11 @@ export default function ContentR96f0c954() {
                     {" "}
                     <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
                       <div className={"post-thumb-img-content post-thumb"}>
-                        <a href={"/the-art-of-saying-no-protect-your-mental-health/"} aria-label={"Read: The Art of Saying “No” – Protect Your Mental Health"}>
+                        <a href={"/what-to-expect-in-your-first-online-therapy-session/"} aria-label={"Read: What to Expect in Your First Online Therapy Session?"}>
                           <picture>
-                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.avif 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.avif 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.avif 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.avif 1299w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.webp 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.webp 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.webp 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.webp 1299w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
-                            <img loading={"lazy"} width={"1024"} height={"669"} src={new String("/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png")} className={"attachment-large size-large wp-post-image"} alt={"The Art of Saying \"No\" - Protect Your Mental Health"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png.avif 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png.avif 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png.avif 768w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png.webp 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png.webp 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png.webp 768w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <img loading={"lazy"} width={"1024"} height={"830"} src={new String("/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png")} className={"attachment-large size-large wp-post-image"} alt={"What to Expect in Your First Online Therapy Session?"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png 768w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
                           </picture>
                         </a>
                       </div>
@@ -55,8 +55,8 @@ export default function ContentR96f0c954() {
                       </a>
                     </span>
                     <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
-                      <a href={"/the-art-of-saying-no-protect-your-mental-health/"} rel={"bookmark"}>
-                        {"The Art of Saying “No” – Protect Your Mental Health"}
+                      <a href={"/what-to-expect-in-your-first-online-therapy-session/"} rel={"bookmark"}>
+                        {"What to Expect in Your First Online Therapy Session?"}
                       </a>
                     </h2>
                     {" "}
@@ -87,7 +87,7 @@ export default function ContentR96f0c954() {
                     <div className={"ast-excerpt-container ast-blog-single-element"}>
                       {" "}
                       <p>
-                        {"Saying “no” professionally is crucial for mental well-being in our demanding world. Why We Struggle: Fear of losing love/acceptance Believing […]"}
+                        {"If you have booked your first session with an online therapy platform, or even thinking about scheduling a consultation with […]"}
                       </p>
                       {" "}
                     </div>

@@ -21,5 +21,5 @@ test('all 20 footers preserve their original source outside shared labels', asyn
 test('unexpected generated footer fails closed', () => {
   assert.throws(() => applyFooterCopy('Footer317','missing'), /Unexpected/);
   assert.throws(() => applyFooterCopy('FooterUnknown',''), /Unknown footer/);
-  assert.throws(() => restoreFooterCopy('Footer317','missing'), /Missing footer import/);
+  assert.throws(() => restoreFooterCopy('Footer317','missing'), /Missing emergency import/);
 });
