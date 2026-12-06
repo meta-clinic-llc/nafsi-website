@@ -1,4 +1,4 @@
-const {chromium, devices} = require('/Users/khederbadran/Documents/Codex/2026-12-01/x20/work/nafsi-native/node_modules/playwright');
+const {chromium, devices} = require('playwright');
 const assert = require('assert').strict;
 const a='6ade6dcace2302c21fb79967', b='6a686d90df2787af76ec31a9', c='665aeddc023d0b1a2f5bbcfd';
 (async()=>{
