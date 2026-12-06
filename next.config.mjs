@@ -6,7 +6,13 @@ const nextConfig = {
   // Audit stays out of search engines, including static files and route handlers.
   // Remove this only as part of the separately approved launch procedure.
   async headers() {
-    return [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+    return [{ source: "/:path*", headers: [
+      { key: "X-Robots-Tag", value: "noindex, nofollow" },
+      // Development may serve missing Next tooling manifests as JSON; browsers
+      // reject those scripts with nosniff. Enforce it on production responses.
+      ...(process.env.NODE_ENV === "production" ? [{ key: "X-Content-Type-Options", value: "nosniff" }] : []),
+      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+    ] }];
   },
   outputFileTracingIncludes: { "/*": ["./content/site/**/*.json"] },
   devIndicators: false,
