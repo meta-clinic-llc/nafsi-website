@@ -1,5 +1,6 @@
 import FooterIntro from "../core/FooterIntro.jsx";
 import EmergencyResources from "../core/EmergencyResources.jsx";
+import FooterContact from "../core/FooterContact.jsx";
 import footerCopy from "../../content/shared/footer-copy.json";
 
 export default function Footer2310({ p }) {
@@ -173,17 +174,7 @@ export default function Footer2310({ p }) {
               {" "}
             </div>
             {" "}
-            <div className={"elementor-element elementor-element-b8db114 elementor-widget elementor-widget-text-editor"} data-id={"b8db114"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-              {"\n\t\t\t\t\t\t\t\t\tمعلومات التواصل: البريد الإلكتروني: "}
-              <a style={{"color":"#cacbcc"}} href={"mailto:support@nafsihealth.com"}>
-                {"support@nafsihealth.com"}
-              </a>
-              {" | الهاتف: "}
-              <a style={{"color":"#cacbcc"}} href={"tel: 800 4673"}>
-                {"800 4673"}
-              </a>
-              {" "}
-            </div>
+            <FooterContact locale={"ar"} />
             {" "}
           </div>
           {" "}
