@@ -33,6 +33,7 @@ import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
+import { migrateNewsSpotlight } from "./news-spotlight.mjs";
 import { migrateProfileBodyData, migrateProfileBodyTemplate } from "./profile-body.mjs";
 import { migrateEnglishProfileHeroData, migrateEnglishProfileHeroTemplate } from "./profile-english-hero.mjs";
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
@@ -342,13 +343,13 @@ await writeFile("components/templates/cards/index.js", [...cards.values()].map(c
 for (const t of templates) {
   const hasArticleBlocks = ["SinglePost1802", "SinglePost2384"].includes(t.name);
   const hasNewsContent = ["SinglePost3164", "SinglePost3172"].includes(t.name);
-  const jsx = migrateEnglishProfileHeroTemplate(t.name, migrateProfileBodyTemplate(t.name, migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx)))));
+  const jsx = migrateNewsSpotlight(migrateEnglishProfileHeroTemplate(t.name, migrateProfileBodyTemplate(t.name, migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx))))), t.name);
   const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\n' : "";
   const heroImport = t.name === "WpPage1437" ? 'import TherapistHero from "../therapists/TherapistHero.mjs";\n' : "";
   const biographyImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistBiography from "../therapists/TherapistBiography.mjs";\n' : "";
   const portraitImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistPortrait from "../therapists/TherapistPortrait.mjs";\n' : "";
   const arabicHeadingImport = t.name === "WpPage2449" ? 'import ArabicProfileHeading from "../therapists/ArabicProfileHeading.mjs";\n' : "";
-  const newsImport = hasNewsContent ? 'import NewsContent from "../core/NewsContent.mjs";\n' : "";
+  const newsImport = hasNewsContent ? 'import NewsContent from "../core/NewsContent.mjs";\nimport NewsSpotlightIntro from "../core/NewsSpotlightIntro.jsx";\n' : "";
   await writeFile(`components/templates/${t.name}.jsx`, `import { Fragment } from "react";\n${articleImport}${newsImport}${portraitImport}${biographyImport}${arabicHeadingImport}${heroImport}import * as Cards from "./cards/index.js";\n\nexport default function ${t.name}({ p }) {\n  return (\n${jsx}\n  );\n}\n`);
 }
 await writeFile("components/templates/index.js", templates.map(t => `export { default as ${t.name} } from "./${t.name}.jsx";`).join("\n") + "\n");

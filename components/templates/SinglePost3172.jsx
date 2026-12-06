@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import NewsContent from "../core/NewsContent.mjs";
+import NewsSpotlightIntro from "../core/NewsSpotlightIntro.jsx";
 import * as Cards from "./cards/index.js";
 
 export default function SinglePost3172({ p }) {
@@ -61,22 +62,7 @@ export default function SinglePost3172({ p }) {
                 {" "}
                 <div className={"e-con-inner"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-f59b708 elementor-widget elementor-widget-heading"} data-id={"f59b708"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                    {" "}
-                    <h2 className={"elementor-heading-title elementor-size-default"}>
-                      {"آخر الأخبار والتغطية الإعلامية"}
-                    </h2>
-                    {" "}
-                  </div>
-                  {" "}
-                  <div className={"elementor-element elementor-element-76c3efa elementor-widget elementor-widget-text-editor"} data-id={"76c3efa"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                    {" "}
-                    <p>
-                      {" ابقَ على اطلاع بأحدث الرؤى والتطورات في مجال الصحة النفسية."}
-                    </p>
-                    {" "}
-                  </div>
-                  {" "}
+                  <NewsSpotlightIntro locale={"ar"} />
                   <div className={"elementor-element elementor-element-3eeaaac elementor-widget__width-inherit elementor-widget elementor-widget-loop-carousel"} data-id={"3eeaaac"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"template_id\":\"2371\",\"slides_to_show\":\"2\",\"image_spacing_custom\":{\"unit\":\"px\",\"size\":32,\"sizes\":[]},\"_skin\":\"post\",\"slides_to_show_tablet\":\"2\",\"slides_to_show_mobile\":\"1\",\"slides_to_scroll\":\"1\",\"edit_handle_selector\":\".elementor-loop-container\",\"autoplay\":\"yes\",\"autoplay_speed\":5000,\"pause_on_hover\":\"yes\",\"pause_on_interaction\":\"yes\",\"infinite\":\"yes\",\"speed\":500,\"offset_sides\":\"none\",\"image_spacing_custom_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"image_spacing_custom_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}"} data-widget_type={"loop-carousel.post"}>
                     {" "}
                     <div className={"swiper elementor-loop-container elementor-grid"} role={"list"} dir={"ltr"}>
