@@ -1,6 +1,8 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeBusinessText from "../core/HomeBusinessText.mjs";
+import homeBusinessContent from "../../content/site/home-business.json";
 import HomeReviewCard from "../core/HomeReviewCard.mjs";
 import homeReviewCardsContent from "../../content/site/home-review-cards.json";
 import HomeNewsCard from "../core/HomeNewsCard.mjs";
@@ -2818,13 +2820,7 @@ export default function ContentP11({ mobile }) {
                 {" "}
                 <div className={"e-con-inner"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-ea95af3 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"ea95af3"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                    {" "}
-                    <h2 className={"elementor-heading-title elementor-size-default"}>
-                      {"Turn Workforce Wellbeing Into Measurable Business Outcomes"}
-                    </h2>
-                    {" "}
-                  </div>
+                  <HomeBusinessText widget={homeBusinessContent["en"].widgets["ea95af3"]} />
                   {" "}
                   <div className={"elementor-element elementor-element-03c4513 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-hidden-desktop elementor-hidden-tablet elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"03c4513"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                     {" "}
@@ -2928,13 +2924,7 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-2a1ae21 e-con-full e-flex e-con e-child"} data-id={"2a1ae21"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\",\"position\":\"absolute\"}"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-0a897e6 elementor-widget elementor-widget-heading"} data-id={"0a897e6"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Users Mood"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["0a897e6"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-05e1dc0 elementor-widget elementor-widget-shortcode"} data-id={"05e1dc0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"}>
                         {" "}
@@ -3084,21 +3074,9 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-d72c574 e-con-full e-flex e-con e-child"} data-id={"d72c574"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\",\"position\":\"absolute\"}"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-02d3e09 elementor-widget elementor-widget-heading"} data-id={"02d3e09"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Engagement"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["02d3e09"]} />
                       {" "}
-                      <div className={"elementor-element elementor-element-2cde53b elementor-widget elementor-widget-text-editor"} data-id={"2cde53b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                        {" "}
-                        <p>
-                          {"Sessions booked vs. Active users"}
-                        </p>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["2cde53b"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-3bf4760 e-con-full e-flex e-con e-child"} data-id={"3bf4760"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
@@ -3346,13 +3324,7 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-7907c36 e-con-full e-flex e-con e-child"} data-id={"7907c36"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-860ee95 elementor-widget elementor-widget-heading"} data-id={"860ee95"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Users Mood"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["860ee95"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-6503274 elementor-widget elementor-widget-shortcode"} data-id={"6503274"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"}>
                         {" "}
@@ -3502,21 +3474,9 @@ export default function ContentP11({ mobile }) {
                     {" "}
                     <div className={"elementor-element elementor-element-78a8be4 e-con-full e-flex e-con e-child"} data-id={"78a8be4"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-dd562d0 elementor-widget elementor-widget-heading"} data-id={"dd562d0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Engagement"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["dd562d0"]} />
                       {" "}
-                      <div className={"elementor-element elementor-element-067dcfa elementor-widget elementor-widget-text-editor"} data-id={"067dcfa"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                        {" "}
-                        <p>
-                          {"Sessions booked vs. Active users"}
-                        </p>
-                        {" "}
-                      </div>
+                      <HomeBusinessText widget={homeBusinessContent["en"].widgets["067dcfa"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-a2d514c e-con-full e-flex e-con e-child"} data-id={"a2d514c"} data-element_type={"container"} data-e-type={"container"}>
                         {" "}
@@ -3762,13 +3722,7 @@ export default function ContentP11({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-7b17782 e-con-full e-flex e-con e-child"} data-id={"7b17782"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-93beeba elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"93beeba"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                      {" "}
-                      <h2 className={"elementor-heading-title elementor-size-default"}>
-                        {"Turn Workforce Wellbeing Into Measurable Business Outcomes"}
-                      </h2>
-                      {" "}
-                    </div>
+                    <HomeBusinessText widget={homeBusinessContent["en"].widgets["93beeba"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-eb10014 elementor-icon-list--layout-inline elementor-hidden-mobile elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"eb10014"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                       {" "}
@@ -3856,25 +3810,13 @@ export default function ContentP11({ mobile }) {
                           {" "}
                         </div>
                         {" "}
-                        <div className={"elementor-element elementor-element-c75313b elementor-widget elementor-widget-text-editor"} data-id={"c75313b"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                          {" "}
-                          <p>
-                            {"Track engagement, mood, risk signals, and intervention impact across departments, in real time."}
-                          </p>
-                          {" "}
-                        </div>
+                        <HomeBusinessText widget={homeBusinessContent["en"].widgets["c75313b"]} />
                         {" "}
                         <div className={"elementor-element elementor-element-f9d201d e-con-full e-flex e-con e-child"} data-id={"f9d201d"} data-element_type={"container"} data-e-type={"container"}>
                           {" "}
                           <div className={"elementor-element elementor-element-50b7e15 e-con-full e-flex e-con e-child"} data-id={"50b7e15"} data-element_type={"container"} data-e-type={"container"}>
                             {" "}
-                            <div className={"elementor-element elementor-element-4a2ff2e elementor-widget elementor-widget-text-editor"} data-id={"4a2ff2e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                              {" "}
-                              <p>
-                                {"Trusted by organizations around the world"}
-                              </p>
-                              {" "}
-                            </div>
+                            <HomeBusinessText widget={homeBusinessContent["en"].widgets["4a2ff2e"]} />
                             {" "}
                             <div className={"elementor-element elementor-element-a6a792e elementor-widget elementor-widget-html"} data-id={"a6a792e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                               {" "}
@@ -3957,15 +3899,9 @@ export default function ContentP11({ mobile }) {
                             {" "}
                             <div className={"elementor-element elementor-element-8c9954c e-con-full e-flex e-con e-child"} data-id={"8c9954c"} data-element_type={"container"} data-e-type={"container"}>
                               {" "}
-                              <a className={"elementor-element elementor-element-e9b62b7 e-con-full buttons e-flex e-con e-child"} data-id={"e9b62b7"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"https://business.nafsihealth.com/"}>
+                              <a className={"elementor-element elementor-element-e9b62b7 e-con-full buttons e-flex e-con e-child"} data-id={"e9b62b7"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={homeBusinessContent["en"].links["e9b62b7"]}>
                                 {" "}
-                                <div className={"elementor-element elementor-element-d3eae72 headi elementor-widget elementor-widget-heading"} data-id={"d3eae72"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                                  {" "}
-                                  <h2 className={"elementor-heading-title elementor-size-default"}>
-                                    {"Learn More"}
-                                  </h2>
-                                  {" "}
-                                </div>
+                                <HomeBusinessText widget={homeBusinessContent["en"].widgets["d3eae72"]} />
                                 {" "}
                                 <div className={"elementor-element elementor-element-a3e216b e-con-full box-svg e-flex e-con e-child"} data-id={"a3e216b"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                                   {" "}

@@ -12,6 +12,7 @@ import { toJSX } from '../source/jsx.mjs';
 import { homeArticleCards } from '../source/home-article-cards.mjs';
 import { homeNewsCards } from '../source/home-news-cards.mjs';
 import { homeReviewCards } from '../source/home-review-cards.mjs';
+import { homeBusiness } from '../source/home-business.mjs';
 import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
 function allById(node, id) {
@@ -110,6 +111,30 @@ async function restoreReviewCards(source,locale){
  return source;
 }
 
+// Restore business copy and CTA link markers only after their data is verified.
+async function restoreBusiness(source,locale){
+ const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
+ const path=locale==='en'?'/':'/ar/الرئيسية/';
+ const {body}=pageModel(await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8'));
+ const data=JSON.parse(await readFile('content/site/home-business.json','utf8'))[locale];
+ assert.deepEqual(homeBusiness(body,locale).copy,data,`unexpected ${locale} business data`);
+ const nodes=new Map();function scan(n){const id=attr(n,'data-id');if(id&&Object.hasOwn(data.widgets,id))nodes.set(id,n);for(const c of n.childNodes??[])scan(c)}scan(body);
+ for(const [id,node] of nodes){
+  const token=`<HomeBusinessText widget={homeBusinessContent["${locale}"].widgets["${id}"]} />`;
+  const line=source.split('\n').filter(x=>x.trim()===token);assert.equal(line.length,1,`unexpected business widget ${id}`);
+  const indentation=line[0].length-token.length;assert.equal(indentation%2,0);source=source.replace(line[0],toJSX(node,{indent:indentation/2}));
+ }
+ assert.equal(nodes.size,Object.keys(data.widgets).length);
+ for(const [id,href] of Object.entries(data.links)){
+  const token=`href={homeBusinessContent["${locale}"].links["${id}"]}`;
+  assert.equal(source.split(token).length,2,`unexpected business CTA ${id}`);source=source.replace(token,`href={${JSON.stringify(href)}}`);
+ }
+ for(const line of ['import HomeBusinessText from "../core/HomeBusinessText.mjs";\n','import homeBusinessContent from "../../content/site/home-business.json";\n']){
+  assert.equal(source.split(line).length,2,'business import missing or duplicated');source=source.replace(line,'');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
@@ -118,7 +143,7 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
-  const restoredCards = await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale);
+  const restoredCards = await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale);
   const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);
@@ -148,4 +173,11 @@ test('review restoration rejects a missing or duplicated marker',async()=>{
  await assert.rejects(restoreReviewCards(original.replace(marker,`${marker}\n${marker}`),'en'),/review card marker/);
 });
 
-test('unsupported locales are rejected' ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
+test('business restoration rejects missing or duplicated text markers',async()=>{
+ const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const token='<HomeBusinessText widget={homeBusinessContent["en"].widgets["ea95af3"]} />';
+ await assert.rejects(restoreBusiness(original.replace(token,''),'en'),/business widget/);
+ await assert.rejects(restoreBusiness(original.replace(token,`${token}\n${token}`),'en'),/business widget/);
+});
+
+test('unsupported locales are rejected'  ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
