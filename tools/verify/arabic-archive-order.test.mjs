@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {archiveOrder} from '../source/arabic-archive-order.mjs';
+import {archiveOrder, uncategorizedExcerptEndings} from '../source/arabic-archive-order.mjs';
 
 test('Arabic archive outputs follow the captured WordPress card orders and retain internal links', async () => {
  const order = JSON.parse(await readFile(new URL('../../content/arabic-archive-orders.json', import.meta.url)));
@@ -25,4 +25,15 @@ test('rejects absent or invalid archive cards and mobile ordering', () => {
  assert.throws(()=>archiveOrder('empty','empty',Array(10).fill('1')),/card count/);
  const source=Array.from({length:10},(_,i)=>`              <article className={"post-${i} x"}>\n              </article>`).join('\n');
  assert.throws(()=>archiveOrder(source,source,Array.from({length:10},(_,i)=>String(i)),Array(10).fill('0')),/mobile/);
+});
+
+test('uncategorized excerpt endings change only within the observed cards', async () => {
+ const current=await readFile(new URL('../../components/content/ContentR2190330f.jsx',import.meta.url),'utf8');
+ const captured=current.replace('الإمارات،" + (mobile ? " […]" : "")}', 'الإمارات،"}').replace('مميزات الحزمة"}', 'مميزات الحزمة […]"}');
+ assert.notEqual(captured,current);
+ assert.equal(uncategorizedExcerptEndings(captured),current);
+ assert.throws(()=>uncategorizedExcerptEndings(captured.replace('مميزات الحزمة […]"}', 'different"}')),/Unexpected excerpt/);
+ const blog=await readFile(new URL('../../components/content/ContentR26c1187f.jsx',import.meta.url),'utf8');
+ assert.match(blog,/الإمارات،"\}/);
+ assert.match(blog,/مميزات الحزمة"\}/);
 });

@@ -2,6 +2,21 @@
 // Archive cards differ from the recommended-slider catalogue's markup.
 const article = /^              <article className=\{"post-(\d+)\b[\s\S]*?^              <\/article>/gm;
 
+// The current Arabic uncategorized archive uses these two excerpt endings.
+// Apply only within their respective cards; other archive pages retain their own text.
+export function uncategorizedExcerptEndings(source) {
+  for (const [id, oldEnding, newEnding] of [
+    ['2347', 'الإمارات،"}', 'الإمارات،" + (mobile ? " […]" : "")}'],
+    ['2357', 'مميزات الحزمة […]"}', 'مميزات الحزمة"}'],
+  ]) {
+    const matches = [...source.matchAll(article)].filter(match => match[1] === id);
+    if (matches.length !== 1 || matches[0][0].split(oldEnding).length !== 2) throw Error(`Unexpected excerpt for post-${id}`);
+    const card = matches[0];
+    source = source.slice(0, card.index) + card[0].replace(oldEnding, newEnding) + source.slice(card.index + card[0].length);
+  }
+  return source;
+}
+
 export function archiveOrder(source, supplemental, ids, mobileIds = null) {
   const entries = text => [...text.matchAll(article)];
   const current = entries(source), additional = entries(supplemental);
