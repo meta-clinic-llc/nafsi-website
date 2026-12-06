@@ -6,6 +6,7 @@ import { getTherapists } from "../../../../lib/therapist-upstream.mjs";
 
 const source = "https://api.nafsihealth.com/api/public/therapists";
 const allowed = ["q", "type", "specialistType", "language", "focus", "page", "pageSize"];
+const noStore = { "Cache-Control": "no-store" };
 
 export async function GET(request) {
   const query = new URL(request.url).searchParams;
@@ -14,7 +15,7 @@ export async function GET(request) {
     const value = query.get(name);
     if (value === null) continue;
     if (value.length > 150 || (["page", "pageSize"].includes(name) && !/^[1-9]\d{0,2}$/.test(value))) {
-      return Response.json({ message: "Invalid therapist filter." }, { status: 400 });
+      return Response.json({ message: "Invalid therapist filter." }, { status: 400, headers: noStore });
     }
     upstream.searchParams.set(name, value);
   }
@@ -22,9 +23,9 @@ export async function GET(request) {
   try {
     const body = await getTherapists(upstream);
     return new Response(body, {
-      headers: { "Content-Type": "application/json; charset=utf-8" },
+      headers: { ...noStore, "Content-Type": "application/json; charset=utf-8" },
     });
   } catch {
-    return Response.json({ message: "The therapist directory is temporarily unavailable." }, { status: 502 });
+    return Response.json({ message: "The therapist directory is temporarily unavailable." }, { status: 502, headers: noStore });
   }
 }
