@@ -14,6 +14,7 @@ import { fixGeneratedSearchRatings } from "./search-rating-fix.mjs";
 import { articleBlocks } from "./article-blocks.mjs";
 import { newsContent } from "./news-content.mjs";
 import { convertHomeHero } from "./home-hero.mjs";
+import { deduplicateHomeMoodGifs } from "./home-mood-gif.mjs";
 import { directoryContent } from "./directory-content.mjs";
 import { legalContent } from "./legal-content.mjs";
 import { homeWorks } from "./home-works.mjs";
@@ -315,6 +316,7 @@ for (const { name, route, node } of contents) {
   let source = `// ${route}\n${imports}export default function ${name}(${listing ? '{ mobile }' : ''}) {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (homeBusinessSection) source = convertBusinessLinks(source,locale,homeBusinessSection.copy.links);
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
+  source = deduplicateHomeMoodGifs(source, name);
   await writeFile(`components/content/${name}.jsx`, arabicBlogListing(fixArabicHomeProfileLinks(directoryContent(source, name), name), name));
 }
 await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n");

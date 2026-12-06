@@ -1,3 +1,4 @@
+import { restoreHomeMoodGifs } from "../source/home-mood-gif.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -185,7 +186,8 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
   const restoredCards = await restoreHomeTherapists(await restoreSectionCopy(await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale),locale),locale);
-  const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
+  const undeduplicated = restoreHomeMoodGifs(restoredCards, file.slice(0, -4));
+  const baseline = locale === 'ar' ? undeduplicated.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : undeduplicated;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);
   assert.equal(convertHomeArticleOrder(withoutOrder,locale),output);

@@ -1926,13 +1926,13 @@ export default function ContentP1910({ mobile }) {
                               {" "}
                               <div className={"elementor-element elementor-element-db1b16a elementor-widget elementor-widget-image"} data-id={"db1b16a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image.default"}>
                                 {" "}
-                                <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-1.gif")} className={"attachment-large size-large wp-image-541"} alt={"icon gif"} />
+                                <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1.gif")} className={"attachment-large size-large wp-image-541"} alt={"icon gif"} />
                                 {" "}
                               </div>
                               {" "}
                               <div className={"elementor-element elementor-element-1940f9d elementor-widget elementor-widget-image"} data-id={"1940f9d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image.default"}>
                                 {" "}
-                                <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-2.gif")} className={"attachment-large size-large wp-image-542"} alt={"icon gif"} />
+                                <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1.gif")} className={"attachment-large size-large wp-image-542"} alt={"icon gif"} />
                                 {" "}
                               </div>
                               {" "}
@@ -2449,13 +2449,13 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"elementor-element elementor-element-fe595b2 elementor-widget elementor-widget-image"} data-id={"fe595b2"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image.default"}>
                                   {" "}
-                                  <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-1.gif")} className={"attachment-large size-large wp-image-541"} alt={"icon gif"} />
+                                  <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1.gif")} className={"attachment-large size-large wp-image-541"} alt={"icon gif"} />
                                   {" "}
                                 </div>
                                 {" "}
                                 <div className={"elementor-element elementor-element-c0c390a elementor-widget elementor-widget-image"} data-id={"c0c390a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image.default"}>
                                   {" "}
-                                  <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-2.gif")} className={"attachment-large size-large wp-image-542"} alt={"icon gif"} />
+                                  <img loading={"lazy"} decoding={"async"} width={"256"} height={"256"} src={new String("/wp-content/uploads/2026/08/09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1.gif")} className={"attachment-large size-large wp-image-542"} alt={"icon gif"} />
                                   {" "}
                                 </div>
                                 {" "}
