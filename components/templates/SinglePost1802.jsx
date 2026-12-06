@@ -1,5 +1,6 @@
 import ArticleBlocks from "../core/ArticleBlocks.mjs";
 import ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";
+import ArticleBackLink from "../core/ArticleBackLink.jsx";
 import RecommendedCards from "../core/RecommendedCards.jsx";
 
 export default function SinglePost1802({ p }) {
@@ -16,29 +17,7 @@ export default function SinglePost1802({ p }) {
               {" "}
               <div className={"elementor-element elementor-element-985d141 e-con-full e-flex e-con e-child"} data-id={"985d141"} data-element_type={"container"} data-e-type={"container"}>
                 {" "}
-                <div className={"elementor-element elementor-element-0cfbc3d elementor-widget elementor-widget-button"} data-id={"0cfbc3d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
-                  {" "}
-                  <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"/articles/"}>
-                    {" "}
-                    <span className={"elementor-button-content-wrapper"}>
-                      {" "}
-                      <span className={"elementor-button-icon"}>
-                        {" "}
-                        <svg xmlns={"http://www.w3.org/2000/svg"} width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"}>
-                          <path d={"M6.75 15.75L3 12L6.75 8.25M3 12H21"} stroke={"#222222"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} />
-                        </svg>
-                        {" "}
-                      </span>
-                      {" "}
-                      <span className={"elementor-button-text"}>
-                        {"Back to Articles"}
-                      </span>
-                      {" "}
-                    </span>
-                    {" "}
-                  </a>
-                  {" "}
-                </div>
+                <ArticleBackLink locale={"en"} />
                 {" "}
                 <div className={"elementor-element elementor-element-8798af3 elementor-widget elementor-widget-button"} data-id={"8798af3"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
                   {" "}

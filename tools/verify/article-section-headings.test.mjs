@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { migrateArticleSectionHeadings, restoreArticleSectionHeadings } from '../source/article-section-headings.mjs';
+import { restoreArticleBackLink } from '../source/article-back-link.mjs';
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -33,7 +34,7 @@ test('shared article section headings preserve original output and template in b
   for (const [name, locale] of [['SinglePost1802', 'en'], ['SinglePost2384', 'ar']]) {
     const current = await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8');
     assert.equal(current.split(imported).length, 2);
-    const withoutImport = current.replace(imported, '');
+    const withoutImport = restoreArticleBackLink(current.replace('import ArticleBackLink from "../core/ArticleBackLink.jsx";\n', ''), name).replace(imported, '');
     const previous = restoreArticleSectionHeadings(withoutImport, name);
     assert.equal(createHash('sha256').update(previous).digest('hex'), digests[name]);
     assert.equal(migrateArticleSectionHeadings(previous, name), withoutImport);
