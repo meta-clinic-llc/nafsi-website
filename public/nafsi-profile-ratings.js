@@ -47,7 +47,7 @@
     if (!/^[0-9a-f]{24}$/.test(id || '')) return display(null);
     try {
       // Wait for each page before making the next request.
-      for (let page = 1; page <= 10; page++) {
+      for (let page = 1; page <= 25; page++) {
         // The server may queue for 15 s and then wait up to 8 s for upstream.
         const response = await fetch('/api/public/therapists?page=' + page + '&pageSize=20', { signal: AbortSignal.timeout(25000) });
         if (!response.ok) throw new Error('Directory unavailable');
