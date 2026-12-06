@@ -21,3 +21,16 @@ test("other routes retain their handling of query parameters", () => {
   assert.equal(resolve("/articles/", new URLSearchParams("id=unrelated")).status, 200);
   assert.equal(resolve("/not-a-real-page/", new URLSearchParams()).status, 404);
 });
+
+test("therapist directory redirects only the form without the trailing slash", () => {
+  assert.equal(resolve("/therapists", new URLSearchParams("page=2")).redirect, "/therapists/");
+  assert.equal(resolve("/therapists/", new URLSearchParams("page=2")).status, 200);
+});
+
+test("the two retired test pages return 410 and the site's not-found page", () => {
+  for (const path of ["/sample-page", "/sample-page/", "/meta-pixel-test", "/meta-pixel-test/"]) {
+    const found = resolve(path, new URLSearchParams("preview=1"));
+    assert.equal(found.status, 410, path);
+    assert.equal(found.key, routes["/__nafsi-missing__/"], path);
+  }
+});
