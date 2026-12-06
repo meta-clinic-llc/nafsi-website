@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+const observedRecommendations = JSON.parse(readFileSync(new URL("../../content/article-recommendation-observations.json", import.meta.url), "utf8")).pages;
+
 // Convert generated per-page recommended cards to a shared, ordered catalogue.
 // Conflicting snapshots are rejected instead of silently choosing one.
 export function normalizeRecommendations(pages) {
@@ -21,47 +24,19 @@ export function normalizeRecommendations(pages) {
     copy.data.recommendationIds = ids;
     normalized[key] = copy;
   }
-  // Observed in the current WordPress desktop response on 2026-12-05.
-  // This is a snapshot, not a claim about Elementor's tie-breaking rule.
-  const ascs = normalized['P3190.json'];
-  if (ascs) {
-    const ids = ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`);
-    for (const id of ids) {
-      if (!catalogue[id]) throw new Error(`Missing observed recommendation ${id}`);
+  // Time-stamped observations, not a live source or a stable ordering rule.
+  for (const [name, observation] of Object.entries(observedRecommendations)) {
+    const page = normalized[`${name}.json`];
+    if (!page) continue;
+    const prefix = page.template === 'SinglePost1802' ? 'Card1027:' : 'Card2362:';
+    for (const [device, ids] of [['desktop',observation.desktop],['mobile',observation.mobile]]) {
+      if (!Array.isArray(ids) || ids.length !== 6 || new Set(ids).size !== 6) throw new Error(`Invalid observed ${device} recommendations for ${name}`);
+      for (const id of ids) {
+        if (!id.startsWith(prefix) || !catalogue[id]) throw new Error(`Missing observed recommendation ${id}`);
+      }
     }
-    ascs.data.recommendationIds = ids;
-    // Separately observed WordPress mobile response on 2026-12-06. This is
-    // a fixed snapshot; the source may return a different order later.
-    const mobileIds = ['3190', '881', '883', '885', '873', '874'].map(id => `Card1027:${id}`);
-    for (const id of mobileIds) {
-      if (!catalogue[id]) throw new Error(`Missing observed mobile recommendation ${id}`);
-    }
-    ascs.data.mobileRecommendationIds = mobileIds;
-  }
-  // Orders reconstructed from the LCS positions in the WordPress responses
-  // observed 2026-12-06; fixed snapshots, not an ordering algorithm or CMS feed.
-  const habits = normalized['P879.json'];
-  if (habits) {
-    const desktop = ['3190', '874', '875', '876', '877', '878'].map(id => `Card1027:${id}`);
-    const mobile = ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`);
-    for (const id of [...desktop, ...mobile]) {
-      if (!catalogue[id]) throw new Error(`Missing observed habits recommendation ${id}`);
-    }
-    habits.data.recommendationIds = desktop;
-    habits.data.mobileRecommendationIds = mobile;
-  }
-  // Arabic ASCS HTML responses observed on 2026-12-06; the mobile response
-  // was an uncached MISS. These fixed snapshots do not establish the source's
-  // ordering algorithm or guarantee that later requests return the same cards.
-  const ascsArabic = normalized['P3195.json'];
-  if (ascsArabic) {
-    const desktop = ['3195', '2347', '2349', '2351', '2353', '2355'].map(id => `Card2362:${id}`);
-    const mobile = ['3195', '2349', '2351', '2353', '2355', '2357'].map(id => `Card2362:${id}`);
-    for (const id of [...desktop, ...mobile]) {
-      if (!catalogue[id]) throw new Error(`Missing observed Arabic recommendation ${id}`);
-    }
-    ascsArabic.data.recommendationIds = desktop;
-    ascsArabic.data.mobileRecommendationIds = mobile;
+    page.data.recommendationIds = [...observation.desktop];
+    page.data.mobileRecommendationIds = [...observation.mobile];
   }
   return { catalogue, pages: normalized };
 }

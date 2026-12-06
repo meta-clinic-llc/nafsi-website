@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { normalizeRecommendations, recommendationTemplate } from '../source/recommendations.mjs';
+const observations = JSON.parse(await readFile(new URL('../../content/article-recommendation-observations.json', import.meta.url))).pages;
 
 test('all 22 pages preserve their captured card content and expected order', async () => {
   const path = new URL('../../content/site/pages/', import.meta.url);
@@ -49,7 +50,7 @@ test('ASCS recommendations match the observed desktop order and local links', as
   const page = JSON.parse(await readFile(new URL('../../content/site/pages/P3190.json', import.meta.url)));
   const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
   const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
-  assert.deepEqual(page.data.recommendationIds, ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`));
+  assert.deepEqual(page.data.recommendationIds, observations.P3190.desktop);
   for (const id of page.data.recommendationIds) {
     const card = catalogue[id];
     assert.ok(card.postTitleText && card.imageSrcset, `Missing card content for ${id}`);
@@ -68,14 +69,14 @@ test('ASCS mobile recommendations match the observed snapshot and resolve locall
   const page = JSON.parse(await readFile(new URL('P3190.json', pagesDir)));
   const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
   const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
-  assert.deepEqual(page.data.mobileRecommendationIds, ['3190','881','883','885','873','874'].map(id => `Card1027:${id}`));
+  assert.deepEqual(page.data.mobileRecommendationIds, observations.P3190.mobile);
   for (const id of page.data.mobileRecommendationIds) {
     const card = catalogue[id];
     assert.ok(card && card.postTitleText && card.imageSrcset, `Missing card ${id}`);
     assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
   }
   for (const file of await readdir(pagesDir)) {
-    if (['P3190.json','P3195.json','P879.json'].includes(file) || !file.endsWith('.json')) continue;
+    if (observations[file.replace(/\.json$/, '')] || !file.endsWith('.json')) continue;
     const other = JSON.parse(await readFile(new URL(file,pagesDir)));
     assert.equal(other.data?.mobileRecommendationIds,undefined,`Unexpected mobile override in ${file}`);
   }
@@ -86,8 +87,8 @@ test('Arabic ASCS uses the observed desktop and uncached mobile recommendations 
   const page = JSON.parse(await readFile(new URL('../../content/site/pages/P3195.json', import.meta.url)));
   const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
   const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
-  assert.deepEqual(page.data.recommendationIds, ['3195','2347','2349','2351','2353','2355'].map(id => `Card2362:${id}`));
-  assert.deepEqual(page.data.mobileRecommendationIds, ['3195','2349','2351','2353','2355','2357'].map(id => `Card2362:${id}`));
+  assert.deepEqual(page.data.recommendationIds, observations.P3195.desktop);
+  assert.deepEqual(page.data.mobileRecommendationIds, observations.P3195.mobile);
   for (const id of [...page.data.recommendationIds,...page.data.mobileRecommendationIds]) {
     const card = catalogue[id];
     assert.ok(card && card.postTitleText && card.imageSrcset, `Missing card ${id}`);
@@ -97,7 +98,7 @@ test('Arabic ASCS uses the observed desktop and uncached mobile recommendations 
 
 test('Arabic ASCS override requires its observed cards', () => {
   const card={card:'Card2362',postClass:'elementor e-loop-item-3195 post-3195',buttonHref:'/x'};
-  assert.throws(() => normalizeRecommendations({'P3195.json':{template:'SinglePost2384',data:{cards:[card]}}}), /Missing observed Arabic recommendation/);
+  assert.throws(() => normalizeRecommendations({'P3195.json':{template:'SinglePost2384',data:{cards:[card]}}}), /Missing observed recommendation/);
 });
 
 
@@ -105,8 +106,8 @@ test('Daily habits article uses the separately observed desktop and mobile recom
   const page = JSON.parse(await readFile(new URL('../../content/site/pages/P879.json', import.meta.url)));
   const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
   const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
-  const desktop = ['3190','874','875','876','877','878'].map(id => `Card1027:${id}`);
-  const mobile = ['3190','876','877','878','879','881'].map(id => `Card1027:${id}`);
+  const desktop = observations.P879.desktop;
+  const mobile = observations.P879.mobile;
   assert.deepEqual(page.data.recommendationIds, desktop);
   assert.deepEqual(page.data.mobileRecommendationIds, mobile);
   for (const id of [...desktop, ...mobile]) {
@@ -134,5 +135,25 @@ test('Daily habits article uses the separately observed desktop and mobile recom
 
 test('Daily habits override fails if a captured recommendation is absent', () => {
   const card={card:'Card1027',postClass:'elementor e-loop-item-3190 post-3190',buttonHref:'/x'};
-  assert.throws(() => normalizeRecommendations({'P879.json':{template:'SinglePost1802',data:{cards:[card]}}}), /Missing observed habits recommendation/);
+  assert.throws(() => normalizeRecommendations({'P879.json':{template:'SinglePost1802',data:{cards:[card]}}}), /Missing observed recommendation/);
+});
+
+
+test('all saved observations regenerate with catalogue and local targets', async () => {
+  const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
+  const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
+  for (const [name, observation] of Object.entries(observations)) {
+    const page = JSON.parse(await readFile(new URL(`../../content/site/pages/${name}.json`, import.meta.url)));
+    assert.deepEqual(page.data.recommendationIds, observation.desktop);
+    assert.deepEqual(page.data.mobileRecommendationIds, observation.mobile);
+    const cards = [...new Set([...observation.desktop,...observation.mobile])].map(id => {
+      const card = catalogue[id];
+      assert.ok(card && card.postTitleText && card.imageSrcset, `Missing ${id}`);
+      assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
+      return card;
+    });
+    const output = normalizeRecommendations({[`${name}.json`]:{template:page.template,data:{cards}}}).pages[`${name}.json`];
+    assert.deepEqual(output.data.recommendationIds,observation.desktop);
+    assert.deepEqual(output.data.mobileRecommendationIds,observation.mobile);
+  }
 });
