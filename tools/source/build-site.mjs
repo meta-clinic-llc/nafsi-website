@@ -28,6 +28,7 @@ import { homeSectionCopy } from "./home-section-copy.mjs";
 import { homeTherapists } from "./home-therapists.mjs";
 import { migrateNewsCards } from "./news-card-logo.mjs";
 import { arabicBlogListing } from "./arabic-blog-listing.mjs";
+import { migrateArticleListingIntro } from "./article-listing-intro.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
@@ -317,7 +318,8 @@ for (const { name, route, node } of contents) {
   if (homeBusinessSection) source = convertBusinessLinks(source,locale,homeBusinessSection.copy.links);
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
   source = deduplicateHomeMoodGifs(source, name);
-  await writeFile(`components/content/${name}.jsx`, arabicBlogListing(fixArabicHomeProfileLinks(directoryContent(source, name), name), name));
+  source = arabicBlogListing(fixArabicHomeProfileLinks(directoryContent(source, name), name), name);
+  await writeFile(`components/content/${name}.jsx`, migrateArticleListingIntro(source, name));
 }
 await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n");
 await writeFile("content/site/home-works.json", JSON.stringify(works, null, 2) + "\n");

@@ -1,3 +1,4 @@
+import ArticleListingIntro from "../core/ArticleListingIntro.jsx";
 // /articles/
 import HomeArticleCard from "../core/HomeArticleCard.mjs";
 import listingArticleCards from "../../content/articles-live-en.json";
@@ -27,22 +28,7 @@ export default function ContentP1813({ mobile }) {
                     {" "}
                     <div className={"e-con-inner"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-41976f4 elementor-widget elementor-widget-heading"} data-id={"41976f4"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"Explore Our Latest Insights"}
-                        </h2>
-                        {" "}
-                      </div>
-                      {" "}
-                      <div className={"elementor-element elementor-element-77f1673 elementor-widget elementor-widget-text-editor"} data-id={"77f1673"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                        {" "}
-                        <p>
-                          {"At Nafsi Health, we share real recovery stories and evidence-based mental health care approaches to support your wellness journey."}
-                        </p>
-                        {" "}
-                      </div>
-                      {" "}
+                      <ArticleListingIntro locale={"en"} />
                       <div className={"elementor-element elementor-element-78cca24 elementor-grid-3 elementor-grid-tablet-2 elementor-grid-mobile-1 elementor-widget elementor-widget-loop-grid"} data-id={"78cca24"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"template_id\":\"1027\",\"row_gap\":{\"unit\":\"px\",\"size\":20,\"sizes\":[]},\"_skin\":\"post\",\"columns\":\"3\",\"columns_tablet\":\"2\",\"columns_mobile\":\"1\",\"edit_handle_selector\":\"[data-elementor-type=\\\"loop-item\\\"]\",\"row_gap_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"row_gap_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}"} data-widget_type={"loop-grid.post"}>
                         {" "}
                         <div className={"elementor-widget-container"}>

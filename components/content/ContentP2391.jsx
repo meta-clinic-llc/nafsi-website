@@ -1,3 +1,4 @@
+import ArticleListingIntro from "../core/ArticleListingIntro.jsx";
 import ArabicBlogCards from "../core/ArabicBlogCards.jsx";
 // /ar/المدونات/
 export default function ContentP2391() {
@@ -25,28 +26,7 @@ export default function ContentP2391() {
                     {" "}
                     <div className={"e-con-inner"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-41976f4 elementor-widget elementor-widget-heading"} data-id={"41976f4"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"استكشف أحدث رؤانا"}
-                        </h2>
-                        {" "}
-                      </div>
-                      {" "}
-                      <div className={"elementor-element elementor-element-77f1673 elementor-widget elementor-widget-text-editor"} data-id={"77f1673"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                        {" "}
-                        <div className={"elementor-element elementor-element-2a92094 e-con-full e-flex e-con e-child"} data-id={"2a92094"} data-element_type={"container"} data-e-type={"container"}>
-                          <div className={"elementor-element elementor-element-fa43d66 elementor-widget-tablet__width-initial elementor-widget__width-inherit elementor-widget elementor-widget-text-editor animated fadeInUp blur"} data-id={"fa43d66"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"_animation_delay\":90,\"_animation\":\"fadeInUp blur\"}"} data-widget_type={"text-editor.default"}>
-                            <div className={"elementor-widget-container"}>
-                              <p>
-                                {"في نفسي هيلث، نشارك قصص التعافي الحقيقية ومنهجيات الرعاية الصحية العقلية القائمة على الأدلة لدعم رحلة التعافي الخاصة بك."}
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                        {" "}
-                      </div>
-                      {" "}
+                      <ArticleListingIntro locale={"ar"} />
                       <div className={"elementor-element elementor-element-78cca24 elementor-grid-3 elementor-grid-tablet-2 elementor-grid-mobile-1 elementor-widget elementor-widget-loop-grid"} data-id={"78cca24"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"template_id\":\"2362\",\"row_gap\":{\"unit\":\"px\",\"size\":20,\"sizes\":[]},\"_skin\":\"post\",\"columns\":\"3\",\"columns_tablet\":\"2\",\"columns_mobile\":\"1\",\"edit_handle_selector\":\"[data-elementor-type=\\\"loop-item\\\"]\",\"row_gap_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"row_gap_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}"} data-widget_type={"loop-grid.post"}>
                         {" "}
                         <div className={"elementor-widget-container"}>
