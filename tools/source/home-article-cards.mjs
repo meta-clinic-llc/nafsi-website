@@ -13,11 +13,11 @@ function signature(n) {
 function find(node, pred) { let hits=[]; const scan=n=>{if(pred(n))hits.push(n); for(const c of n.childNodes||[])scan(c)};scan(node); return hits; }
 function only(items,desc){if(items.length!==1)throw Error(`Unexpected ${desc} count: ${items.length}`);return items[0];}
 function content(node){let children=node.childNodes||[]; if(children.length!==1||children[0].nodeName!=='#text')throw Error('Unexpected text markup');return children[0].value;}
-export function homeArticleCards(root,locale){
+export function homeArticleCards(root,locale,expected=6){
  const id=locale==='en'?'1027':locale==='ar'?'2362':null;
  if(!id)throw Error('Unsupported article card locale');
  const nodes=find(root,n=>attr(n,'data-elementor-type')==='loop-item'&&attr(n,'data-elementor-id')===id);
- if(nodes.length!==6)throw Error(`Unexpected ${locale} homepage card count`);
+ if(nodes.length!==expected)throw Error(`Unexpected ${locale} article card count`);
  const copy=nodes.map((node,index)=>{
   const picture=only(find(node,n=>n.tagName==='picture'),'picture');
   const sources=find(picture,n=>n.tagName==='source'); if(sources.length!==2)throw Error('Unexpected sources count');

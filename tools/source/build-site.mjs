@@ -285,10 +285,11 @@ for (const { name, route, node } of contents) {
   const homeQuestions = locale && homeFaq(node, locale);
   if (homeQuestions) faq[locale] = homeQuestions.copy;
   const homeArticles = locale && homeArticleCards(node, locale);
+  const listing = name === 'ContentP1813' && homeArticleCards(node, 'en', 9);
   if (homeArticles) articles[locale] = homeArticles.copy;
-  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport homeArticleCardsContent from "../../content/site/home-article-cards.json";\nimport HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : "";
-  const hook = migrated?.hook ?? (home && ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context)));
-  let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
+  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport homeArticleCardsContent from "../../content/site/home-article-cards.json";\nimport HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : listing ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport listingArticleCards from "../../content/articles-live-en.json";\n\n' : "";
+  const hook = migrated?.hook ?? (home ? ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context)) : listing ? ((node, context) => listing.hook(node, context)?.replace('homeArticleCardsContent["en"]','listingArticleCards[mobile ? "mobile" : "desktop"]')) : undefined);
+  let source = `// ${route}\n${imports}export default function ${name}(${listing ? '{ mobile }' : ''}) {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
   await writeFile(`components/content/${name}.jsx`, arabicBlogListing(fixArabicHomeProfileLinks(directoryContent(source, name), name), name));
 }
