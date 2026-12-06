@@ -353,6 +353,7 @@ await writeFile("content/site/menus.json", JSON.stringify(menus, null, 2));
 await writeFile("content/site/routes.json", JSON.stringify(routes, null, 2));
 await import("./apply-recommendations.mjs");
 await import("./apply-arabic-archive-order.mjs");
+await import("./apply-arabic-blog-second-page.mjs");
 await import("./apply-uncategorized-en-order.mjs");
 await import("./apply-footer-copy.mjs");
 await import("./apply-home-headline.mjs");
