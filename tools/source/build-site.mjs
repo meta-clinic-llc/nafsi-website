@@ -36,6 +36,7 @@ import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
 import { migrateNewsShareAnchor } from "./news-share-anchor.mjs";
+import { migrateNativeArticleBody } from "./native-article-body.mjs";
 import { migrateNewsSpotlight } from "./news-spotlight.mjs";
 import { migrateArticleSectionHeadings } from "./article-section-headings.mjs";
 import { migrateArticleBackLink } from "./article-back-link.mjs";
@@ -354,8 +355,8 @@ for (const t of templates) {
   const hasArticleBlocks = ["SinglePost1802", "SinglePost2384"].includes(t.name);
   const hasNewsContent = ["SinglePost3164", "SinglePost3172"].includes(t.name);
   const jsx = migrateArticleBackLink(migrateArticleSectionHeadings(migrateNewsSpotlight(migrateEnglishProfileHeroTemplate(t.name, migrateProfileBodyTemplate(t.name, migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx))))), t.name), t.name), t.name);
-  const withNewsShare = migrateNewsShareAnchor(jsx, t.name);
-  const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\nimport ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";\nimport ArticleBackLink from "../core/ArticleBackLink.jsx";\n' : "";
+  const withNewsShare = migrateNativeArticleBody(migrateNewsShareAnchor(jsx, t.name), t.name);
+  const articleImport = t.name === "SinglePost1802" ? 'import NativeArticleBody from "../core/NativeArticleBody.jsx";\nimport ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";\n' : hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\nimport ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";\nimport ArticleBackLink from "../core/ArticleBackLink.jsx";\n' : "";
   const heroImport = t.name === "WpPage1437" ? 'import TherapistHero from "../therapists/TherapistHero.mjs";\n' : "";
   const biographyImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistBiography from "../therapists/TherapistBiography.mjs";\n' : "";
   const portraitImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistPortrait from "../therapists/TherapistPortrait.mjs";\n' : "";
