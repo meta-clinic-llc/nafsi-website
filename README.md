@@ -1,10 +1,10 @@
-# Nafsi Health على Next.js
+# Nafsi Health — Next.js preview
 
-نسخة محلية من واجهة Nafsi Health العامة باللغتين. يدير Next.js المسارات وتقديم الصفحات والملفات، ويستخدم المشروع قوالب الواجهة وملفات التصميم والحركة الأصلية للحفاظ على شكل الموقع. تُقدّم الصفحات من الملفات الموجودة في المشروع.
+This repository serves the Nafsi Health preview using Next.js and React. It is a migration in progress: many components and assets are generated from saved WordPress/Elementor pages, alongside portions already extracted into structured content and React components. It is not yet a complete native rebuild or a live CMS.
 
-## التشغيل المحلي
+## Run locally
 
-استخدم Node.js 24 من داخل مجلد المشروع.
+Use Node.js 24, then run:
 
 ```sh
 npm ci
@@ -12,27 +12,27 @@ npm run build
 npm start
 ```
 
-افتح [المعاينة المحلية](http://127.0.0.1:3107/). للتعديل مع التحديث الفوري استخدم `npm run dev`.
+The local site runs at `http://127.0.0.1:3107/`. For development, use `npm run dev`. Source-fetch commands contact WordPress and must respect the requirement of no more than one request in flight.
 
-## المحتوى والوظائف
+## Preview limitations
 
-- يحتفظ `content/routes.json` بجرد 108 روابط من النسخة الأصلية. يعرض Next.js ملفات 25 معالجاً باللغتين على مسارات ثابتة، ويحوّل روابط المعالجين القديمة حسب المعرّف.
-- يحتوي `public/` على الصور والفيديوهات والخطوط والأيقونات والأنماط وأجزاء JavaScript الأصلية. جرى التحقق من 262 نسخة أصلية أو مقاس بديل في فهرس الوسائط العام المكوّن من 115 سجلاً.
-- تجري عمليات البحث وتصفية المعالجين عبر مسار Next.js يقرأ دليل Nafsi العام. روابط تنزيل التطبيق وموقع الأعمال تفتح وجهاتها الأصلية.
-- يستقبل Next.js اشتراكات المعاينة ويخزنها محلياً في `.migration/newsletter.sqlite`. مشتركو الإنتاج وإشعارات البريد يديرها نظام WordPress الحالي. تتوقف شيفرة Analytics وMeta Pixel في المعاينة.
-- أربعة روابط أيقونات في فلتر المعالجين العربي كانت ترجع 404 على الموقع العام. تستخدم النسخة أيقونات الفلتر الإنكليزي الأصلية للخيارات المقابلة.
-- النسخة مضبوطة للمعاينة المحلية ومنع الفهرسة عبر `robots.txt` و`X-Robots-Tag`. صفحة الإدارة ومحرر Elementor باقوا ضمن WordPress.
+- Content is primarily a snapshot. Updating WordPress does not automatically update this project, and therapist detail snapshots need verification against the approved data source.
+- Preview newsletter submissions are stored in SQLite. An email delivery or mailing-list provider is not connected or verified by this repository.
+- The separate local CMS prototype is not connected to audit for publishing and is not ready for production use.
+- Audit is intentionally blocked from indexing. `robots.txt` and page-level `noindex` also need an explicit, tested production configuration before a future launch; changing nginx alone would not make the site indexable.
+- The preview sitemap index still references the WordPress sitemap domain. The preview's `page-sitemap.xml` contains known profile URLs, but is a static snapshot, not an automatically synchronized sitemap.
+- Crisis information requires clinical verification: the QA notes flag the current WordPress text and number, while the later requested preview copy matches WordPress. Do not infer that these claims have been independently verified.
+- Visual and functional parity across all routes and devices has not been established. See `AUDIT-BASELINE.md` and verification artifacts for context; historical captures are not proof of the current deployment.
 
-## تحديث معاينة audit
+## Checks
 
-تشتغل المعاينة على [audit.nafsihealth.com](https://audit.nafsihealth.com/). تستخدم صفحات المعالجين الجديدة بيانات العرض العامة المحفوظة في `content/therapists.json`. يحتفظ كل معالج بمعرّف الرابط واسم المسار حتى لو تغيّر اسمه المعروض. ربط السير الذاتية والتعليم والخبرة التفصيلية يعتمد على الـAPI المعتمد. أُزيلت تعليمات الأزمات القديمة من تذييل المعاينة بانتظار النص المعتمد.
+There is no `npm run verify` script in this checkout. Available checks include:
 
-تُفتح المعاينة عبر HTTPS مباشرة. تحجب توجيهات `noindex` المعاينة عن الفهرسة. تحمل الرئيسية الجديدة الصور الثابتة عند الحاجة وتعرض نص الصفحتين من الخادم. جواب خدمات الأطفال بانتظار نص موحّد لوجود تعارض في النسختين المؤرشفتين.
+```sh
+node --test tests/newsletter-flow.test.mjs
+node --test lib/profile-metadata.test.mjs lib/profile-arabic-years.test.mjs
+```
 
-للتحقق من صفحات المعالجين والتحويلات وملف Sitemap على المعاينة استخدم `scripts/check-audit-profiles.mjs` مع `NAFSI_PREVIEW_URL` مضبوطاً على عنوان المعاينة.
+The project also contains browser and visual comparison tools under `tests/` and `tools/visual/`. Run public-site comparisons sequentially and respect the constraint of at most one request in flight. Never use real newsletter subscriptions as test data.
 
-يقيس `node scripts/measure-audit-home.mjs native-home-audit-after --budget` وزن الرئيسية العربية والإنكليزية من المعاينة، ويختبر وجود عنوان H1 واحد واستقرار العرض على الموبايل. تُحفظ تقارير Lighthouse للمحاكاة المحلية في `verification/`.
-
-## التحقق
-
-شغّل `npm run verify` والنسخة المحلية تعمل لاختبار تفاعلات المعاينة في Chrome. تُحفظ النتيجة في `verification/workflows.json`. اختبار المقارنة القديم يحتاج الخيار الصريح `--compare-wordpress`، ويُسلسل طلبات القراءة إلى WordPress بحيث يعمل طلب واحد كل مرة.
+The live WordPress site, its database, Novomed, shared services, and DNS must remain unchanged when working on audit. Inspect the active audit release and back up its state before any preview deployment.
