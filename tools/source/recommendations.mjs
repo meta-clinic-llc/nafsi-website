@@ -21,6 +21,16 @@ export function normalizeRecommendations(pages) {
     copy.data.recommendationIds = ids;
     normalized[key] = copy;
   }
+  // Observed in the current WordPress desktop response on 2026-12-05.
+  // This is a snapshot, not a claim about Elementor's tie-breaking rule.
+  const ascs = normalized['P3190.json'];
+  if (ascs) {
+    const ids = ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`);
+    for (const id of ids) {
+      if (!catalogue[id]) throw new Error(`Missing observed recommendation ${id}`);
+    }
+    ascs.data.recommendationIds = ids;
+  }
   return { catalogue, pages: normalized };
 }
 

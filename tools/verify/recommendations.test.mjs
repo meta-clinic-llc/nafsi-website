@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { normalizeRecommendations, recommendationTemplate } from '../source/recommendations.mjs';
 
-test('all 22 pages preserve each original card and its order', async () => {
+test('all 22 pages preserve their captured card content and expected order', async () => {
   const path = new URL('../../content/site/pages/', import.meta.url);
   const hashes = JSON.parse(await readFile(new URL('./recommendations-digests.json', import.meta.url)));
   const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
@@ -42,4 +42,22 @@ test('template transform is precise and fails closed', () => {
   assert.equal(output,'import RecommendedCards from "../core/RecommendedCards.jsx";\n<RecommendedCards ids={p.recommendationIds} />\nother');
   assert.throws(() => recommendationTemplate(input.replace('import { Fragment } from "react";\n','')), /imports/);
   assert.throws(() => recommendationTemplate(input+'\n'+input), /template/);
+});
+
+
+test('ASCS recommendations match the observed desktop order and local links', async () => {
+  const page = JSON.parse(await readFile(new URL('../../content/site/pages/P3190.json', import.meta.url)));
+  const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
+  const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
+  assert.deepEqual(page.data.recommendationIds, ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`));
+  for (const id of page.data.recommendationIds) {
+    const card = catalogue[id];
+    assert.ok(card.postTitleText && card.imageSrcset, `Missing card content for ${id}`);
+    assert.ok(card.buttonHref.startsWith('/') && routes[card.buttonHref], `Missing local target for ${id}`);
+  }
+});
+
+test('ASCS override requires every observed card to exist', () => {
+  const card = {card:'Card1027',postClass:'elementor e-loop-item-3190 post-3190',buttonHref:'/x'};
+  assert.throws(() => normalizeRecommendations({'P3190.json': {template:'SinglePost1802',data:{cards:[card]}}}), /Missing observed recommendation/);
 });
