@@ -38,6 +38,18 @@ export function normalizeRecommendations(pages) {
     }
     ascs.data.mobileRecommendationIds = mobileIds;
   }
+  // Orders reconstructed from the LCS positions in the WordPress responses
+  // observed 2026-12-06; fixed snapshots, not an ordering algorithm or CMS feed.
+  const habits = normalized['P879.json'];
+  if (habits) {
+    const desktop = ['3190', '874', '875', '876', '877', '878'].map(id => `Card1027:${id}`);
+    const mobile = ['3190', '876', '877', '878', '879', '881'].map(id => `Card1027:${id}`);
+    for (const id of [...desktop, ...mobile]) {
+      if (!catalogue[id]) throw new Error(`Missing observed habits recommendation ${id}`);
+    }
+    habits.data.recommendationIds = desktop;
+    habits.data.mobileRecommendationIds = mobile;
+  }
   // Arabic ASCS HTML responses observed on 2026-12-06; the mobile response
   // was an uncached MISS. These fixed snapshots do not establish the source's
   // ordering algorithm or guarantee that later requests return the same cards.

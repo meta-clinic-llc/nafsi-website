@@ -75,7 +75,7 @@ test('ASCS mobile recommendations match the observed snapshot and resolve locall
     assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
   }
   for (const file of await readdir(pagesDir)) {
-    if (['P3190.json','P3195.json'].includes(file) || !file.endsWith('.json')) continue;
+    if (['P3190.json','P3195.json','P879.json'].includes(file) || !file.endsWith('.json')) continue;
     const other = JSON.parse(await readFile(new URL(file,pagesDir)));
     assert.equal(other.data?.mobileRecommendationIds,undefined,`Unexpected mobile override in ${file}`);
   }
@@ -98,4 +98,41 @@ test('Arabic ASCS uses the observed desktop and uncached mobile recommendations 
 test('Arabic ASCS override requires its observed cards', () => {
   const card={card:'Card2362',postClass:'elementor e-loop-item-3195 post-3195',buttonHref:'/x'};
   assert.throws(() => normalizeRecommendations({'P3195.json':{template:'SinglePost2384',data:{cards:[card]}}}), /Missing observed Arabic recommendation/);
+});
+
+
+test('Daily habits article uses the separately observed desktop and mobile recommendation order', async () => {
+  const page = JSON.parse(await readFile(new URL('../../content/site/pages/P879.json', import.meta.url)));
+  const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
+  const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
+  const desktop = ['3190','874','875','876','877','878'].map(id => `Card1027:${id}`);
+  const mobile = ['3190','876','877','878','879','881'].map(id => `Card1027:${id}`);
+  assert.deepEqual(page.data.recommendationIds, desktop);
+  assert.deepEqual(page.data.mobileRecommendationIds, mobile);
+  for (const id of [...desktop, ...mobile]) {
+    const card = catalogue[id];
+    assert.ok(card && card.postTitleText && card.imageSrcset, `Missing card ${id}`);
+    assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
+  }
+  // Visible card fields from the two 2026-12-06 HTML responses. Image URLs
+  // were not included in that observation and are not verified by this test.
+  const observed = {
+    '877': ['The Art of Saying “No” – Protect Your Mental Health', 'The Art of Saying "No" - Protect Your Mental Health', '/the-art-of-saying-no-protect-your-mental-health/'],
+    '878': ['Nafsi & Desert Barbell Announce Wellness Partnership', 'Nafsi & Desert Barbell Announce Wellness Partnership', '/nafsi-desert-barbell-announce-wellness-partnership/'],
+    '879': ['10 Daily Habits to Improve Your Mental Health', '10 Daily Habits to Improve Your Mental Health', '/10-daily-habits-to-improve-your-mental-health/'],
+    '881': ['How to Choose the Right Therapist in Dubai / UAE?', 'How to Choose the Right Therapist in Dubai / UAE?', '/how-to-choose-the-right-therapist-in-dubai-uae/'],
+  };
+  for (const [id, [title, alt, href]] of Object.entries(observed)) {
+    const card = catalogue[`Card1027:${id}`];
+    assert.deepEqual([card.postTitleText,card.imageAlt,card.buttonHref], [title,alt,href]);
+  }
+  const all = [...new Set([...desktop, ...mobile])].map(id => catalogue[id]);
+  const normalized = normalizeRecommendations({'P879.json': {template:'SinglePost1802',data:{cards:all}}});
+  assert.deepEqual(normalized.pages['P879.json'].data.recommendationIds, desktop);
+  assert.deepEqual(normalized.pages['P879.json'].data.mobileRecommendationIds, mobile);
+});
+
+test('Daily habits override fails if a captured recommendation is absent', () => {
+  const card={card:'Card1027',postClass:'elementor e-loop-item-3190 post-3190',buttonHref:'/x'};
+  assert.throws(() => normalizeRecommendations({'P879.json':{template:'SinglePost1802',data:{cards:[card]}}}), /Missing observed habits recommendation/);
 });
