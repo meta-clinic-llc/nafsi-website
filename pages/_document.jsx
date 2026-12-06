@@ -4,6 +4,7 @@ import { deviceBodyClass } from "../lib/device.mjs";
 import { reactProps } from "../lib/html-attrs.mjs";
 import { articleBackHitTargetCss } from "../lib/article-back-fix.mjs";
 import { mobileHeaderHitTargetCss } from "../lib/mobile-header-fix.mjs";
+import { arabicMobileHeaderHitTargetCss } from "../lib/arabic-mobile-header-fix.mjs";
 
 export default function Document({ __NEXT_DATA__ }) {
   const { page, mobile } = __NEXT_DATA__.props.pageProps ?? {};
@@ -16,6 +17,7 @@ export default function Document({ __NEXT_DATA__ }) {
       <Head>
         <HeadTags items={page.head} />
         <style>{mobileHeaderHitTargetCss}</style>
+        {page.locale === "ar" && <style data-nafsi-arabic-header-fix="">{arabicMobileHeaderHitTargetCss}</style>}
         {articleBackHitTargetCss(page.template) && <style>{articleBackHitTargetCss(page.template)}</style>}
         {["3190", "3195"].includes(page.facts?.postId) && <style>{`.elementor-element-d904a1d { width: 100%; aspect-ratio: 1024 / 768; }`}</style>}
         {profile && <style>{`[data-id="64c7b47"]:not([data-nafsi-rating]), [data-id="5a32b51"]:not([data-nafsi-rating]), [data-id="6e63b01"]:not([data-nafsi-rating]), [data-id="0e7f002"]:not([data-nafsi-rating]) { display: none !important; }`}</style>}
