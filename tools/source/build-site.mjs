@@ -34,6 +34,7 @@ import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
 import { migrateArticleTemplate } from "./article-template.mjs";
 import { migrateNewsSpotlight } from "./news-spotlight.mjs";
+import { migrateArticleSectionHeadings } from "./article-section-headings.mjs";
 import { migrateProfileBodyData, migrateProfileBodyTemplate } from "./profile-body.mjs";
 import { migrateEnglishProfileHeroData, migrateEnglishProfileHeroTemplate } from "./profile-english-hero.mjs";
 import { migratePortraitData, migratePortraitTemplate } from "./profile-portrait.mjs";
@@ -343,8 +344,8 @@ await writeFile("components/templates/cards/index.js", [...cards.values()].map(c
 for (const t of templates) {
   const hasArticleBlocks = ["SinglePost1802", "SinglePost2384"].includes(t.name);
   const hasNewsContent = ["SinglePost3164", "SinglePost3172"].includes(t.name);
-  const jsx = migrateNewsSpotlight(migrateEnglishProfileHeroTemplate(t.name, migrateProfileBodyTemplate(t.name, migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx))))), t.name);
-  const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\n' : "";
+  const jsx = migrateArticleSectionHeadings(migrateNewsSpotlight(migrateEnglishProfileHeroTemplate(t.name, migrateProfileBodyTemplate(t.name, migrateArabicProfileHeadingTemplate(t.name, migratePortraitTemplate(t.name, migrateArticleTemplate(t.name, t.jsx))))), t.name), t.name);
+  const articleImport = hasArticleBlocks ? 'import ArticleBlocks from "../core/ArticleBlocks.mjs";\nimport ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";\n' : "";
   const heroImport = t.name === "WpPage1437" ? 'import TherapistHero from "../therapists/TherapistHero.mjs";\n' : "";
   const biographyImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistBiography from "../therapists/TherapistBiography.mjs";\n' : "";
   const portraitImport = ["WpPage1437", "WpPage2449"].includes(t.name) ? 'import TherapistPortrait from "../therapists/TherapistPortrait.mjs";\n' : "";

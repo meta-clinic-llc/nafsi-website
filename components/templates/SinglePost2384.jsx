@@ -1,4 +1,5 @@
 import ArticleBlocks from "../core/ArticleBlocks.mjs";
+import ArticleSectionHeading from "../core/ArticleSectionHeading.jsx";
 import RecommendedCards from "../core/RecommendedCards.jsx";
 
 export default function SinglePost2384({ p }) {
@@ -137,13 +138,7 @@ export default function SinglePost2384({ p }) {
                   {" "}
                 </div>
                 {" "}
-                <div className={"elementor-element elementor-element-015db65 elementor-widget elementor-widget-heading"} data-id={"015db65"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                  {" "}
-                  <h2 className={"elementor-heading-title elementor-size-default"}>
-                    {"مُستَحسَن"}
-                  </h2>
-                  {" "}
-                </div>
+                <ArticleSectionHeading locale={"ar"} field={"recommended"} />
                 {" "}
                 <div className={"elementor-element elementor-element-ccc9e01 elementor-widget__width-initial elementor-widget elementor-widget-loop-carousel"} data-id={"ccc9e01"} data-element_type={"widget"} data-e-type={"widget"} data-settings={"{\"template_id\":\"2362\",\"image_spacing_custom\":{\"unit\":\"px\",\"size\":32,\"sizes\":[]},\"_skin\":\"post\",\"slides_to_show\":\"3\",\"slides_to_show_tablet\":\"2\",\"slides_to_show_mobile\":\"1\",\"slides_to_scroll\":\"1\",\"edit_handle_selector\":\".elementor-loop-container\",\"autoplay\":\"yes\",\"autoplay_speed\":5000,\"pause_on_hover\":\"yes\",\"pause_on_interaction\":\"yes\",\"infinite\":\"yes\",\"speed\":500,\"offset_sides\":\"none\",\"image_spacing_custom_tablet\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]},\"image_spacing_custom_mobile\":{\"unit\":\"px\",\"size\":\"\",\"sizes\":[]}}"} data-widget_type={"loop-carousel.post"}>
                   {" "}
@@ -162,13 +157,7 @@ export default function SinglePost2384({ p }) {
                 {" "}
                 <a className={"elementor-element elementor-element-04c8620 e-con-full buttons e-flex e-con e-child"} data-id={"04c8620"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/ar/%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A7%D8%AA/"}>
                   {" "}
-                  <div className={"elementor-element elementor-element-eff5b05 headi elementor-widget elementor-widget-heading"} data-id={"eff5b05"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                    {" "}
-                    <h2 className={"elementor-heading-title elementor-size-default"}>
-                      {"المزيد من المقالات"}
-                    </h2>
-                    {" "}
-                  </div>
+                  <ArticleSectionHeading locale={"ar"} field={"more"} />
                   {" "}
                   <div className={"elementor-element elementor-element-e5989f2 e-con-full box-svg e-flex e-con e-child"} data-id={"e5989f2"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"}>
                     {" "}

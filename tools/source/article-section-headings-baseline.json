@@ -1,0 +1,10 @@
+{
+  "en": {
+    "recommended": "                <div className={\"elementor-element elementor-element-015db65 elementor-widget elementor-widget-heading\"} data-id={\"015db65\"} data-element_type={\"widget\"} data-e-type={\"widget\"} data-widget_type={\"heading.default\"}>\n                  {\" \"}\n                  <h2 className={\"elementor-heading-title elementor-size-default\"}>\n                    {\"Recommended\"}\n                  </h2>\n                  {\" \"}\n                </div>",
+    "more": "                  <div className={\"elementor-element elementor-element-eff5b05 headi elementor-widget elementor-widget-heading\"} data-id={\"eff5b05\"} data-element_type={\"widget\"} data-e-type={\"widget\"} data-widget_type={\"heading.default\"}>\n                    {\" \"}\n                    <h2 className={\"elementor-heading-title elementor-size-default\"}>\n                      {\"See More Articles\"}\n                    </h2>\n                    {\" \"}\n                  </div>"
+  },
+  "ar": {
+    "recommended": "                <div className={\"elementor-element elementor-element-015db65 elementor-widget elementor-widget-heading\"} data-id={\"015db65\"} data-element_type={\"widget\"} data-e-type={\"widget\"} data-widget_type={\"heading.default\"}>\n                  {\" \"}\n                  <h2 className={\"elementor-heading-title elementor-size-default\"}>\n                    {\"مُستَحسَن\"}\n                  </h2>\n                  {\" \"}\n                </div>",
+    "more": "                  <div className={\"elementor-element elementor-element-eff5b05 headi elementor-widget elementor-widget-heading\"} data-id={\"eff5b05\"} data-element_type={\"widget\"} data-e-type={\"widget\"} data-widget_type={\"heading.default\"}>\n                    {\" \"}\n                    <h2 className={\"elementor-heading-title elementor-size-default\"}>\n                      {\"المزيد من المقالات\"}\n                    </h2>\n                    {\" \"}\n                  </div>"
+  }
+}
