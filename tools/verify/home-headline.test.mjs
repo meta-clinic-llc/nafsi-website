@@ -14,6 +14,7 @@ import { homeNewsCards } from '../source/home-news-cards.mjs';
 import { homeReviewCards } from '../source/home-review-cards.mjs';
 import { homeBusiness } from '../source/home-business.mjs';
 import { homeSectionCopy } from '../source/home-section-copy.mjs';
+import { homeTherapists } from '../source/home-therapists.mjs';
 import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
 function allById(node, id) {
@@ -156,6 +157,25 @@ async function restoreSectionCopy(source,locale){
  return source;
 }
 
+// Restore only extracted therapist fields; ratings and links remain untouched.
+async function restoreHomeTherapists(source,locale){
+ const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
+ const path=locale==='en'?'/':'/ar/الرئيسية/';
+ const {body}=pageModel(await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8'));
+ const data=JSON.parse(await readFile('content/site/home-therapists.json','utf8'))[locale],result=homeTherapists(body,locale);
+ assert.deepEqual(result.copy,data,`unexpected ${locale} therapist data`);assert.equal(result.fields.size,48);
+ for(const [node,{index,key}] of result.fields){
+  const expr=`homeTherapistsContent["${locale}"][${index}].${key}`;
+  const token=key==='portrait'?`<HomeTherapistPortrait attrs={${expr}} />`:`<HomeTherapistText field={${expr}} />`;
+  const lines=source.split('\n').filter(x=>x.trim()===token);assert.equal(lines.length,1,`unexpected therapist field ${index} ${key}`);
+  const indent=lines[0].length-token.length;assert.equal(indent%2,0);source=source.replace(lines[0],toJSX(node,{indent:indent/2}));
+ }
+ for(const line of ['import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";\n','import homeTherapistsContent from "../../content/site/home-therapists.json";\n']){
+  assert.equal(source.split(line).length,2,'therapist import missing or duplicated');source=source.replace(line,'');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
@@ -164,7 +184,7 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
   const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
-  const restoredCards = await restoreSectionCopy(await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale),locale);
+  const restoredCards = await restoreHomeTherapists(await restoreSectionCopy(await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale),locale),locale);
   const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);
@@ -208,4 +228,11 @@ test('section copy restoration rejects missing or duplicated markers',async()=>{
  await assert.rejects(restoreSectionCopy(original.replace(token,`${token}\n${token}`),'en'),/section widget/);
 });
 
-test('unsupported locales are rejected'   ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));
+test('therapist restoration rejects missing or duplicated field markers',async()=>{
+ const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const token='<HomeTherapistText field={homeTherapistsContent["en"][0].name} />';
+ await assert.rejects(restoreHomeTherapists(original.replace(token,''),'en'),/therapist field/);
+ await assert.rejects(restoreHomeTherapists(original.replace(token,`${token}\n${token}`),'en'),/therapist field/);
+});
+
+test('unsupported locales are rejected'    ,()=>assert.throws(()=>renderToStaticMarkup(createElement(HomeHeroHeadline,{locale:'fr'})),/Unsupported/));

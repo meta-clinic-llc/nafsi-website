@@ -1,6 +1,8 @@
 // /
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";
+import homeTherapistsContent from "../../content/site/home-therapists.json";
 import HomeSectionCopy from "../core/HomeSectionCopy.mjs";
 import homeSectionCopyContent from "../../content/site/home-section-copy.json";
 import HomeBusinessText from "../core/HomeBusinessText.mjs";
@@ -832,13 +834,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Ayesha Abdulla                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][0].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][0].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -846,9 +844,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            1 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][0].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -856,9 +852,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                EN, AR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][0].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -869,7 +863,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/f6d5b856573a45b2cec0.png")} alt={"Ayesha Abdulla"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][0].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -880,9 +874,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][0].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -914,13 +906,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Ayesha Ali                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][1].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][1].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -928,9 +916,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            2 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][1].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -938,9 +924,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                AR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][1].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -951,7 +935,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/d860ca05bfbaba42b6b9.png")} alt={"Ayesha Ali"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][1].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -962,9 +946,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][1].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -996,13 +978,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Dana Ihsan                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][2].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Senior Consultant Psychiatrist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][2].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1010,9 +988,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            16 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][2].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1020,9 +996,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                AR, EN                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][2].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1033,7 +1007,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/2e6805126ae71edc8e85.png")} alt={"Dana Ihsan"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][2].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1044,9 +1018,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][2].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -1078,13 +1050,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Dr Layth                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][3].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Consultant Psychiatrist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][3].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1092,9 +1060,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            25 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][3].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1102,9 +1068,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                EN, AR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][3].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1115,7 +1079,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/310d807e408bebdc7fb3.png")} alt={"Dr Layth"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][3].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1126,9 +1090,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][3].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -1160,13 +1122,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Fatima Abu                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][4].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][4].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1174,9 +1132,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            2 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][4].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1184,9 +1140,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                EN, AR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][4].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1197,7 +1151,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/811da7198ab308f4bcb7.png")} alt={"Fatima Abu"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][4].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1208,9 +1162,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][4].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -1242,13 +1194,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Greta Lomurno                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][5].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][5].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1256,9 +1204,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            15 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][5].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1266,9 +1212,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                IT, EN                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][5].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1279,7 +1223,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/cd8fbffcdefa455e3cf0.png")} alt={"Greta Lomurno"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][5].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1290,9 +1234,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][5].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -1324,13 +1266,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Haifa Bitar                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][6].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][6].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1338,9 +1276,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            13 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][6].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1348,9 +1284,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                AR, EN, FR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][6].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1361,7 +1295,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/06ff7b502c1f99d870b6.png")} alt={"Haifa Bitar"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][6].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1372,9 +1306,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][6].button} />
                                         {" "}
                                       </div>
                                       {" "}
@@ -1406,13 +1338,9 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-info"}>
                                           {" "}
-                                          <h3 className={"therapist-name"}>
-                                            {"\n                                                    Hanadi Alsallakh                                                "}
-                                          </h3>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][7].name} />
                                           {" "}
-                                          <p className={"therapist-title"}>
-                                            {"\n                                                    Clinical Psychologist                                                 "}
-                                          </p>
+                                          <HomeTherapistText field={homeTherapistsContent["en"][7].title} />
                                           {" "}
                                           <div className={"therapist-meta"}>
                                             {" "}
@@ -1420,9 +1348,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-12.svg")} alt={"experience"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                            10 yrs\n                                                        "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][7].experience} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1430,9 +1356,7 @@ export default function ContentP11({ mobile }) {
                                               {" "}
                                               <img loading={"lazy"} decoding={"async"} src={new String("/wp-content/uploads/2026/08/Icon-Stroke-13.svg")} alt={"languages"} />
                                               {" "}
-                                              <span>
-                                                {"\n                                                                EN, AR                                                            "}
-                                              </span>
+                                              <HomeTherapistText field={homeTherapistsContent["en"][7].languages} />
                                               {" "}
                                             </div>
                                             {" "}
@@ -1443,7 +1367,7 @@ export default function ContentP11({ mobile }) {
                                         {" "}
                                         <div className={"therapist-image"}>
                                           {" "}
-                                          <img decoding={"async"} src={new String("/vendor/86435ce8aa693e379d8a.png")} alt={"Hanadi Alsallakh"} loading={"lazy"} />
+                                          <HomeTherapistPortrait attrs={homeTherapistsContent["en"][7].portrait} />
                                           {" "}
                                           <div className={"therapist-image-overlay"} />
                                           {" "}
@@ -1454,9 +1378,7 @@ export default function ContentP11({ mobile }) {
                                       {" "}
                                       <div className={"therapist-card-btn"}>
                                         {" "}
-                                        <span>
-                                          {"Learn More"}
-                                        </span>
+                                        <HomeTherapistText field={homeTherapistsContent["en"][7].button} />
                                         {" "}
                                       </div>
                                       {" "}

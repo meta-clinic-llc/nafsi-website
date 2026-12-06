@@ -24,6 +24,7 @@ import { homeNewsCards } from "./home-news-cards.mjs";
 import { homeReviewCards } from "./home-review-cards.mjs";
 import { homeBusiness, convertBusinessLinks } from "./home-business.mjs";
 import { homeSectionCopy } from "./home-section-copy.mjs";
+import { homeTherapists } from "./home-therapists.mjs";
 import { migrateNewsCards } from "./news-card-logo.mjs";
 import { arabicBlogListing } from "./arabic-blog-listing.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
@@ -282,6 +283,7 @@ const news = {};
 const reviews = {};
 const business = {};
 const sectionCopy = {};
+const therapists = {};
 for (const { name, route, node } of contents) {
   if (route === '/author/nareman/') replaceAuthorArchive(node, authorArchive.cards);
   const migrated = legalContent(node, name);
@@ -304,8 +306,10 @@ for (const { name, route, node } of contents) {
   if (homeBusinessSection) business[locale] = homeBusinessSection.copy;
   const homeSections = locale && homeSectionCopy(node,locale);
   if (homeSections) sectionCopy[locale] = homeSections.copy;
-  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import HomeSectionCopy from "../core/HomeSectionCopy.mjs";\nimport homeSectionCopyContent from "../../content/site/home-section-copy.json";\nimport HomeBusinessText from "../core/HomeBusinessText.mjs";\nimport homeBusinessContent from "../../content/site/home-business.json";\nimport HomeReviewCard from "../core/HomeReviewCard.mjs";\nimport homeReviewCardsContent from "../../content/site/home-review-cards.json";\nimport HomeNewsCard from "../core/HomeNewsCard.mjs";\nimport homeNewsCardsContent from "../../content/site/home-news-cards.json";\nimport HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport homeArticleCardsContent from "../../content/site/home-article-cards.json";\nimport HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : listing ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport listingArticleCards from "../../content/articles-live-en.json";\n\n' : "";
-  const hook = migrated?.hook ?? (home ? ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context) ?? homeNews.hook(node, context) ?? homeReviews.hook(node, context) ?? homeBusinessSection.hook(node, context) ?? homeSections.hook(node, context)) : listing ? ((node, context) => listing.hook(node, context)?.replace('homeArticleCardsContent["en"]','listingArticleCards[mobile ? "mobile" : "desktop"]')) : undefined);
+  const homeTherapistCards = locale && homeTherapists(node,locale);
+  if (homeTherapistCards) therapists[locale] = homeTherapistCards.copy;
+  const imports = migrated ? 'import LegalWidget from "../core/LegalWidget.mjs";\nimport legal from "../../content/site/legal.json";\n\n' : home ? 'import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";\nimport homeTherapistsContent from "../../content/site/home-therapists.json";\nimport HomeSectionCopy from "../core/HomeSectionCopy.mjs";\nimport homeSectionCopyContent from "../../content/site/home-section-copy.json";\nimport HomeBusinessText from "../core/HomeBusinessText.mjs";\nimport homeBusinessContent from "../../content/site/home-business.json";\nimport HomeReviewCard from "../core/HomeReviewCard.mjs";\nimport homeReviewCardsContent from "../../content/site/home-review-cards.json";\nimport HomeNewsCard from "../core/HomeNewsCard.mjs";\nimport homeNewsCardsContent from "../../content/site/home-news-cards.json";\nimport HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport homeArticleCardsContent from "../../content/site/home-article-cards.json";\nimport HomeFaq from "../core/HomeFaq.mjs";\nimport homeFaqContent from "../../content/site/home-faq.json";\nimport HomeWorksStep from "../core/HomeWorksStep.mjs";\nimport homeWorksContent from "../../content/site/home-works.json";\nimport HomeCounter from "../core/HomeCounter.mjs";\nimport homeCountersContent from "../../content/site/home-counters.json";\n\n' : listing ? 'import HomeArticleCard from "../core/HomeArticleCard.mjs";\nimport listingArticleCards from "../../content/articles-live-en.json";\n\n' : "";
+  const hook = migrated?.hook ?? (home ? ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context) ?? homeNews.hook(node, context) ?? homeReviews.hook(node, context) ?? homeBusinessSection.hook(node, context) ?? homeSections.hook(node, context) ?? homeTherapistCards.hook(node, context)) : listing ? ((node, context) => listing.hook(node, context)?.replace('homeArticleCardsContent["en"]','listingArticleCards[mobile ? "mobile" : "desktop"]')) : undefined);
   let source = `// ${route}\n${imports}export default function ${name}(${listing ? '{ mobile }' : ''}) {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (homeBusinessSection) source = convertBusinessLinks(source,locale,homeBusinessSection.copy.links);
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
@@ -320,6 +324,7 @@ await writeFile("content/site/home-news-cards.json", JSON.stringify(news, null, 
 await writeFile("content/site/home-review-cards.json", JSON.stringify(reviews, null, 2) + "\n");
 await writeFile("content/site/home-business.json", JSON.stringify(business, null, 2) + "\n");
 await writeFile("content/site/home-section-copy.json", JSON.stringify(sectionCopy, null, 2) + "\n");
+await writeFile("content/site/home-therapists.json", JSON.stringify(therapists, null, 2) + "\n");
 await writeFile("components/site/index.js", [...chunks.keys()].map(n => `export { default as ${n} } from "./${n}.jsx";`).join("\n") + "\n");
 await rm("components/templates", { recursive: true, force: true });
 await mkdir("components/templates/cards", { recursive: true });
