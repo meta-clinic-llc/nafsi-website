@@ -1,5 +1,6 @@
+import UncategorizedResponsive from "../core/UncategorizedResponsive.jsx";
 // /category/uncategorized/
-export default function ContentRc0db3a13() {
+export default function ContentRc0db3a13({ mobile }) {
   return (
     <div id={"content"} className={"site-content"}>
       {" "}
@@ -18,6 +19,8 @@ export default function ContentRc0db3a13() {
           <main id={"main"} className={"site-main"}>
             {" "}
             <div className={"ast-row"}>
+<UncategorizedResponsive mobile={mobile} cards={{
+                "873": (
               <article className={"post-873 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-873"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -92,7 +95,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "874": (
               <article className={"post-874 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-874"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -167,7 +171,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "875": (
               <article className={"post-875 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-875"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -242,7 +247,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "876": (
               <article className={"post-876 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-876"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -317,7 +323,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "877": (
               <article className={"post-877 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-877"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -392,7 +399,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "878": (
               <article className={"post-878 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-878"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -467,7 +475,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "879": (
               <article className={"post-879 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-879"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -542,7 +551,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "881": (
               <article className={"post-881 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-881"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -617,7 +627,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "883": (
               <article className={"post-883 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-883"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -692,7 +703,8 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
-              {" "}
+                ),
+                "885": (
               <article className={"post-885 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-885"} itemType={"https://schema.org/CreativeWork"} itemScope>
                 {" "}
                 <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
@@ -767,6 +779,161 @@ export default function ContentRc0db3a13() {
                 {" "}
                 {" "}
               </article>
+                )
+              }} mobileVariants={{
+                "873": (
+              <article className={"post-873 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-873"} itemType={"https://schema.org/CreativeWork"} itemScope>
+                {" "}
+                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
+                  {" "}
+                  <div className={"post-content ast-grid-common-col"}>
+                    {" "}
+                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
+                      <div className={"post-thumb-img-content post-thumb"}>
+                        <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} aria-label={"Read: What to Do When Fear of Missing Out Becomes Overwhelming?"}>
+                          <picture>
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w"} sizes={"(max-width: 988px) 100vw, 988px"} />
+                            <img loading={"lazy"} width={"988"} height={"549"} src={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png")} className={"attachment-large size-large wp-post-image"} alt={"What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w")} sizes={"(max-width: 988px) 100vw, 988px"} />
+                          </picture>
+                        </a>
+                      </div>
+                    </div>
+                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
+                      <a href={"/category/blogs/"} rel={"category tag"}>
+                        {"Blogs"}
+                      </a>
+                      {", "}
+                      <a href={"/category/uncategorized/"} rel={"category tag"}>
+                        {"Uncategorized"}
+                      </a>
+                    </span>
+                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
+                      <a href={"/what-to-do-when-fear-of-missing-out-becomes-overwhelming/"} rel={"bookmark"}>
+                        {"What to Do When Fear of Missing Out Becomes Overwhelming?"}
+                      </a>
+                    </h2>
+                    {" "}
+                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
+                      {" "}
+                      <div className={"entry-meta"}>
+                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
+                          {" "}
+                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
+                            {" "}
+                            <span className={"author-name"} itemProp={"name"}>
+                              {"\n\t\t\t\tNareman syrex\t\t\t"}
+                            </span>
+                            {" "}
+                          </a>
+                          {" "}
+                        </span>
+                        {"\n\n\t\t / "}
+                        <span className={"posted-on"}>
+                          <span className={"published"} itemProp={"datePublished"}>
+                            {" August 6, 2026 "}
+                          </span>
+                        </span>
+                      </div>
+                      {" "}
+                    </header>
+                    {" "}
+                    <div className={"ast-excerpt-container ast-blog-single-element"}>
+                      {" "}
+                      <p>
+                        {"In the social media age, fear of missing out (FOMO) has become a genuine psychological phenomenon that affects life quality. A recent"}
+                      </p>
+                      {" "}
+                    </div>
+                    {" "}
+                    <div className={"entry-content clear"} itemProp={"text"}>
+                      {" "}
+                    </div>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+                {" "}
+              </article>
+                ),
+                "874": (
+              <article className={"post-874 post type-post status-publish format-standard has-post-thumbnail hentry category-blogs category-uncategorized ast-grid-common-col ast-full-width ast-article-post remove-featured-img-padding"} id={"post-874"} itemType={"https://schema.org/CreativeWork"} itemScope>
+                {" "}
+                <div className={"ast-post-format- blog-layout-4 ast-article-inner"}>
+                  {" "}
+                  <div className={"post-content ast-grid-common-col"}>
+                    {" "}
+                    <div className={"ast-blog-featured-section post-thumb ast-blog-single-element"}>
+                      <div className={"post-thumb-img-content post-thumb"}>
+                        <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} aria-label={"Read: Introducing Nafsi: Your Gateway to the Right Therapist"}>
+                          <picture>
+                            <source type={"image/avif"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.avif 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.avif 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.avif 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.avif 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <source type={"image/webp"} srcSet={"/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.webp 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.webp 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.webp 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.webp 1150w"} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                            <img loading={"lazy"} width={"1024"} height={"449"} src={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png")} className={"attachment-large size-large wp-post-image"} alt={""} itemProp={"image"} decoding={"async"} srcSet={new String("/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w")} sizes={"(max-width: 1024px) 100vw, 1024px"} />
+                          </picture>
+                        </a>
+                      </div>
+                    </div>
+                    <span className={"ast-blog-single-element ast-taxonomy-container cat-links default"}>
+                      <a href={"/category/blogs/"} rel={"category tag"}>
+                        {"Blogs"}
+                      </a>
+                      {", "}
+                      <a href={"/category/uncategorized/"} rel={"category tag"}>
+                        {"Uncategorized"}
+                      </a>
+                    </span>
+                    <h2 className={"entry-title ast-blog-single-element"} itemProp={"headline"}>
+                      <a href={"/introducing-nafsi-your-gateway-to-the-right-therapist/"} rel={"bookmark"}>
+                        {"Introducing Nafsi: Your Gateway to the Right Therapist"}
+                      </a>
+                    </h2>
+                    {" "}
+                    <header className={"entry-header ast-blog-single-element ast-blog-meta-container"}>
+                      {" "}
+                      <div className={"entry-meta"}>
+                        <span className={"posted-by vcard author"} itemType={"https://schema.org/Person"} itemScope itemProp={"author"}>
+                          {" "}
+                          <a title={"View all posts by Nareman syrex"} href={"/author/nareman/"} rel={"author"} className={"url fn n"} itemProp={"url"}>
+                            {" "}
+                            <span className={"author-name"} itemProp={"name"}>
+                              {"\n\t\t\t\tNareman syrex\t\t\t"}
+                            </span>
+                            {" "}
+                          </a>
+                          {" "}
+                        </span>
+                        {"\n\n\t\t / "}
+                        <span className={"posted-on"}>
+                          <span className={"published"} itemProp={"datePublished"}>
+                            {" August 6, 2026 "}
+                          </span>
+                        </span>
+                      </div>
+                      {" "}
+                    </header>
+                    {" "}
+                    <div className={"ast-excerpt-container ast-blog-single-element"}>
+                      {" "}
+                      <p>
+                        {"In our fast-paced world, accessing specialized mental health support has never been easier thanks to Nafsi, the UAE’s leading online therapy platform. Why […]"}
+                      </p>
+                      {" "}
+                    </div>
+                    {" "}
+                    <div className={"entry-content clear"} itemProp={"text"}>
+                      {" "}
+                    </div>
+                    {" "}
+                  </div>
+                  {" "}
+                </div>
+                {" "}
+                {" "}
+              </article>
+                )
+              }} />
               {" "}
             </div>
             {" "}
