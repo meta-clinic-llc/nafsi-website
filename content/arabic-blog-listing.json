@@ -1,0 +1,15 @@
+{
+  "notice": "A static capture from the WordPress page checked on 2026-12-05. WordPress may change its cache/order; this is not a live CMS feed.",
+  "cards": [
+    { "id": "3195" },
+    { "id": "2353", "visibility": "mobile" },
+    { "id": "2355" },
+    { "id": "2357" },
+    { "id": "2359" },
+    { "id": "2361" },
+    { "id": "2365" },
+    { "id": "2367" },
+    { "id": "2347" },
+    { "id": "2349", "visibility": "desktop" }
+  ]
+}

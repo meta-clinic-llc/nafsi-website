@@ -20,6 +20,7 @@ import { homeWorks } from "./home-works.mjs";
 import { homeCounters } from "./home-counters.mjs";
 import { homeFaq } from "./home-faq.mjs";
 import { homeArticleCards } from "./home-article-cards.mjs";
+import { arabicBlogListing } from "./arabic-blog-listing.mjs";
 import { fixLegacyScripts } from "./fix-legacy-scripts.mjs";
 import { fixArabicFilterIcons } from "./arabic-filter-icons.mjs";
 import { fixArabicHomeProfileLinks } from "./arabic-home-profile-links.mjs";
@@ -286,7 +287,7 @@ for (const { name, route, node } of contents) {
   const hook = migrated?.hook ?? (home && ((node, context) => home.hook(node, context) ?? homeStats.hook(node, context) ?? homeQuestions.hook(node, context) ?? homeArticles.hook(node, context)));
   let source = `// ${route}\n${imports}export default function ${name}() {\n  return (\n${toJSX(node, { indent: 2, hook })}\n  );\n}\n`;
   if (name === "ContentP11" || name === "ContentP1910") source = convertHomeHero(source, name === "ContentP11" ? "en" : "ar");
-  await writeFile(`components/content/${name}.jsx`, fixArabicHomeProfileLinks(directoryContent(source, name), name));
+  await writeFile(`components/content/${name}.jsx`, arabicBlogListing(fixArabicHomeProfileLinks(directoryContent(source, name), name), name));
 }
 await writeFile("content/site/legal.json", JSON.stringify(legal, null, 2) + "\n");
 await writeFile("content/site/home-works.json", JSON.stringify(works, null, 2) + "\n");
