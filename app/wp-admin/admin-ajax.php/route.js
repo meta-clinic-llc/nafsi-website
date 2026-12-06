@@ -51,9 +51,9 @@ export async function POST(request) {
   }
 
   const email = String(data.get("email-1") ?? "").trim();
-  // Empty domain labels (e.g. name@example..com) are never deliverable.
-  // Reject them before storing or showing a success message.
-  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.split("@")[1].split(".").some(label => !label)) {
+  // Empty domain labels and labels beginning or ending in a hyphen cannot
+  // address a mail host. Reject them before storing a false success.
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.split("@")[1].split(".").some(label => !label || label.startsWith("-") || label.endsWith("-"))) {
     return json({ success: false, data: { message: form.invalid, errors: [{ "email-1": form.invalid }] } });
   }
   await subscribe(id, email);

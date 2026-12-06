@@ -37,7 +37,7 @@ test('newsletter validates form, nonce and email; stores once per form without c
     const invalid = await (await POST(makeRequest({ ...fields, 'email-1': 'not-an-email' }, { cookie }))).json();
     assert.equal(invalid.success, false);
     assert.equal(invalid.data.errors[0]['email-1'], 'Please enter a valid email address.');
-    for (const malformed of ['person@.example.com', 'person@example..com', 'person@example.com.']) {
+    for (const malformed of ['person@.example.com', 'person@example..com', 'person@example.com.', 'person@-example.com', 'person@example-.com']) {
       const result = await (await POST(makeRequest({ ...fields, 'email-1': malformed }, { cookie }))).json();
       assert.equal(result.success, false, `${malformed} is not a valid email address`);
     }
@@ -69,6 +69,8 @@ test('newsletter validates form, nonce and email; stores once per form without c
     const saved = new DatabaseSync(join(temp, '.migration/newsletter.sqlite'), { readOnly: true });
     try { assert.equal(saved.prepare('SELECT COUNT(*) AS n FROM subscriptions').get().n, 2, 'forms retain independent subscriptions'); }
     finally { saved.close(); }
+    const international = await (await POST(makeRequest({ ...arabicFields, 'email-1': 'fictional+test@مثال.إختبار' }, { cookie: arabicCookie }))).json();
+    assert.equal(international.success, true, 'valid internationalized domains and plus addresses remain accepted');
 
     const overLimit = makeRequest({ ...fields, 'email-1': 'a'.repeat(8200) }, { cookie });
     assert.equal((await POST(overLimit)).status, 413);
