@@ -1,0 +1,465 @@
+{
+  "source": "https://nafsihealth.com/ar/الرئيسية/",
+  "captured": "2026-12-06",
+  "notice": "Static snapshots; source ordering may change.",
+  "desktop": [
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-3195 post-3195 post type-post status-publish format-standard has-post-thumbnail hentry category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.avif 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.webp 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "768",
+        "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
+        "className": "attachment-large size-large wp-image-3185",
+        "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+        "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
+      "href": "/ar/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%86%d9%81%d8%b3%d9%8a-%d9%87%d9%8a%d9%84%d8%ab-%d9%85%d8%b9-ascs-%d9%85%d9%84%d9%8a%d8%ad%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2361 post-2361 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.avif 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.avif 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.avif 768w",
+          "sizes": "(max-width: 940px) 100vw, 940px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.webp 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.webp 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.webp 768w",
+          "sizes": "(max-width: 940px) 100vw, 940px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "940",
+        "height": "571",
+        "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
+        "className": "attachment-large size-large wp-image-903",
+        "alt": "How to Choose the Right Therapist in Dubai / UAE?",
+        "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png 768w",
+        "sizes": "(max-width: 940px) 100vw, 940px"
+      },
+      "readingTime": "4 mins read",
+      "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
+      "href": "/ar/%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b3%d8%a8-%d9%81%d9%8a-%d8%af/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2365 post-2365 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png.avif 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png.avif 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png.avif 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png.webp 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png.webp 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png.webp 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "830",
+        "src": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png",
+        "className": "attachment-large size-large wp-image-901",
+        "alt": "What to Expect in Your First Online Therapy Session?",
+        "srcSet": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png 1024w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-300x243.png 300w, /wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session-768x623.png 768w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "ما الذي يجب أن تتوقعه في جلستك الأولى من العلاج النفسي عبر الإنترنت؟",
+      "href": "/ar/%d9%85%d8%a7-%d8%a7%d9%84%d8%b0%d9%8a-%d9%8a%d8%ac%d8%a8-%d8%a3%d9%86-%d8%aa%d8%aa%d9%88%d9%82%d8%b9%d9%87-%d9%81%d9%8a-%d8%ac%d9%84%d8%b3%d8%aa%d9%83-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d9%85%d9%86/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2367 post-2367 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png.avif 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png.avif 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png.avif 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png.webp 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png.webp 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png.webp 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "804",
+        "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
+        "className": "attachment-large size-large wp-image-899",
+        "alt": "Are Online Therapy Sessions Effective?",
+        "srcSet": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png 1024w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-300x236.png 300w, /wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective-768x603.png 768w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "هل جلسات العلاج النفسي عبر الإنترنت فعالة؟",
+      "href": "/ar/%d9%87%d9%84-%d8%ac%d9%84%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%81%d8%b9/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2347 post-2347 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.avif 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.avif 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.avif 768w",
+          "sizes": "(max-width: 988px) 100vw, 988px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png.webp 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png.webp 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png.webp 768w",
+          "sizes": "(max-width: 988px) 100vw, 988px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "988",
+        "height": "549",
+        "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+        "className": "attachment-large size-large wp-image-917",
+        "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left",
+        "srcSet": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png 988w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-300x167.png 300w, /wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left-768x427.png 768w",
+        "sizes": "(max-width: 988px) 100vw, 988px"
+      },
+      "readingTime": "4 mins read",
+      "title": "ماذا تفعل عندما يصبح الخوف من فوات الفرصة حقيقيًا؟",
+      "href": "/ar/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d8%b9%d9%84-%d8%b9%d9%86%d8%af%d9%85%d8%a7-%d9%8a%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d8%ae%d9%88%d9%81-%d9%85%d9%86-%d9%81%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d8%b1/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2349 post-2349 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.avif 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.avif 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.avif 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.avif 1150w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.webp 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.webp 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.webp 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.webp 1150w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "449",
+        "src": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png",
+        "className": "attachment-large size-large wp-image-915",
+        "alt": "",
+        "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "نَفْسي: المنصة التي توصلك مع المعالج المناسب",
+      "href": "/ar/%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%88%d8%b5%d9%84%d9%83-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d8%a7%d9%84/",
+      "button": "قراءة"
+    }
+  ],
+  "mobile": [
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-3195 post-3195 post type-post status-publish format-standard has-post-thumbnail hentry category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.avif 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.avif 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.avif 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.avif 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.avif 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg.webp 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg.webp 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg.webp 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg.webp 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg.webp 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "768",
+        "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
+        "className": "attachment-large size-large wp-image-3185",
+        "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+        "srcSet": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg 1024w, /wp-content/uploads/2026/10/IMG_6986-1-300x225.jpg 300w, /wp-content/uploads/2026/10/IMG_6986-1-768x576.jpg 768w, /wp-content/uploads/2026/10/IMG_6986-1-1536x1153.jpg 1536w, /wp-content/uploads/2026/10/IMG_6986-1-2048x1537.jpg 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
+      "href": "/ar/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d9%86%d9%81%d8%b3%d9%8a-%d9%87%d9%8a%d9%84%d8%ab-%d9%85%d8%b9-ascs-%d9%85%d9%84%d9%8a%d8%ad%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2353 post-2353 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png.avif 1024w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-300x130.png.avif 300w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-768x334.png.avif 768w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1536x668.png.avif 1536w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-2048x890.png.avif 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png.webp 1024w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-300x130.png.webp 300w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-768x334.png.webp 768w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1536x668.png.webp 1536w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-2048x890.png.webp 2048w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "445",
+        "src": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png",
+        "className": "attachment-large size-large wp-image-911",
+        "alt": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
+        "srcSet": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png 1024w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-300x130.png 300w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-768x334.png 768w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1536x668.png 1536w, /wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-2048x890.png 2048w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "الإمارات العربية المتحدة: التكاليف الباهظة والوصمة الاجتماعية تجبر الشباب على اللجوء إلى كتب المساعدة الذاتية للحصول على الدعم النفسي",
+      "href": "/ar/%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d8%a7%d9%84%d9%8a%d9%81-%d8%a7%d9%84/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2355 post-2355 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.avif 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.avif 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.avif 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.avif 1299w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png.webp 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png.webp 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png.webp 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png.webp 1299w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "669",
+        "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
+        "className": "attachment-large size-large wp-image-909",
+        "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
+        "srcSet": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png 1024w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-300x196.png 300w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-768x502.png 768w, /wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3.png 1299w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "فن قول “لا” – دليلك لحماية صحتك النفسية",
+      "href": "/ar/%d9%81%d9%86-%d9%82%d9%88%d9%84-%d9%84%d8%a7-%d8%af%d9%84%d9%8a%d9%84%d9%83-%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%a9-%d8%b5%d8%ad%d8%aa%d9%83-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a%d8%a9/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2357 post-2357 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png.avif 937w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-300x224.png.avif 300w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-768x575.png.avif 768w",
+          "sizes": "(max-width: 937px) 100vw, 937px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png.webp 937w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-300x224.png.webp 300w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-768x575.png.webp 768w",
+          "sizes": "(max-width: 937px) 100vw, 937px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "937",
+        "height": "701",
+        "src": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png",
+        "className": "attachment-large size-large wp-image-907",
+        "alt": "Nafsi & Desert Barbell Announce Wellness Partnership",
+        "srcSet": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png 937w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-300x224.png 300w, /wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1-768x575.png 768w",
+        "sizes": "(max-width: 937px) 100vw, 937px"
+      },
+      "readingTime": "4 mins read",
+      "title": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
+      "href": "/ar/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-desert-barbell-%d9%88%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2359 post-2359 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png.avif 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png.avif 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png.avif 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png.avif 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png.webp 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png.webp 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png.webp 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png.webp 768w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "1024",
+        "src": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png",
+        "className": "attachment-large size-large wp-image-905",
+        "alt": "10 Daily Habits to Improve Your Mental Health",
+        "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png 768w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "10 عادات يومية لتحسين صحتك النفسية",
+      "href": "/ar/10-%d8%b9%d8%a7%d8%af%d8%a7%d8%aa-%d9%8a%d9%88%d9%85%d9%8a%d8%a9-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d8%b5%d8%ad%d8%aa%d9%83-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a%d8%a9/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2361 post-2361 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.avif 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.avif 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.avif 768w",
+          "sizes": "(max-width: 940px) 100vw, 940px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.webp 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.webp 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.webp 768w",
+          "sizes": "(max-width: 940px) 100vw, 940px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "940",
+        "height": "571",
+        "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
+        "className": "attachment-large size-large wp-image-903",
+        "alt": "How to Choose the Right Therapist in Dubai / UAE?",
+        "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png 768w",
+        "sizes": "(max-width: 940px) 100vw, 940px"
+      },
+      "readingTime": "4 mins read",
+      "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
+      "href": "/ar/%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b3%d8%a8-%d9%81%d9%8a-%d8%af/",
+      "button": "قراءة"
+    }
+  ]
+}

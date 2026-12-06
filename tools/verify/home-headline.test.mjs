@@ -10,6 +10,7 @@ import { convertHomeHeadline, restoreHomeHeadline } from '../source/home-headlin
 import { pageModel, attr } from '../source/page-model.mjs';
 import { toJSX } from '../source/jsx.mjs';
 import { homeArticleCards } from '../source/home-article-cards.mjs';
+import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
 function allById(node, id) {
  const found=[];
@@ -66,19 +67,21 @@ test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
   const output=await readFile(new URL('../../components/content/'+file,import.meta.url),'utf8');
-  const original=restoreHomeHeadline(output,locale);
+  const withoutOrder=restoreHomeArticleOrder(output,locale);
+  const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
   const restoredCards = await restoreArticleCards(original,locale);
   const baseline = locale === 'ar' ? restoredCards.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : restoredCards;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
-  assert.equal(convertHomeHeadline(original,locale),output);
+  assert.equal(convertHomeHeadline(original,locale),withoutOrder);
+  assert.equal(convertHomeArticleOrder(withoutOrder,locale),output);
   assert.throws(()=>convertHomeHeadline(original.replace('blur-text-reveal','changed-selector'),locale),/Changed/);
  }
 });
 
 test('card restoration rejects a missing or duplicated marker',async()=>{
- const original=await readFile('components/content/ContentP11.jsx','utf8');
+ const original=restoreHomeArticleOrder(await readFile('components/content/ContentP11.jsx','utf8'),'en');
  const marker='                          <HomeArticleCard article={homeArticleCardsContent["en"][0]} />';
  await assert.rejects(restoreArticleCards(original.replace(marker,''),'en'),/article card marker/);
  await assert.rejects(restoreArticleCards(original.replace(marker,`${marker}\n${marker}`),'en'),/article card marker/);

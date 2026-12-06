@@ -324,5 +324,6 @@ await import("./apply-recommendations.mjs");
 await import("./apply-arabic-archive-order.mjs");
 await import("./apply-footer-copy.mjs");
 await import("./apply-home-headline.mjs");
+await import("./apply-home-article-order.mjs");
 console.log({ pages: Object.keys(routes).length, chunks: chunks.size, menus: Object.keys(menus).length });
 
