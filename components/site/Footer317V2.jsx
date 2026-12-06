@@ -1,3 +1,4 @@
+import FooterIntro from "../core/FooterIntro.jsx";
 import EmergencyResources from "../core/EmergencyResources.jsx";
 import footerCopy from "../../content/shared/footer-copy.json";
 
@@ -13,32 +14,7 @@ export default function Footer317V2({ p }) {
             {" "}
             <div className={"elementor-element elementor-element-cf47fc5 e-con-full e-flex e-con e-child"} data-id={"cf47fc5"} data-element_type={"container"} data-e-type={"container"}>
               {" "}
-              <div className={"elementor-element elementor-element-b337588 elementor-hidden-mobile elementor-widget elementor-widget-heading"} data-id={"b337588"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                {" "}
-                <h2 className={"elementor-heading-title elementor-size-default"}>
-                  {"Begin Your Journey Into "}
-                  <br />
-                  {" Inner Serenity With Nafsi"}
-                </h2>
-                {" "}
-              </div>
-              {" "}
-              <div className={"elementor-element elementor-element-c43b70e elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading"} data-id={"c43b70e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                {" "}
-                <h2 className={"elementor-heading-title elementor-size-default"}>
-                  {"Begin Your Journey Into Inner Serenity With Nafsi"}
-                </h2>
-                {" "}
-              </div>
-              {" "}
-              <div className={"elementor-element elementor-element-4f8605a elementor-widget elementor-widget-text-editor"} data-id={"4f8605a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                {" "}
-                <p>
-                  {"Sign up for our Newsletter to stay updated"}
-                </p>
-                {" "}
-              </div>
-              {" "}
+              <FooterIntro locale={"en"} />
               <div className={"elementor-element elementor-element-97beebc elementor-widget__width-initial elementor-widget elementor-widget-shortcode"} data-id={"97beebc"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"shortcode.default"}>
                 {" "}
                 <div className={"elementor-shortcode"}>
