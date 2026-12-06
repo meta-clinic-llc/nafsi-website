@@ -61,3 +61,22 @@ test('ASCS override requires every observed card to exist', () => {
   const card = {card:'Card1027',postClass:'elementor e-loop-item-3190 post-3190',buttonHref:'/x'};
   assert.throws(() => normalizeRecommendations({'P3190.json': {template:'SinglePost1802',data:{cards:[card]}}}), /Missing observed recommendation/);
 });
+
+
+test('ASCS mobile recommendations match the observed snapshot and resolve locally', async () => {
+  const pagesDir = new URL('../../content/site/pages/', import.meta.url);
+  const page = JSON.parse(await readFile(new URL('P3190.json', pagesDir)));
+  const catalogue = JSON.parse(await readFile(new URL('../../content/site/recommendations.json', import.meta.url)));
+  const routes = JSON.parse(await readFile(new URL('../../content/site/routes.json', import.meta.url)));
+  assert.deepEqual(page.data.mobileRecommendationIds, ['3190','881','883','885','873','874'].map(id => `Card1027:${id}`));
+  for (const id of page.data.mobileRecommendationIds) {
+    const card = catalogue[id];
+    assert.ok(card && card.postTitleText && card.imageSrcset, `Missing card ${id}`);
+    assert.ok(routes[decodeURIComponent(card.buttonHref)], `Missing local route ${id}`);
+  }
+  for (const file of await readdir(pagesDir)) {
+    if (file === 'P3190.json' || !file.endsWith('.json')) continue;
+    const other = JSON.parse(await readFile(new URL(file,pagesDir)));
+    assert.equal(other.data?.mobileRecommendationIds,undefined,`Unexpected mobile override in ${file}`);
+  }
+});

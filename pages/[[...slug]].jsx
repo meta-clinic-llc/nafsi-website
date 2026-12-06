@@ -17,7 +17,10 @@ function Layout({ items, page, mobile }) {
     if (item.content) {
       if (page.template) {
         const Template = Templates[page.template];
-        return <Template key={i} p={{ ...page.facts, ...page.data }} />;
+        const data = mobile && Array.isArray(page.data.mobileRecommendationIds)
+          ? { ...page.data, recommendationIds: page.data.mobileRecommendationIds }
+          : page.data;
+        return <Template key={i} p={{ ...page.facts, ...data }} />;
       }
       const Main = Content[page.content];
       return <Main key={i} directory={page.directory} directoryQuery={page.directoryQuery} mobile={mobile} />;

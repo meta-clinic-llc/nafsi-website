@@ -30,6 +30,13 @@ export function normalizeRecommendations(pages) {
       if (!catalogue[id]) throw new Error(`Missing observed recommendation ${id}`);
     }
     ascs.data.recommendationIds = ids;
+    // Separately observed WordPress mobile response on 2026-12-06. This is
+    // a fixed snapshot; the source may return a different order later.
+    const mobileIds = ['3190', '881', '883', '885', '873', '874'].map(id => `Card1027:${id}`);
+    for (const id of mobileIds) {
+      if (!catalogue[id]) throw new Error(`Missing observed mobile recommendation ${id}`);
+    }
+    ascs.data.mobileRecommendationIds = mobileIds;
   }
   return { catalogue, pages: normalized };
 }
