@@ -1,0 +1,614 @@
+{
+  "en": [
+    {
+      "id": "6ade6dcace2302c21fb79967",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Ayesha Abdulla                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            1 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                EN, AR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/f6d5b856573a45b2cec0.png",
+        "alt": "Ayesha Abdulla",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a686d90df2787af76ec31a9",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Ayesha Ali                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            2 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                AR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/d860ca05bfbaba42b6b9.png",
+        "alt": "Ayesha Ali",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "665aeddc023d0b1a2f5bbcfd",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Dana Ihsan                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Senior Consultant Psychiatrist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            16 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                AR, EN                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/2e6805126ae71edc8e85.png",
+        "alt": "Dana Ihsan",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6acdd5c680bd05527160fe3e",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Dr Layth                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Consultant Psychiatrist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            25 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                EN, AR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/310d807e408bebdc7fb3.png",
+        "alt": "Dr Layth",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a35110ddf2787af76ec31a1",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Fatima Abu                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            2 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                EN, AR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/811da7198ab308f4bcb7.png",
+        "alt": "Fatima Abu",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6640d952fb71e306c5c8489a",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Greta Lomurno                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            15 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                IT, EN                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/cd8fbffcdefa455e3cf0.png",
+        "alt": "Greta Lomurno",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "66fc02eeb5ed104fd0b915ea",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Haifa Bitar                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            13 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                AR, EN, FR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/06ff7b502c1f99d870b6.png",
+        "alt": "Haifa Bitar",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a9ee2c40e6d54331df3fb74",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                                    Hanadi Alsallakh                                                "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                                    Clinical Psychologist                                                 "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                            10 yrs\n                                                        "
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "\n                                                                EN, AR                                                            "
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "Learn More"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/86435ce8aa693e379d8a.png",
+        "alt": "Hanadi Alsallakh",
+        "loading": "lazy"
+      }
+    }
+  ],
+  "ar": [
+    {
+      "id": "6ade6dcace2302c21fb79967",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        عائشة عبدالله                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        معالجة نفسيه اكلينيكيه                                     "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "1 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "EN، AR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/f6d5b856573a45b2cec0.png",
+        "alt": "عائشة عبدالله",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a686d90df2787af76ec31a9",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        عائشه علي الجابري                                     "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        اخصائية نفسية                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "2 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "AR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/d860ca05bfbaba42b6b9.png",
+        "alt": "عائشه علي الجابري ",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "665aeddc023d0b1a2f5bbcfd",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        دانا إحسان                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        استشاري أول                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "16 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "AR، EN"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/2e6805126ae71edc8e85.png",
+        "alt": "دانا إحسان",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6acdd5c680bd05527160fe3e",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        د. ليث صاحب                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        طبيب نفسي استشاري                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "25 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "EN، AR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/310d807e408bebdc7fb3.png",
+        "alt": "د. ليث صاحب",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a35110ddf2787af76ec31a1",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        فاطمة أبو حليقة                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        أخصائية علم نفس إكلينيكي                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "2 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "EN، AR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/811da7198ab308f4bcb7.png",
+        "alt": "فاطمة أبو حليقة",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6640d952fb71e306c5c8489a",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        غريتا لومورنو                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        أخصائي نفسي إكلينيكي                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "15 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "IT، EN"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/cd8fbffcdefa455e3cf0.png",
+        "alt": "غريتا لومورنو",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "66fc02eeb5ed104fd0b915ea",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        هيفاء بيطار                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        أخصائية علم النفس                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "13 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "AR، EN، FR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/06ff7b502c1f99d870b6.png",
+        "alt": "هيفاء بيطار",
+        "loading": "lazy"
+      }
+    },
+    {
+      "id": "6a9ee2c40e6d54331df3fb74",
+      "name": {
+        "tag": "h3",
+        "attrs": {
+          "className": "therapist-name"
+        },
+        "text": "\n                                        هنادي الصلاخ                                    "
+      },
+      "title": {
+        "tag": "p",
+        "attrs": {
+          "className": "therapist-title"
+        },
+        "text": "\n                                        اخصائية علم نفس اكلينكي                                    "
+      },
+      "experience": {
+        "tag": "span",
+        "attrs": {},
+        "text": "10 سنة"
+      },
+      "languages": {
+        "tag": "span",
+        "attrs": {},
+        "text": "EN، AR"
+      },
+      "button": {
+        "tag": "span",
+        "attrs": {},
+        "text": "قراءة المزيد"
+      },
+      "portrait": {
+        "decoding": "async",
+        "src": "/vendor/86435ce8aa693e379d8a.png",
+        "alt": "هنادي الصلاخ",
+        "loading": "lazy"
+      }
+    }
+  ]
+}

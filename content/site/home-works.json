@@ -1,0 +1,38 @@
+{
+  "en": [
+    {
+      "title": "\n\t\t\t\t\t\t\tBrowse and Filter Recommended Therapists\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tReady to find your match? Filter our licensed therapists by specialization, language, gender, and experience, and review their profiles and ratings before you decide.\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tSelect Your Preferred Date and Time\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tBusy schedule? Pick from up to eight daily slots that fit your day and book your session instantly, with no waiting and no hassle.\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tAttend Your Sessions\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tWherever you are? Connect securely with your therapist anytime through the app, using biometric login for fast, private access and full confidentiality throughout.\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tTrack Your Mood and Progress\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tWant to see growth? Log your mood each day to receive personalized tips and follow your psychological progress, earning rewards as you build healthier habits.\t\t\t\t\t"
+    }
+  ],
+  "ar": [
+    {
+      "title": "\n\t\t\t\t\t\t\tتصفّح واختر المعالج المناسب لك\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tهل أنت مستعد للعثور على الاختيار الأمثل؟\nاستعرض قائمة المعالجين المرخّصين، وقم بتصنيف النتائج حسب التخصص واللغة والجنس والخبرة، واطّلع على ملفاتهم وتقييماتهم قبل اتخاذ قرارك.\n\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tاختر الموعد والوقت المناسبين لك\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tجدولك مزدحم؟\nاختر من بين ما يصل إلى ثمانية مواعيد يومية تناسب وقتك، واحجز جلستك فوراً بدون انتظار أو تعقيد.\n\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tاحضر جلساتك أينما كنت\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tأينما كنت، نحن معك.\nتواصل مع معالجك بأمان في أي وقت عبر التطبيق، باستخدام تسجيل الدخول بالبصمة أو التعرف الحيوي، للوصول السريع والخاص مع الحفاظ الكامل على السرية والخصوصية.\n\t\t\t\t\t"
+    },
+    {
+      "title": "\n\t\t\t\t\t\t\tتابع حالتك المزاجية وتقدّمك\t\t\t\t\t\t",
+      "description": "\n\t\t\t\t\t\tهل ترغب في رؤية تطورك؟\nسجّل حالتك المزاجية يوميًا لتحصل على نصائح مخصصة، وتابع تقدّمك النفسي، واكسب مكافآت أثناء بناء عادات صحية أكثر.\n\t\t\t\t\t"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+.nf-content-mobile { display:none }
+.nf-article-toolbar { display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px;min-height:47px }
+.nf-article-toolbar a,.nf-article-toolbar button { display:inline-flex;align-items:center;gap:8px;border:0;padding:0;min-height:44px;background:transparent;font-size:16px;font-weight:400 }
+.nf-article-toolbar .nf-share svg { width:18px;height:18px }
+[dir=rtl] .nf-article-toolbar a span { transform:scaleX(-1) }
+.nf-news-article .nf-article { max-width:1120px;padding-top:104px }
+.nf-news-article .nf-home-news h2 { font-size:48px;font-weight:400;line-height:1.3 }
+.nf-article-hero { display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 8px 24px #0002 }
+.nf-article h1 { font-size:34px;font-weight:400;line-height:1.4;margin:20px 0 }
+.nf-rich-text { font-size:20px;font-weight:300;line-height:1.65;color:#4d4d4d;overflow-wrap:anywhere }
+.nf-rich-text p { margin:0 0 20px }
+.nf-rich-text h2,.nf-rich-text h3 { color:#1e293b;font-size:24px;font-weight:600;line-height:1.3;margin:28px 0 20px }
+.nf-rich-text strong { font-weight:600 }
+.nf-rich-text a { color:#398d94;text-decoration:underline }
+.nf-rich-text ul,.nf-rich-text ol { padding-inline-start:32px;margin:0 0 20px }
+.nf-rich-text img { width:100%;height:auto }
+.nf-recommendations { padding-top:80px;padding-bottom:64px;text-align:center }
+.nf-recommendations>h2 { font-size:48px;line-height:1.4;font-weight:500;margin:20px 0 40px }
+.nf-eyebrow { color:#50a8ab;background:#ecf6f4;border-radius:12px;padding:10px 20px;display:inline-block }
+.nf-carousel { min-width:0;position:relative }
+.nf-carousel-track { display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:12px 0 20px;align-items:stretch }
+.nf-carousel-track::-webkit-scrollbar { display:none }
+.nf-carousel-track>* { flex:0 0 calc((100% - 64px)/3);min-width:0;scroll-snap-align:start }
+.nf-carousel-controls { display:flex;justify-content:center;gap:12px;padding:12px }
+.nf-carousel-controls button { background:#fff;border:1px solid #ccc;border-radius:30px;min-width:44px;min-height:44px;padding:8px 16px }
+.nf-article-card { background:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:24px;text-align:start;min-width:0 }
+.nf-article-card-image { position:relative;display:block }
+.nf-article-card-image img { display:block;width:100%;height:296px;object-fit:cover;border-radius:20px }
+.nf-article-card-image>span { position:absolute;inset-block-start:16px;inset-inline-end:16px;background:#2227;color:white;padding:5px 10px;border-radius:25px;font-size:12px }
+.nf-article-card h3 { font-size:14px;font-weight:400;line-height:16px }
+.nf-read { border:1px solid #999;border-radius:16px;text-align:center;padding:8px 16px;margin-top:auto;font-size:16px;line-height:24px }
+.nf-listing { padding-bottom:64px }
+.nf-listing>header { margin-bottom:27px }
+.nf-listing h2 { font-size:48px;line-height:66px;font-weight:400;margin-bottom:8px }
+.nf-listing>header p { font-size:20px;font-weight:300;line-height:26px }
+.nf-listing .nf-article-card { gap:16px }
+.nf-listing .nf-article-card-image img { height:280px }
+.nf-article-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 20px }
+.nf-pagination { display:flex;gap:20px;justify-content:center;margin-top:40px }
+.nf-pagination>* { padding:8px 16px;border:1px solid #ddd;min-width:44px }
+.nf-pagination>[aria-current] { background:#222;color:white }
+.nf-archive { max-width:1200px;margin:64px auto;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#334155 }
+.nf-archive>header { padding:48px;background:white;margin-bottom:32px }
+.nf-archive h1 { font-size:32px;font-weight:600;line-height:1.4;color:#1e293b;margin-bottom:4px }
+.nf-archive .nf-article-grid { gap:32px }
+.nf-archive-card { border-radius:0;gap:12px;box-shadow:0 1px 4px #0001 }
+.nf-archive-card .nf-article-card-image { margin:-24px -24px 8px }
+.nf-archive-card .nf-article-card-image img { border-radius:0;height:auto;aspect-ratio:1.6;object-fit:cover }
+.nf-archive-card h3 { font-size:20px;line-height:26px;font-weight:600;color:#1e293b }
+.nf-archive-card p { font-size:16px;line-height:1.65 }
+.nf-card-category,.nf-archive-date { color:#475569 }
+.nf-legal { padding-bottom:48px }
+.nf-legal h1 { font-size:43px;line-height:1.65;font-weight:400;margin-bottom:8px }
+.nf-legal .nf-rich-text { font-size:16px;font-weight:400 }
+[dir=rtl] .nf-article h1 { line-height:1.6 }
+[dir=rtl] .nf-article-card h3 { line-height:1.6 }
+@media(max-width:1024px) {
+  .nf-carousel-track>* { flex-basis:calc((100% - 32px)/2) }
+  .nf-archive { margin-inline:24px }
+}
+@media(max-width:767px) {
+  .nf-content-desktop { display:none }
+  .nf-content-mobile { display:block }
+  .nf-news-article .nf-article { padding:78px clamp(16px,9.87vw,38.5px) 0 }
+  .nf-news-article .nf-home-news h2 { font-size:30px }
+  .nf-article-toolbar { min-height:44px;margin-bottom:8px }
+  .nf-article-toolbar a,.nf-article-toolbar button { font-size:16px;color:#777 }
+  .nf-article-toolbar .nf-share svg { width:14px;height:14px }
+  .nf-article h1 { font-size:24px;line-height:1.4;margin:20px 0 }
+  .nf-rich-text h2,.nf-rich-text h3 { font-size:18.24px }
+  .nf-recommendations { padding-top:40px;padding-bottom:32px }
+  .nf-recommendations>h2 { font-size:32px;margin:20px 0 }
+  .nf-eyebrow { font-size:14px }
+  .nf-carousel-track>* { flex-basis:100% }
+  .nf-article-grid { grid-template-columns:1fr;gap:32px }
+  .nf-listing h2 { font-size:24px;line-height:27px }
+  .nf-listing>header p { font-size:14px;line-height:20px }
+  .nf-listing>header { margin-bottom:18px }
+  .nf-archive { margin:0 auto;padding:58.368px 0;width:96%;font-size:14.592px }
+  .nf-archive>header { padding:43.776px;margin-bottom:29.184px }
+  .nf-archive h1 { font-size:29.184px }
+  .nf-archive .nf-article-grid { margin-inline:14.592px;gap:29.184px }
+  .nf-archive-card { padding:21.888px }
+  .nf-archive-card h3 { font-size:18.24px;line-height:23.712px }
+  .nf-archive-card p { font-size:14.592px }
+  .nf-archive-card .nf-article-card-image { margin:-21.888px -21.888px 8px }
+  .nf-legal h1 { font-size:24px;line-height:1.3;margin-bottom:8px }
+  .nf-legal .nf-rich-text { font-size:16px }
+}

@@ -1,0 +1,511 @@
+{
+  "notice": "Observed snapshots only. Order can change; this is not a live feed. Images and layout were not verified by the HTML comparison.",
+  "pages": {
+    "P2347": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2365",
+        "Card2362:2367",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2349": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2351": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2353": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2355": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2361",
+        "Card2362:2365",
+        "Card2362:2367",
+        "Card2362:2347",
+        "Card2362:2349"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2357": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2367",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2359": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2361": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2361",
+        "Card2362:2365",
+        "Card2362:2367",
+        "Card2362:2347",
+        "Card2362:2349"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2365": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2367": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P3190": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P3195": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P873": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P874": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P875": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:876",
+        "Card1027:877",
+        "Card1027:878",
+        "Card1027:879",
+        "Card1027:881"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P876": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:876",
+        "Card1027:877",
+        "Card1027:878",
+        "Card1027:879",
+        "Card1027:881"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P877": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P878": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P879": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P881": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P883": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P885": {
+      "desktop": [
+        "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    }
+  }
+}

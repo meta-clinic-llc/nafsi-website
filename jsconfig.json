@@ -1,0 +1,6 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": { "@payload-config": ["./payload.config.mjs"] }
+  }
+}

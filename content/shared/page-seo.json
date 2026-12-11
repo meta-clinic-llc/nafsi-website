@@ -1,0 +1,74 @@
+{
+  "/": {
+    "title": "Online Therapy UAE | Psychologists & Psychiatrists | Nafsi",
+    "description": "Private video sessions with licensed psychologists and psychiatrists in English or Arabic, on a DHA-licensed platform. Find your therapist today.",
+    "h1": "Feel better with Nafsi."
+  },
+  "/ar/": {
+    "title": "علاج نفسي اونلاين في الإمارات | معالجون مرخّصون | نفسي",
+    "description": "جلسات علاج نفسي اونلاين بالفيديو مع أخصائيين وأطباء نفسيين مرخّصين، بالعربية أو الإنجليزية، على منصة مرخّصة من هيئة الصحة بدبي. اختر معالجك اليوم.",
+    "h1": "علاج نفسي اونلاين في الإمارات"
+  },
+  "/therapists/": {
+    "title": "Find a Therapist in the UAE | Online Sessions | Nafsi",
+    "description": "Browse licensed psychologists and psychiatrists by specialty and language, including Arabic, French, Hindi and Urdu. Read their profiles, then book.",
+    "h1": "Find a therapist in the UAE"
+  },
+  "/ar/المعالجون/": {
+    "title": "ابحث عن معالج نفسي في الإمارات | جلسات اونلاين | نفسي",
+    "description": "تصفّح أخصائيين وأطباء نفسيين مرخّصين حسب التخصص واللغة، ومنهم معالجون يتحدثون العربية. اطّلع على ملفاتهم واحجز جلستك اونلاين.",
+    "h1": "ابحث عن معالج نفسي في الإمارات"
+  },
+  "/articles/": {
+    "h1": "Mental health articles",
+    "cardHeading": "h3"
+  },
+  "/ar/المدونات/": {
+    "title": "مقالات ونصائح في الصحة النفسية | نفسي",
+    "description": "مقالات ونصائح عملية عن القلق والاكتئاب والعلاقات والعلاج النفسي اونلاين، تساعدك على فهم مشاعرك والاعتناء بصحتك النفسية.",
+    "h1": "مقالات الصحة النفسية",
+    "cardHeading": "h3"
+  },
+  "/are-online-therapy-sessions-effective/": {
+    "title": "Is Online Therapy Effective? Benefits and Limits | Nafsi",
+    "description": "How online therapy works, what it can help with, its advantages and challenges, and how to get the most from video sessions with a licensed therapist."
+  },
+  "/ar/هل-جلسات-العلاج-النفسي-عبر-الإنترنت-فع/": {
+    "title": "هل العلاج النفسي اونلاين فعّال؟ المزايا والتحديات | نفسي",
+    "description": "كيف يعمل العلاج النفسي عبر الإنترنت، وما الخدمات التي يقدمها، وما مزاياه وتحدياته، مع نصائح للاستفادة القصوى من جلساتك مع معالج مرخّص."
+  },
+  "/what-to-expect-in-your-first-online-therapy-session/": {
+    "title": "Your First Online Therapy Session: What to Expect | Nafsi",
+    "description": "What happens in a first online therapy or psychiatry session, how to prepare, and the benefits and limits of video sessions compared with in-person care."
+  },
+  "/ar/ما-الذي-يجب-أن-تتوقعه-في-جلستك-الأولى-من/": {
+    "title": "جلستك الأولى في العلاج النفسي اونلاين: ماذا تتوقع؟ | نفسي",
+    "description": "ماذا يحدث في جلستك الأولى مع أخصائي أو طبيب نفسي عبر الإنترنت، وكيف تستعد لها، وما مزايا الجلسات بالفيديو وتحدياتها مقارنةً بالجلسات الحضورية."
+  },
+  "/how-to-choose-the-right-therapist-in-dubai-uae/": {
+    "title": "How to Choose a Therapist in Dubai & the UAE | Nafsi",
+    "description": "What to check before you book: licensing, experience, specialty, language and approach, plus practical steps to choose the right therapist in the UAE."
+  },
+  "/ar/كيف-تختار-الأخصائي-النفسي-المناسب-في-د/": {
+    "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟ | نفسي",
+    "description": "ما الذي يجب التحقق منه قبل الحجز: الترخيص والخبرة والتخصص واللغة وأسلوب العلاج، مع خطوات عملية لاختيار الأخصائي النفسي المناسب في الإمارات."
+  },
+  "/10-daily-habits-to-improve-your-mental-health/": {
+    "title": "10 Daily Habits to Improve Your Mental Health | Nafsi",
+    "description": "Ten simple daily habits that support your mental health, how to stick to them, and the signs that it's time to talk to a mental health professional."
+  },
+  "/ar/10-عادات-يومية-لتحسين-صحتك-النفسية/": {
+    "title": "10 عادات يومية لتحسين صحتك النفسية | نفسي",
+    "description": "عشر عادات يومية بسيطة تدعم صحتك النفسية، وكيف تلتزم بها، والعلامات التي تعني أن الوقت قد حان للتحدث مع مختص في الصحة النفسية."
+  },
+  "/privacy-policy/": {
+    "title": "Privacy Policy | Nafsi Health",
+    "description": "How Nafsi Health collects, uses and protects your personal and health information when you use our website and app.",
+    "h1": "Privacy policy"
+  },
+  "/terms-conditions/": {
+    "title": "Terms & Conditions | Nafsi Health",
+    "description": "The terms that apply when you use the Nafsi Health website and app to find a therapist and book online sessions.",
+    "h1": "Terms and conditions"
+  }
+}

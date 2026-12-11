@@ -1,0 +1,347 @@
+{
+  "en": {
+    "widgets": {
+      "ea95af3": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-ea95af3 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading",
+          "data-id": "ea95af3",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Turn Workforce Wellbeing Into Measurable Business Outcomes"
+      },
+      "0a897e6": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-0a897e6 elementor-widget elementor-widget-heading",
+          "data-id": "0a897e6",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Users Mood"
+      },
+      "02d3e09": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-02d3e09 elementor-widget elementor-widget-heading",
+          "data-id": "02d3e09",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Engagement"
+      },
+      "2cde53b": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-2cde53b elementor-widget elementor-widget-text-editor",
+          "data-id": "2cde53b",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "Sessions booked vs. Active users"
+      },
+      "860ee95": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-860ee95 elementor-widget elementor-widget-heading",
+          "data-id": "860ee95",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Users Mood"
+      },
+      "dd562d0": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-dd562d0 elementor-widget elementor-widget-heading",
+          "data-id": "dd562d0",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Engagement"
+      },
+      "067dcfa": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-067dcfa elementor-widget elementor-widget-text-editor",
+          "data-id": "067dcfa",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "Sessions booked vs. Active users"
+      },
+      "93beeba": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-93beeba elementor-hidden-mobile elementor-widget elementor-widget-heading",
+          "data-id": "93beeba",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Turn Workforce Wellbeing Into Measurable Business Outcomes"
+      },
+      "c75313b": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-c75313b elementor-widget elementor-widget-text-editor",
+          "data-id": "c75313b",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "Track engagement, mood, risk signals, and intervention impact across departments, in real time."
+      },
+      "4a2ff2e": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-4a2ff2e elementor-widget elementor-widget-text-editor",
+          "data-id": "4a2ff2e",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "Trusted by organizations around the world"
+      },
+      "d3eae72": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-d3eae72 headi elementor-widget elementor-widget-heading",
+          "data-id": "d3eae72",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Learn More"
+      }
+    },
+    "links": {
+      "e9b62b7": "https://business.nafsihealth.com/"
+    }
+  },
+  "ar": {
+    "widgets": {
+      "9877372": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-9877372 elementor-widget elementor-widget-text-editor",
+          "data-id": "9877372",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "موثوق به من قِبل المؤسسات حول العالم"
+      },
+      "f26e124": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-f26e124 elementor-widget elementor-widget-heading",
+          "data-id": "f26e124",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "حوّل رفاهية الموظفين إلى نتائج أعمال قابلة للقياس."
+      },
+      "0911b13": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-0911b13 elementor-widget elementor-widget-text-editor",
+          "data-id": "0911b13",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "تابع مستويات التفاعل والحالة المزاجية ومؤشرات المخاطر وأثر التدخلات في جميع الأقسام، لحظة بلحظة."
+      },
+      "abf966f": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-abf966f headi elementor-widget elementor-widget-heading",
+          "data-id": "abf966f",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "للمزيد"
+      },
+      "0a897e6": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-0a897e6 elementor-widget elementor-widget-heading",
+          "data-id": "0a897e6",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "حالة مزاج المستخدمين"
+      },
+      "02d3e09": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-02d3e09 elementor-widget elementor-widget-heading",
+          "data-id": "02d3e09",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "التفاعل"
+      },
+      "2cde53b": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-2cde53b elementor-widget elementor-widget-text-editor",
+          "data-id": "2cde53b",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "عدد الجلسات المحجوزة مقارنةً بعدد المستخدمين النشطين."
+      },
+      "860ee95": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-860ee95 elementor-widget elementor-widget-heading",
+          "data-id": "860ee95",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Users Mood"
+      },
+      "dd562d0": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-dd562d0 elementor-widget elementor-widget-heading",
+          "data-id": "dd562d0",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "Engagement"
+      },
+      "067dcfa": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-067dcfa elementor-widget elementor-widget-text-editor",
+          "data-id": "067dcfa",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "Sessions booked vs. Active users"
+      },
+      "93beeba": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-93beeba elementor-widget elementor-widget-heading",
+          "data-id": "93beeba",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "حوّل رفاهية الموظفين إلى نتائج أعمال قابلة للقياس."
+      },
+      "c75313b": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-c75313b elementor-widget elementor-widget-text-editor",
+          "data-id": "c75313b",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "تابع مستويات التفاعل والحالة المزاجية ومؤشرات المخاطر وأثر التدخلات في جميع الأقسام، لحظة بلحظة."
+      },
+      "4a2ff2e": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-4a2ff2e elementor-widget elementor-widget-text-editor",
+          "data-id": "4a2ff2e",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "text-editor.default"
+        },
+        "tag": "p",
+        "contentAttrs": {},
+        "text": "موثوق به من قِبل المؤسسات حول العالم"
+      },
+      "d3eae72": {
+        "wrapper": {
+          "className": "elementor-element elementor-element-d3eae72 headi elementor-widget elementor-widget-heading",
+          "data-id": "d3eae72",
+          "data-element_type": "widget",
+          "data-e-type": "widget",
+          "data-widget_type": "heading.default"
+        },
+        "tag": "h2",
+        "contentAttrs": {
+          "className": "elementor-heading-title elementor-size-default"
+        },
+        "text": "للمزيد"
+      }
+    },
+    "links": {
+      "7a601d1": "https://business.nafsihealth.com/",
+      "e9b62b7": "https://business.nafsihealth.com/"
+    }
+  }
+}

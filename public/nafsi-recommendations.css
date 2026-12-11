@@ -1,0 +1,77 @@
+:is(.elementor-1802, .elementor-2384) .elementor-widget-loop-carousel {
+  --nafsi-slide-width: calc((100% - 64px) / 3);
+}
+:is(.elementor-1802, .elementor-2384) .elementor-widget-loop-carousel.elementor-element.elementor-element-ccc9e01 {
+  padding-bottom: 60px;
+}
+:is(.elementor-1802, .elementor-2384) .swiper:not(.swiper-initialized) {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+:is(.elementor-1802, .elementor-2384) .swiper:not(.swiper-initialized)::-webkit-scrollbar {
+  display: none;
+}
+:is(.elementor-1802, .elementor-2384) .swiper:not(.swiper-initialized) > .swiper-wrapper {
+  display: flex;
+  gap: 32px;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  overflow: visible;
+}
+:is(.elementor-1802, .elementor-2384) .swiper:not(.swiper-initialized) .swiper-slide {
+  flex: 0 0 var(--nafsi-slide-width);
+  width: var(--nafsi-slide-width);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.nafsi-recommendation-controls {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  color: #222;
+  font: 14px "Readex Pro", sans-serif;
+}
+.nafsi-recommendation-controls button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid #cacbcc;
+  border-radius: 50%;
+  color: #222;
+  background: #fff;
+  box-shadow: none;
+  font: inherit;
+  cursor: pointer;
+}
+.nafsi-recommendation-controls button:hover {
+  background: #e0f7f7;
+  border-color: #25a6aa;
+}
+.nafsi-recommendation-controls button:focus-visible {
+  outline: 2px solid #25a6aa;
+  outline-offset: 3px;
+}
+.nafsi-recommendation-controls [hidden] { display: none; }
+.nafsi-recommendation-count { min-width: 42px; text-align: center; direction: ltr; }
+@media (max-width: 1024px) {
+  :is(.elementor-1802, .elementor-2384) .elementor-widget-loop-carousel {
+    --nafsi-slide-width: calc((100% - 32px) / 2);
+  }
+}
+@media (max-width: 767px) {
+  :is(.elementor-1802, .elementor-2384) .elementor-widget-loop-carousel {
+    --nafsi-slide-width: 100%;
+  }
+}

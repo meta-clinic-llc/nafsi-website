@@ -1,0 +1,329 @@
+{
+  "en": {
+    "8773041": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-8773041 elementor-widget elementor-widget-text-editor",
+        "data-id": "8773041",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": "p",
+      "contentAttrs": {},
+      "text": "Stay updated with the latest insights and breakthroughs in mental health."
+    },
+    "d3c9751": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-d3c9751 elementor-widget elementor-widget-heading",
+        "data-id": "d3c9751",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "News & Media Spotlight"
+    },
+    "1c67dbd": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-1c67dbd elementor-widget elementor-widget-heading",
+        "data-id": "1c67dbd",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Our Recent Articles"
+    },
+    "4013c0e": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-4013c0e elementor-widget elementor-widget-text-editor",
+        "data-id": "4013c0e",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": "p",
+      "contentAttrs": {},
+      "text": "At Nafsi Health Blog, we share authentic recovery journeys and evidence-based mental wellness strategies."
+    },
+    "e1023cd": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-e1023cd headi elementor-widget elementor-widget-heading",
+        "data-id": "e1023cd",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "See More Articles"
+    },
+    "466e0b5": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-466e0b5 headi elementor-widget elementor-widget-heading",
+        "data-id": "466e0b5",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "See More Articles"
+    },
+    "44c250d": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-44c250d elementor-hidden-mobile elementor-widget elementor-widget-heading",
+        "data-id": "44c250d",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Everything you need to know"
+    },
+    "6b81d35": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-6b81d35 elementor-widget elementor-widget-heading",
+        "data-id": "6b81d35",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Still Have Questions ?"
+    },
+    "3f63843": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-3f63843 elementor-widget elementor-widget-text-editor",
+        "data-id": "3f63843",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": null,
+      "text": "\n\t\t\t\t\t\t\t\t\tFeel free to chat with our friendly team anytime —we’re here to help!\t\t\t\t\t\t\t\t"
+    },
+    "488f8cc": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-488f8cc headi elementor-widget elementor-widget-heading",
+        "data-id": "488f8cc",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Get in Touch"
+    },
+    "10aa041": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-10aa041 headi elementor-widget elementor-widget-heading",
+        "data-id": "10aa041",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Get in Touch"
+    },
+    "f4d6507": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-f4d6507 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading",
+        "data-id": "f4d6507",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "Everything you need to know"
+    }
+  },
+  "ar": {
+    "8773041": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-8773041 elementor-widget elementor-widget-text-editor",
+        "data-id": "8773041",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": "p",
+      "contentAttrs": {},
+      "text": " ابقَ على اطلاع بأحدث الرؤى والتطورات في مجال الصحة النفسية."
+    },
+    "d3c9751": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-d3c9751 elementor-widget elementor-widget-heading",
+        "data-id": "d3c9751",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "آخر الأخبار والتغطية الإعلامية"
+    },
+    "1c67dbd": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-1c67dbd elementor-widget elementor-widget-heading",
+        "data-id": "1c67dbd",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "أحدث مقالاتنا"
+    },
+    "4013c0e": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-4013c0e elementor-widget elementor-widget-text-editor",
+        "data-id": "4013c0e",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": "p",
+      "contentAttrs": {},
+      "text": "في مدونة نفسي هيلث، نشارك قصصًا حقيقية عن التعافي، واستراتيجيات مدروسة علمياً لتعزيز الصحة النفسية."
+    },
+    "e1023cd": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-e1023cd headi elementor-widget elementor-widget-heading",
+        "data-id": "e1023cd",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "عرض المزيد من المقالات"
+    },
+    "466e0b5": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-466e0b5 headi elementor-widget elementor-widget-heading",
+        "data-id": "466e0b5",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "عرض المزيد من المقالات"
+    },
+    "44c250d": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-44c250d elementor-hidden-mobile elementor-widget elementor-widget-heading",
+        "data-id": "44c250d",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "كل ما تحتاج إلى معرفته"
+    },
+    "6b81d35": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-6b81d35 elementor-widget elementor-widget-heading",
+        "data-id": "6b81d35",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "هل لديك أي أسئلة أخرى؟ "
+    },
+    "3f63843": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-3f63843 elementor-widget elementor-widget-text-editor",
+        "data-id": "3f63843",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "text-editor.default"
+      },
+      "tag": "p",
+      "contentAttrs": {},
+      "text": "لا تتردد في التواصل مع فريقنا في أي وقت، فنحن هنا لمساعدتك."
+    },
+    "488f8cc": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-488f8cc headi elementor-widget elementor-widget-heading",
+        "data-id": "488f8cc",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "تواصل معنا"
+    },
+    "ee3a35e": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-ee3a35e headi elementor-widget elementor-widget-heading",
+        "data-id": "ee3a35e",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "تواصل معنا"
+    },
+    "f4d6507": {
+      "wrapper": {
+        "className": "elementor-element elementor-element-f4d6507 elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-heading",
+        "data-id": "f4d6507",
+        "data-element_type": "widget",
+        "data-e-type": "widget",
+        "data-widget_type": "heading.default"
+      },
+      "tag": "h2",
+      "contentAttrs": {
+        "className": "elementor-heading-title elementor-size-default"
+      },
+      "text": "كل ما تحتاج إلى معرفته"
+    }
+  }
+}

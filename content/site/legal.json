@@ -1,0 +1,850 @@
+{
+  "ContentP1863": [
+    {
+      "id": "27faceb",
+      "blocks": [
+        {
+          "text": " "
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "Privacy Policy"
+            }
+          ]
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "id": "cfa3ee1",
+      "blocks": [
+        {
+          "text": " "
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "Welcome to www.nafsihealth.com (“we,” “our,” or “us”)."
+            },
+            {
+              "tag": "span",
+              "attrs": {
+                "style": "font-size: 16px; font-style: inherit; color: #000000;"
+              },
+              "children": [
+                {
+                  "text": " We value your privacy and are committed to protecting your personal information. This Telehealth Privacy Policy outlines our practices concerning the collection, use, disclosure, and protection of your personal information when you access and use our telehealth services through our website or mobile application (collectively, the “Service”)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "By using our Service, you consent to the practices described in this Telehealth Privacy Policy. If you do not agree with the terms of this policy, please do not access or use our Service."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "1. Information We Collect"
+            }
+          ]
+        },
+        {
+          "tag": "h4",
+          "attrs": {},
+          "children": [
+            {
+              "text": "1.1. Personal Information"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Contact Information:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Your name, email address, phone number, and other contact details."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Demographic Information:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Such as your age, gender, date of birth, and location."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Medical Information:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Information about your health condition, medical history and other medical data that you provide to our healthcare professionals during telehealth consultations."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Payment Information:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Billing and payment details, including credit card or other payment method information."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Communications:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Any information that you provide when you contact us or our healthcare professionals through the Service."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "h4",
+          "attrs": {},
+          "children": [
+            {
+              "text": "1.2. Non-Personal Information"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "We may also collect non-personal information about your interactions with the Service. This information may include your device information, IP address, browser type, and cookies, which are discussed in detail in our Cookie Policy, available at www.nafsihealth.com/cookies."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "2. How We Use Your Information"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "a) Providing Telehealth Services:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To connect you with our healthcare professionals for telehealth consultations and related services."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "b) Communication:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To respond to your inquiries, provide updates about our services, and send administrative messages."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "c) Improving Our Service:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To analyze and improve our Service’s functionality, content, and user experience."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "d) Payment Processing:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To process payments for services rendered."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "e) Legal Compliance:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To comply with applicable laws and regulations."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "3. How We Share Your Information"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "a) With Healthcare Professionals:"
+                    }
+                  ]
+                },
+                {
+                  "text": " To facilitate telehealth consultations, we may share your medical information with our licensed healthcare professionals who are involved in providing you with the requested services."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "b) Service Providers:"
+                    }
+                  ]
+                },
+                {
+                  "text": " We may share your information with third-party service providers who assist us in operating our Service, processing payments, or providing other related services."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "c) Legal Compliance:"
+                    }
+                  ]
+                },
+                {
+                  "text": " We may disclose your information if required by law or in response to a valid legal process, such as a court order."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "4. Security of Your Information"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "We take reasonable measures to safeguard your personal information against unauthorized access, disclosure, or alteration. However, no method of transmission over the internet or electronic storage is 100% secure. While we strive to protect your personal information, we cannot guarantee its absolute security."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "5. Data Retention"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "We retain your personal and medical information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Medical Records:"
+                    }
+                  ]
+                },
+                {
+                  "text": " Clinical and health data collected during consultations are retained in accordance with applicable healthcare laws and regulations regarding the storage of medical records."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Account Information:"
+                    }
+                  ]
+                },
+                {
+                  "text": " We retain your contact and account details for as long as your account is active or as needed to provide you with our Services."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attrs": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attrs": {},
+                  "children": [
+                    {
+                      "text": "Legal Compliance:"
+                    }
+                  ]
+                },
+                {
+                  "text": " We may also retain certain information as required to comply with our legal obligations, resolve disputes, and enforce our agreements."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "When your information is no longer required for these purposes, we will take commercially reasonable steps to securely delete or anonymize it."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "6. Your Choices and Rights"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "You have certain rights regarding your personal information, including the right to access, correct, or delete your data. If you wish to exercise any of these rights, please contact us at info[at]nafsihealth.com."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "7. Changes to this Privacy Policy"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "We may update this Telehealth Privacy Policy from time to time. The most current version will always be available on our website www.nafsihealth.com. We will notify you of any material changes through the Service or by other means."
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attrs": {},
+          "children": [
+            {
+              "text": "8. Contact Us"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "If you have any questions or concerns about this Telehealth Privacy Policy or our privacy practices, please contact us at info[at]nafsihealth.com."
+            }
+          ]
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ],
+  "ContentP1873": [
+    {
+      "id": "26ada16",
+      "blocks": [
+        {
+          "text": " "
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "Terms & Conditions"
+            }
+          ]
+        },
+        {
+          "text": " "
+        }
+      ]
+    },
+    {
+      "id": "8623cf2",
+      "blocks": [
+        {
+          "text": " "
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "The following terms and conditions apply to all users of the Nafsi website. By using the website, you agree to be bound by these terms and conditions."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "1- Description of Services"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "Nafsi offers online mental health consultations with licensed professionals. Our services are not a substitute for traditional in-person mental health care, and we recommend seeking medical attention if you are experiencing a mental health emergency."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "2- Eligibility"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "You must be at least 18 years old to use Nafsi’s services."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "3- Registration"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "To use our services, you must create an account with Nafsi. You must provide accurate and complete information when registering, including your name, contact information, and payment details. You are responsible for maintaining the security of your account information, including your username and password."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "text": "4- "
+            },
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "Payment"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "You will be charged for each mental health consultation session. Payment must be made in advance of the session."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "5- Cancellation and Refund Policy"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "If you need to cancel a consultation session, you must do so at least 24 hours in advance to receive a full refund. If you cancel within 24 hours of your scheduled session, you will not be eligible for a refund. Refunds may take up to 10 business days to process."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "6- Privacy Policy"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "Nafsi is committed to protecting the privacy of our users. We will not share your personal information with any third parties without your consent, except as required by law. For more information, please see Telehealth Privecy Policy Service"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "7- Limitation of Liability"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "Nafsi will not be liable for any damages, including but not limited to direct, indirect, incidental, punitive, and consequential damages, arising from the use of or inability to use our services. Our liability to you for any claim related to our services will be limited to the amount paid by you for the services."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "8- Indemnification"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "You agree to indemnify and hold Nafsi and its affiliates, officers, agents, and employees harmless from any claim or demand, including reasonable attorneys’ fees, arising out of your use of our services or your violation of these terms and conditions."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "9- Termination"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "We reserve the right to terminate your access to our services at any time, without cause or notice."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "10- Law and Regulations"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "I acknowledge that I have read and agree to the sharing of my health information through the Health Information Exchange System (NABIDH), in accordance with the regulations of the United Arab Emirates. These terms and conditions are governed by and construed in accordance with the laws of the United Arab Emirates."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "11- Consent for Telemedicine Consultation"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "I acknowledge that I have read consent telemedicine consultation and agree to participate in teleconsultation for the service(s)/procedure(s) mentioned."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attrs": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attrs": {},
+              "children": [
+                {
+                  "text": "12- Changes to Terms and Conditions"
+                }
+              ]
+            },
+            {
+              "tag": "br",
+              "attrs": {},
+              "children": []
+            },
+            {
+              "text": "Nafsi may update these terms and conditions from time to time without notice. The most current version of the terms and conditions can be found on our website. Your continued use of our services after any changes to these terms and conditions constitutes your acceptance of the changes."
+            }
+          ]
+        },
+        {
+          "text": " "
+        }
+      ]
+    }
+  ]
+}
