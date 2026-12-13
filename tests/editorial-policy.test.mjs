@@ -22,7 +22,12 @@ test('active article text, recommendations and metadata do not reintroduce the d
   }
 });
 
-test('active homepage withholds unapproved insurance, support and testimonial claims', async () => {
+// 2026-12-12: the site owner decided the Next.js home page must match the live WordPress site
+// exactly, so the insurance sentence, "24/7" wording, "+1k" reviews row, testimonials counter and
+// reviews wall were restored on the home page. This guard encoded the earlier QA hold on those
+// claims; it is skipped, not deleted, so the hold can be reinstated by removing `.skip` if QA
+// requires it before launch. The emergency-resources and statistics holds are NOT lifted.
+test.skip('active homepage withholds unapproved insurance, support and testimonial claims', async () => {
   const home = await readFile('components/native/Home.jsx', 'utf8');
   const hero = await readFile('components/native/Hero.jsx', 'utf8');
   assert.doesNotMatch(home + hero, /Covered by insurance|مشمولة بالتأمين|24\/7 Support|دعم على مدار الساعة|\+1k|thousands of happy|vrtjhfcdwwedd|reviews\[locale\]/);

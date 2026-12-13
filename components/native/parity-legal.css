@@ -1,0 +1,403 @@
+/* Parity overrides: legal pages. Values measured from the live WordPress site. Loaded after every other stylesheet. */
+
+/* ---------------------------------------------------------------- Legal pages (/privacy-policy/, /terms-conditions/) */
+/* The original legal pages sit on a white page, not the site-wide #f7f7f7. */
+body:has(.nf-legal),
+body:has(.nf-legal) .nf-site { background: #fff; }
+.nf-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 0;
+  padding-bottom: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.nf-legal h1 {
+  margin: 0;
+  font-size: 43px;
+  line-height: 1.65;
+  font-weight: 400;
+  color: #222;
+}
+.nf-legal .nf-rich-text {
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
+  color: #222;
+}
+.nf-legal .nf-rich-text p { margin: 0 0 1.6em; }
+/* The original sets part of the first paragraph in pure black at a fixed 16px. */
+.nf-legal .nf-rich-text p > span {
+  font-size: 16px;
+  color: #000;
+}
+.nf-legal .nf-rich-text h2,
+.nf-legal .nf-rich-text h3 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #1e293b;
+}
+.nf-legal .nf-rich-text h4 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #1e293b;
+}
+.nf-legal .nf-rich-text ul,
+.nf-legal .nf-rich-text ol {
+  margin: 1em 0;
+  padding-inline-start: 20px;
+}
+.nf-legal .nf-rich-text strong { font-weight: 700; }
+@media (max-width: 767px) {
+  .nf-legal { padding: 16px; }
+  .nf-legal h1 { font-size: 24px; }
+  .nf-legal .nf-rich-text { font-size: 14.592px; }
+  .nf-legal .nf-rich-text h2,
+  .nf-legal .nf-rich-text h3,
+  .nf-legal .nf-rich-text h4 { font-size: 18.24px; }
+}
+
+/* ================================================================ Inner-page header (every page except the home page)
+   The original uses a second header template on inner pages: same geometry as the home header, but with no dark
+   gradient behind it, a dark logo that sits 7px lower, and the same state at every scroll position. These rules
+   mirror the home header rules in parity-header-hero.css for pages without .nf-home. */
+/* ---------------------------------------------------------------- Inner-page header: shared by desktop and mobile */
+body:not(:has(.nf-home)) .nf-header .nf-header-inner {
+  max-width: none;
+  gap: 20px;
+  background-image: none;
+  animation: nf-header-slide .8s ease both;
+}
+body:not(:has(.nf-home)) .nf-header .nf-header-inner::before {
+  background: rgba(255, 255, 255, .15);
+  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(40px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+}
+/* Second sticky layer of the original inner-page header: a fixed 137px blur band under the bar that fades out below 55%.
+   It sits on the un-animated <header> itself; inside the animated bar Chromium would confine the blur to the bar. */
+body:not(:has(.nf-home)) .nf-header::before {
+  content: '';
+  position: fixed;
+  z-index: 49;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 137px;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(25px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+  pointer-events: none;
+}
+body:not(:has(.nf-home)) .nf-header .nf-logo { color: #222; }
+body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-logo { color: #fff; }
+body:not(:has(.nf-home)) .nf-header .nf-logo svg {
+  display: block;
+  width: 50px;
+  height: 50px;
+}
+
+/* ---------------------------------------------------------------- Inner-page header: desktop */
+@media (min-width: 768px) {
+  body:not(:has(.nf-home)) .nf-header,
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: 138px; }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner {
+    align-items: flex-start;
+    padding: 32px max(64px, calc((100% - 1536px) / 2));
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    flex: none;
+    width: 50px;
+    height: 57.4px;
+    margin-top: 17px;
+    transition: color .35s ease;
+  }
+  /* Wordmark that rises beside the mark while the mark is hovered. */
+  body:not(:has(.nf-home)) .nf-header .nf-logo-word {
+    position: absolute;
+    top: 2px;
+    inset-inline-start: 30px;
+    display: block;
+    width: 130px;
+    height: 34.2px;
+    opacity: 0;
+    transform: translateY(35px);
+    pointer-events: none;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-logo-word img {
+    position: absolute;
+    inset: 0;
+    width: 130px;
+    max-width: none;
+    height: auto;
+    transition: opacity .35s ease;
+  }
+  body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-logo-word-dark,
+  body:not(:has(.nf-home)) .nf-header[data-on-hero=false] .nf-logo-word-light { opacity: 0; }
+  body:not(:has(.nf-home)) .nf-header .nf-logo[data-word=in] .nf-logo-word { animation: nf-logo-word-in .4s cubic-bezier(.16, 1, .3, 1) forwards; }
+  body:not(:has(.nf-home)) .nf-header .nf-logo[data-word=out] .nf-logo-word { animation: nf-logo-word-out .4s cubic-bezier(.16, 1, .3, 1) forwards; }
+
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation {
+    flex: none;
+    width: 770px;
+    height: 74px;
+    gap: 0;
+    padding: 12px;
+    color: #fff;
+    background: #1919196b;
+    border: .5px solid #ffffffcc;
+    border-radius: 24px;
+    box-shadow: 0 5px 20px 0 #00000033;
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a {
+    position: relative;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    flex: none;
+    margin: 0 3px;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 300;
+    color: #fff;
+    background: none;
+    border-radius: 0;
+    transition: .4s;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a:first-child { margin-inline-start: 0; }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a:has(+ .nf-language) { margin-inline-end: 10px; }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 16px;
+    background: #19191966;
+    opacity: 0;
+    transition: .3s;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app):is(:hover, :focus)::before { opacity: 1; }
+  /* Only the current page's item has no hover plate: on inner pages that is "Therapists" on the directory, never "Home". */
+  body:has(.nf-directory) .nf-header .nf-navigation > a:nth-child(3):not(.nf-language):not(.nf-get-app)::before { background: transparent; }
+  /* The inner-page header sets its English "Ar" switch in Cairo. */
+  html:not([dir=rtl]) body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-language { font-family: Cairo, sans-serif; }
+
+  body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-language {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 16px;
+    background: none;
+    border: 1px solid #ffffffcc;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px 0 #00000033;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app {
+    display: inline-block;
+    margin: 0;
+    margin-inline-start: 25px;
+    padding: 15px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 400;
+    text-align: center;
+    color: #222;
+    background: #fff;
+    border-radius: 16px;
+    transition: .3s;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app:hover { background: #fff; }
+
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo { margin-top: 17px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation { width: 800px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) { font-size: 13px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app {
+    margin-inline-start: 24px;
+    font-size: 12px;
+    line-height: 12px;
+  }
+}
+/* Arabic desktop logo: the wordmark sits hidden beside the mark; on hover it appears and the two swap sides (Header.jsx glides them). */
+@media (min-width: 920px) {
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
+    align-items: center;
+    width: auto;
+  }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo svg {
+    flex: none;
+    align-self: flex-start;
+    margin-left: 10px;
+  }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo .nf-logo-word {
+    position: relative;
+    top: auto;
+    inset-inline-start: auto;
+    flex: none;
+    margin: -20px 10px 0 -20px;
+    visibility: hidden;
+    transform: none;
+    animation: none;
+  }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo[data-word=in] .nf-logo-word {
+    order: -1;
+    opacity: 1;
+    visibility: visible;
+    animation: none;
+  }
+}
+/* Between the mobile breakpoint and the full pill width the pill shrinks instead of overflowing. */
+@media (min-width: 768px) and (max-width: 1100px) {
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { padding-inline: 32px; }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation,
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation { width: auto; }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) {
+    margin: 0 1px;
+    padding: 14px 8px;
+    font-size: 14px;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-language { margin-inline: 8px; }
+  body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app,
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app { margin-inline-start: 8px; }
+}
+
+@media (min-width: 920px) and (max-width: 1100px) {
+  /* Not enough room for the hidden wordmark slot beside the Arabic pill. */
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo { width: 50px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo svg { margin-left: 0; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo .nf-logo-word { display: none; }
+}
+
+/* ---------------------------------------------------------------- Inner-page header: mobile bar */
+@media (max-width: 767px) {
+  body:not(:has(.nf-home)) .nf-header,
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: calc(89.56px - 1.5vw); }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { padding: 16px; }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
+    top: calc(16.48px - 1.5vw);
+    left: auto;
+    inset-inline-start: calc(58vw - 52.56px);
+    width: 50px;
+    height: 50px;
+    transform: none;
+  }
+  body:not(:has(.nf-home)) .nf-header .nf-menu-toggle {
+    top: 9px;
+    inset-inline-end: 9px;
+    gap: 5px;
+    color: #222;
+  }
+  body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
+}
+@media (min-width: 768px) and (max-width: 919px) {
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header,
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: 84px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner { padding: 16px 32px; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
+    position: absolute;
+    top: 11px;
+    left: auto;
+    inset-inline-start: calc(50% - 25px);
+    width: 50px;
+    height: 50px;
+    margin: 0;
+    transform: none;
+  }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo-word { display: none; }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-menu-toggle {
+    top: 9px;
+    gap: 5px;
+    color: #222;
+  }
+  [dir=rtl] body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
+}
+
+/* ---------------------------------------------------------------- Inner-page header: open mobile menu */
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px 64px;
+  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(40px);
+}
+body:not(:has(.nf-home)) .nf-mobile-dialog { --menu-border: #2222225c; --menu-close: #1f2124; }
+body:not(:has(.nf-home)) .nf-mobile-dialog[data-on-hero=true] { --menu-border: #ffffffcc; --menu-close: #fff; }
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu-head {
+  display: block;
+  min-height: 0;
+  height: 27px;
+}
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu-home {
+  display: block;
+  width: 102px;
+  height: 27px;
+  margin: 0 auto;
+}
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu-head .nf-language {
+  position: absolute;
+  top: 26px;
+  inset-inline-start: 26px;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 13px 14px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 300;
+  border: 1px solid var(--menu-border);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px 0 #00000033;
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+/* The original popup sets its "Ar" switch in Cairo. */
+html:not([dir=rtl]) body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu-head .nf-language { font-family: Cairo, sans-serif; }
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu-close {
+  position: absolute;
+  top: 23px;
+  inset-inline: auto 13px;
+  color: var(--menu-close);
+  transform: none;
+}
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu nav { margin: 0; }
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu nav > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 18px 8px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 300;
+}
+body:not(:has(.nf-home)) .nf-mobile-dialog .nf-mobile-menu .nf-get-app {
+  display: inline-block;
+  align-self: center;
+  min-height: 0;
+  margin-top: -15px;
+  padding: 15px 20px;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 400;
+  border-radius: 16px;
+}

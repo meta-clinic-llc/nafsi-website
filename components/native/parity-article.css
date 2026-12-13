@@ -1,0 +1,337 @@
+/* Parity overrides: article pages. Values measured from the live WordPress site. Loaded after every other stylesheet. */
+
+/* The live theme renders all text with grayscale antialiasing. */
+.nf-article-page { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Shared header, Arabic desktop: on the live article pages the logo sits 9px lower than the shared rule places it. */
+@media (min-width: 920px) {
+  [dir=rtl] .nf-site:has(> main.nf-article-page) .nf-header .nf-header-inner .nf-logo { margin-top: 17px; }
+}
+
+/* ---------- Article column ---------- */
+.nf-article-page .nf-article { padding-top: 10px; padding-bottom: 64px; }
+
+/* Toolbar: back link + share */
+.nf-article-page .nf-article-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  height: 31.4px;
+  min-height: 0;
+  margin: 0 0 30px;
+}
+[dir=rtl] .nf-article-page .nf-article-toolbar { height: 27.4px; }
+.nf-article-page .nf-article-toolbar a,
+.nf-article-page .nf-article-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: #222;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 24px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all .3s;
+}
+.nf-article-page .nf-article-toolbar .nf-share { gap: 8px; margin-inline-start: auto; }
+.nf-article-page .nf-article-toolbar svg,
+.nf-article-page .nf-article-toolbar .nf-share svg { flex: none; width: 24px; height: 24px; }
+/* The live Arabic page keeps the same left-pointing arrow and puts it after the label. */
+[dir=rtl] .nf-article-page .nf-article-toolbar a,
+[dir=rtl] .nf-article-page .nf-article-toolbar button { flex-direction: row-reverse; }
+[dir=rtl] .nf-article-page .nf-article-toolbar a span { transform: none; }
+
+.nf-article-page .nf-article-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 0 30px 0 rgba(0, 0, 0, .15);
+}
+.nf-article-page .nf-article h1,
+[dir=rtl] .nf-article-page .nf-article h1 {
+  margin: 20px 0;
+  color: #222;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Body typography */
+.nf-article-page .nf-rich-text { color: #4d4d4d; font-size: 20px; font-weight: 300; line-height: 33px; }
+.nf-article-page .nf-rich-text p { margin: 0 0 35px; }
+.nf-article-page .nf-rich-text h2,
+.nf-article-page .nf-rich-text h3,
+.nf-article-page .nf-rich-text h4 { margin: 0; color: #1e293b; font-size: 24px; font-weight: 600; line-height: 1.3; }
+/* Bold-only paragraphs promoted to h2 for semantics keep the original's paragraph look (20/33, 35px gap). */
+.nf-article-page .nf-rich-text h2[data-paragraph-heading] { margin: 0 0 35px; color: inherit; font-size: inherit; font-weight: inherit; line-height: inherit; }
+.nf-article-page .nf-rich-text strong { font-weight: 700; }
+.nf-article-page .nf-rich-text ul,
+.nf-article-page .nf-rich-text ol { margin: 0 0 30px; margin-inline-start: 60px; padding: 0; }
+.nf-article-page .nf-rich-text li > ul,
+.nf-article-page .nf-rich-text li > ol { margin-bottom: 0; }
+/* Editorial credits are a local (QA) addition with no counterpart on the live page: keep them in the body rhythm. */
+.nf-article-page .nf-editorial-credits { margin: 0 0 35px; }
+.nf-article-page .nf-editorial-credits p { margin: 0; }
+.nf-article-page .nf-editorial-credits h2 { margin-top: 35px; }
+.nf-article-page .nf-editorial-credits ul { margin-bottom: 0; }
+
+/* ---------- Recommended band ---------- */
+.nf-article-page .nf-recommendations { padding-top: 0; padding-bottom: 40px; text-align: center; }
+.nf-article-page .nf-recommendations-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 54px 0;
+  border-radius: 28px;
+  background: #fff;
+}
+.nf-article-page .nf-recommendations .nf-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  margin: 0;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: #ebf2f2;
+  color: #25a6aa;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 29.7px;
+}
+.nf-article-page .nf-recommendations .nf-eyebrow svg { flex: none; width: 24px; height: 24px; }
+.nf-article-page .nf-recommendations-panel > h2 {
+  margin: 0;
+  color: #222;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+.nf-article-page .nf-recommendations-panel > .nf-content-desktop,
+.nf-article-page .nf-recommendations-panel > .nf-content-mobile { width: 90%; min-width: 0; }
+.nf-article-page .nf-recommendations .nf-home-carousel-recommended { min-width: 0; }
+/* Equal-height cards, as in the live loop carousel (slides stretch to the tallest). */
+.nf-article-page .nf-recommendations .nf-home-carousel-recommended .swiper-slide { height: auto; }
+
+.nf-article-page .nf-recommendations .nf-article-card {
+  box-sizing: border-box;
+  gap: 16px;
+  padding: 24px;
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: 0 8px 28px 0 #f5f6f6;
+  text-align: start;
+  height: 100%;
+}
+.nf-article-page .nf-recommendations .nf-article-card-image { flex: none; height: 280px; }
+.nf-article-page .nf-recommendations .nf-article-card-image img {
+  height: 280px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 0 30px 0 rgba(0, 0, 0, .15);
+}
+.nf-article-page .nf-recommendations .nf-article-card-image > span {
+  inset-block-start: 20px;
+  inset-inline-end: 20px;
+  z-index: 1;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, .8);
+  border-radius: 20px;
+  background: rgba(25, 25, 25, .42);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 16.5px;
+}
+.nf-article-page .nf-recommendations .nf-article-card h3 {
+  margin: 0;
+  color: #222;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+}
+.nf-article-page .nf-recommendations .nf-article-card h3 a { color: inherit; }
+[dir=rtl] .nf-article-page .nf-recommendations .nf-article-card h3 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  line-height: 18px;
+}
+.nf-article-page .nf-recommendations .nf-article-card .nf-read {
+  display: block;
+  margin-top: 4px;
+  padding: 14px 24px;
+  border: 1px solid #222;
+  border-radius: 16px;
+  background-color: transparent;
+  color: #222;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: center;
+  transition: all .3s;
+}
+.nf-article-page .nf-recommendations .nf-article-card .nf-read:hover,
+.nf-article-page .nf-recommendations .nf-article-card .nf-read:focus { background-color: #b4b4b457; }
+
+
+/* ---------- News article ---------- */
+/* The live news template sits in a white sheet on a bluish page background. */
+body:has(.nf-news-article) { background: #f0f5fa; }
+main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px auto; padding: 40px; background: #fff; }
+.nf-news-article .nf-article { max-width: 1120px; padding: 10px 64px 64px; }
+.nf-news-article .nf-article-toolbar .nf-share { margin-inline-start: 0; }
+.nf-news-article .nf-article h1:has(+ .nf-rich-text:empty) { margin-bottom: 0; }
+/* News & Media Spotlight: same card design as the home section (rules mirrored from the home parity sheet under this page's scope). */
+.nf-news-article .nf-home-news { margin-block: 20px; padding: 54px 0 64px; background: #eef7ea; text-align: start; }
+.nf-news-article .nf-home-news > .nf-container { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; max-width: 1536px; padding-inline: 0; }
+.nf-news-article .nf-home-news > .nf-container > h2 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 66px;
+  color: #222;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .0784313725490196);
+}
+[dir=rtl] .nf-news-article .nf-home-news > .nf-container > h2 { font-size: 40px; }
+.nf-news-article .nf-home-news > .nf-container > p { margin: 0; font-size: 18px; font-weight: 300; line-height: 21px; color: #4d5154; text-align: center; }
+.nf-news-article .nf-home-news .nf-home-carousel-news { width: 100%; max-width: 100%; padding-inline: 64px; }
+.nf-news-article .nf-home-news .nf-home-carousel-news .swiper-wrapper { align-items: flex-start; }
+.nf-news-article .nf-home-news .nf-home-carousel-news .swiper-slide { height: auto; }
+
+.nf-news-article .nf-home-news .nf-news-card {
+  display: flex;
+  flex-direction: row;
+  gap: 23px;
+  padding: 24px;
+  overflow: visible;
+  border-radius: 32px;
+  background: #fff;
+  text-align: start;
+}
+.nf-news-article .nf-home-news .nf-news-card > div:first-child { flex: 0 1 40%; min-width: 0; display: flex; flex-direction: column; justify-content: flex-start; gap: 20px; padding: 0; }
+.nf-news-article .nf-home-news .nf-news-card h3 { margin: 0; font-size: 18px; font-weight: 400; line-height: 25.2px; color: #222; }
+[dir=rtl] .nf-news-article .nf-home-news .nf-news-card h3 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.nf-news-article .nf-home-news .nf-news-card > div:first-child > p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 19.8px;
+  color: #222;
+}
+.nf-news-article .nf-home-news .nf-news-card .nf-read {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 14px 24px;
+  border: 1px solid #25a6aa;
+  border-radius: 16px;
+  background: transparent;
+  color: #25a6aa;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 16px;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .0784313725490196);
+  transition: all .3s;
+}
+.nf-news-article .nf-home-news .nf-news-card .nf-read:hover,
+.nf-news-article .nf-home-news .nf-news-card .nf-read:focus { background: #25a6aa; color: #fff; }
+
+.nf-news-article .nf-home-news .nf-news-card > div:last-child {
+  position: relative;
+  flex: 0 1 60%;
+  min-width: 0;
+  min-height: 296px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid #a6a8a9;
+  border-radius: 18px;
+}
+.nf-news-article .nf-home-news .nf-news-card > div:last-child > img { position: absolute; top: 0; left: 0; width: 100%; height: 296px; object-fit: cover; object-position: center; }
+.nf-news-article .nf-home-news .nf-news-card > div:last-child::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -2px;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, .435484) 38.05%, #fff 78.17%);
+}
+.nf-news-article .nf-home-news .nf-news-credit { position: relative; z-index: 2; display: flex; flex-direction: row; justify-content: flex-start; align-items: center; gap: 0; min-height: 0; padding: 0; }
+.nf-news-article .nf-home-news .nf-news-credit:has(> img) { min-height: 26.4px; }
+.nf-news-article .nf-home-news .nf-news-credit > img { position: static; flex: none; width: 45%; height: auto; margin-inline: 2.5%; object-fit: fill; }
+.nf-news-article .nf-home-news .nf-news-credit .nf-news-date { flex: 0 1 auto; max-width: 50%; margin: 0 0 0 0; margin-inline-start: auto; padding: 0; font-size: 10px; font-weight: 300; line-height: 16.5px; color: #838587; text-align: start; }
+.nf-news-article .nf-home-news { width: 100vw; margin: 0 calc(50% - 50vw) 40px; }
+.nf-news-article .nf-home-news > .nf-container { margin-inline: auto; }
+/* From tablet up the live band is 100vw wide but starts at the sheet's inner edge, so its far end runs off the viewport.
+   Same position here; the part beyond the viewport is clipped instead of making the page scroll sideways. */
+@media (min-width: 768px) {
+  .nf-site:has(> main.nf-news-article) { overflow-x: clip; }
+  .nf-news-article .nf-home-news { margin: 0 0 40px; }
+}
+/* Unlike the home section, slides here are equal-height square white tiles and the photo sits above the fade and credit row. */
+.nf-news-article .nf-home-news .nf-home-carousel-news .swiper-wrapper { align-items: stretch; }
+.nf-news-article .nf-home-news .nf-home-carousel-news .swiper-slide { height: auto; background: #fff; }
+.nf-news-article .nf-home-news .nf-news-card { box-sizing: border-box; height: 100%; }
+.nf-news-article .nf-home-news .nf-news-card > div:last-child > img { z-index: 3; }
+
+@media (max-width: 767px) {
+  .nf-article-page .nf-article { padding-top: 16px; padding-bottom: 16px; }
+  .nf-article-page .nf-article-toolbar,
+  [dir=rtl] .nf-article-page .nf-article-toolbar { height: 24.1px; margin-bottom: 30px; }
+  .nf-article-page .nf-article-toolbar a,
+  .nf-article-page .nf-article-toolbar button { height: 16px; margin-top: 1px; color: #222; font-size: 16px; line-height: 16px; }
+  [dir=rtl] .nf-article-page .nf-article-toolbar a,
+  [dir=rtl] .nf-article-page .nf-article-toolbar button { margin-top: 3px; }
+  .nf-article-page .nf-article-toolbar svg,
+  .nf-article-page .nf-article-toolbar .nf-share svg { width: 16px; height: 16px; }
+  .nf-article-page .nf-article h1,
+  [dir=rtl] .nf-article-page .nf-article h1 { font-size: 24px; line-height: 1.4; }
+  .nf-article-page .nf-rich-text h2,
+  .nf-article-page .nf-rich-text h3,
+  .nf-article-page .nf-rich-text h4 { font-size: 18.24px; }
+  .nf-article-page .nf-rich-text h2[data-paragraph-heading] { font-size: inherit; }
+
+  .nf-article-page .nf-recommendations { padding-top: 16px; padding-bottom: 26px; }
+  .nf-article-page .nf-recommendations .nf-eyebrow { font-size: 12px; line-height: 19.8px; }
+  .nf-article-page .nf-recommendations .nf-eyebrow svg { width: 18px; height: 18px; }
+  .nf-article-page .nf-recommendations-panel > h2 { font-size: 24px; }
+
+  main.nf-news-article { margin: 58.37px 7.4px; padding: 21.89px 15.05px; }
+  .nf-news-article .nf-article { padding: 16px; }
+
+  .nf-news-article .nf-home-news { padding: 16px; }
+  .nf-news-article .nf-home-news > .nf-container > h2,
+  [dir=rtl] .nf-news-article .nf-home-news > .nf-container > h2 { padding: 0 16px; font-size: 30px; line-height: 34px; }
+  .nf-news-article .nf-home-news > .nf-container > p { padding: 0 16px; font-size: 12px; }
+  .nf-news-article .nf-home-news .nf-home-carousel-news { padding-inline: 0; }
+  .nf-news-article .nf-home-news .nf-news-card { flex-direction: column-reverse; gap: 19px; padding: 18px; }
+  .nf-news-article .nf-home-news .nf-news-card > div:first-child,
+  .nf-news-article .nf-home-news .nf-news-card > div:last-child { flex: none; }
+  .nf-news-article .nf-home-news .nf-news-card h3 { font-size: 16px; line-height: 22.4px; }
+  .nf-news-article .nf-home-news .nf-news-card .nf-read { align-self: stretch; margin-top: 0; }
+  .nf-news-article .nf-home-news .nf-news-credit > img { width: 98.64168548584px; margin-inline: 0 calc(50% - 98.64168548584px); }
+  .nf-news-article .nf-home-news .nf-news-credit:has(> img) { min-height: 24.07px; }
+  .nf-news-article .nf-home-news .nf-news-credit .nf-news-date { font-size: 8px; line-height: 13.2px;
+  .nf-news-article .nf-home-news { padding: 16px; }
+}

@@ -28,9 +28,9 @@ export default function Shell({ locale, alternate, children, hero = false }) {
     <footer className="nf-footer"><div className="nf-container">
       <div className="nf-footer-main"><div className="nf-footer-intro">
         <h2>{copy.desktopFirst.trim()}{' '}<br className="nf-desktop-break" />{copy.desktopLast.trim()}</h2>
-        <p>{copy.newsletter}</p>
+        <p className="nf-footer-label">{copy.newsletter}</p>
         <Newsletter locale={locale} />
-        <p>{ar ? 'تابعنا على وسائل التواصل الاجتماعي' : 'Follow us on social media'}</p>
+        <p className="nf-footer-label nf-footer-follow">{ar ?'تابعنا على وسائل التواصل الاجتماعي' : 'Follow us on social media'}</p>
         <div className="nf-social">{social.map(([label, href]) => <a key={label} href={href} aria-label={label} target="_blank" rel="noopener noreferrer"><SocialIcon name={label} /></a>)}</div>
       </div>{resources.approvalStatus === 'approved' && <aside className="nf-crisis"><h2>{resources.heading}</h2><h3>{resources.supportTitle}</h3><p>{resources.supportText}</p><h3>{resources.crisisTitle}</h3><p>{resources.crisisText}</p><a className="nf-button" href={resources.buttonHref}>{resources.buttonText}</a></aside>}</div>
       <div className="nf-footer-bottom">

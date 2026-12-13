@@ -1,0 +1,240 @@
+/* Parity overrides: works-download. Values measured from the live WordPress site. Loaded after native.css, content.css and home.css. */
+
+/* ───────────── How Nafsi Works ───────────── */
+.nf-home-works { padding-top: 140px; padding-bottom: 20px; }
+/* heading margin = the original's 25px widget margin + its 20px column gap (20px + 20px in Arabic) */
+.nf-home-works>h2 { margin: 0 0 45px; line-height: 66px; font-weight: 400; color: #222; text-shadow: 0 2px 10px rgba(0, 0, 0, .0784); }
+[dir=rtl] .nf-home-works>h2 { margin-bottom: 40px; }
+
+/* Step cards: number column is 11% and the copy column 100%, both shrinking around the 10px gap. */
+.nf-home-works .nf-works-step-number { width: 11%; color: #219397; }
+.nf-home-works .nf-works-step-copy { width: 100%; }
+.nf-home-works .nf-works-step p { color: #4d5154; }
+[dir=rtl] .nf-home-works .nf-works-step h3 { font-size: 22px; line-height: 28.6px; }
+[dir=rtl] .nf-home-works .nf-works-step p { font-size: 14px; }
+
+/* Phone + floating app cards */
+.nf-home-works .nf-works-illustration { position: relative; display: flex; align-items: flex-start; justify-content: center; }
+.nf-home-works .nf-works-phone { width: 90%; max-width: 100%; height: auto; object-fit: contain; }
+.nf-home-works :is(.nf-works-specialties, .nf-works-times, .nf-works-calendar, .nf-works-call, .nf-works-mood) {
+  position: absolute;
+  box-sizing: border-box;
+  margin: 0;
+  max-width: none;
+  border-radius: 17.47px;
+  box-shadow: 0 6.99px 17.47px #0000001f;
+  -webkit-backdrop-filter: blur(8.733px);
+  backdrop-filter: blur(8.733px);
+  pointer-events: none;
+  direction: inherit;
+}
+
+/* Step 1: specializations */
+.nf-home-works .nf-works-specialties {
+  top: 240px;
+  bottom: auto;
+  inset-inline: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 15.72px;
+  background: #ffffffb2;
+  color: #222;
+  text-align: start;
+}
+.nf-works-specialties-title { display: flex; align-items: center; gap: 4.12px; }
+.nf-works-specialties-title svg { flex: none; width: 16.48px; height: 16.48px; }
+.nf-home-works .nf-works-specialties-title strong { font-size: 14.42px; line-height: 18.74px; font-weight: 500; }
+.nf-home-works .nf-works-specialties ul { display: flex; flex-wrap: wrap; gap: 0; margin: 0 -6.18px; padding: 0; list-style: none; }
+.nf-home-works .nf-works-specialties li {
+  display: flex;
+  align-items: center;
+  padding: 4px 12px;
+  margin: 0 6.18px 10px;
+  border: 1px solid #cacbcc;
+  border-radius: 24.66px;
+  background: none;
+  font-size: 12.36px;
+  line-height: 20.39px;
+  font-weight: 400;
+  color: #838587;
+  white-space: nowrap;
+}
+.nf-home-works .nf-works-specialties li:first-child { border-color: #36ced3; background: #25a6aa1f; color: #36ced3; }
+[dir=rtl] .nf-home-works .nf-works-specialties li { padding: 2px 7px; margin-bottom: 6px; }
+[dir=rtl] .nf-home-works .nf-works-specialties li:first-child { border-color: #cacbcc; background: none; color: #838587; }
+
+/* Step 2: time slots + calendar (decorative SVG cards) */
+.nf-home-works .nf-works-times { top: 156px; bottom: auto; inset-inline: auto -5px; width: 68%; height: 141px; background: #ffffffd9; }
+.nf-home-works .nf-works-calendar { top: auto; bottom: 0; inset-inline: -18px auto; width: 70%; height: 170.6px; background: #ffffffb2; }
+.nf-home-works :is(.nf-works-times, .nf-works-calendar)>img { display: block; width: 100%; height: 100%; object-fit: contain; }
+[dir=rtl] .nf-home-works .nf-works-times { height: 121.2px; }
+[dir=rtl] .nf-home-works .nf-works-calendar { width: 75%; }
+
+/* Step 3: call card */
+.nf-home-works .nf-works-call {
+  bottom: 20px;
+  inset-inline: -10px auto;
+  width: 178.156px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15.72px;
+  background: #08080880;
+  -webkit-backdrop-filter: blur(6.088px);
+  backdrop-filter: blur(6.088px);
+  color: #fff;
+  text-align: center;
+}
+.nf-works-call strong { font-size: 18.24px; line-height: 23.71px; font-weight: 400; }
+.nf-works-call span { font-size: 9.12px; line-height: 15.04px; font-weight: 400; }
+.nf-works-call .nf-works-call-time { align-self: center; padding: 5px; border-radius: 6.51px; background: #fff3; }
+.nf-works-call img { display: block; width: 100%; height: auto; }
+
+/* Step 4: mood streak card */
+.nf-home-works .nf-works-mood {
+  top: 122px;
+  inset-inline: -2px auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 15.72px;
+  background: #ffffffb2;
+  text-align: start;
+}
+.nf-works-mood-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 5px; }
+.nf-works-mood-head strong { margin-top: 5px; font-size: 12.2px; line-height: 15.86px; font-weight: 400; color: #000; }
+.nf-works-mood-streak { display: flex; align-items: flex-start; gap: 2px; padding: 1.74px; border-radius: 3.49px; background: #e26e151f; }
+.nf-works-mood-streak img { flex: none; width: 12.2px; height: 12.2px; }
+.nf-works-mood-streak span { font-size: 10.46px; line-height: 13.59px; font-weight: 400; color: #e26e15; }
+.nf-home-works .nf-works-mood p { margin: 0; font-size: 10.46px; line-height: 13.59px; font-weight: 400; color: #717476; text-align: start; }
+.nf-works-mood-faces { display: flex; align-items: center; justify-content: space-between; height: 28.7px; }
+.nf-works-mood-faces span { display: flex; }
+.nf-works-mood-faces img { width: 27.884px; height: auto; }
+
+/* Entrance: every phone and card slides up once when it first scrolls into view (0.75s ease). */
+.nf-home-works[data-motion=true] :is(.nf-works-phone, .nf-works-specialties, .nf-works-times, .nf-works-calendar, .nf-works-call, .nf-works-mood):not([data-visible=true]) { visibility: hidden; }
+.nf-home-works[data-motion=true] :is(.nf-works-phone, .nf-works-specialties, .nf-works-times, .nf-works-calendar, .nf-works-call, .nf-works-mood)[data-visible=true] { animation: nf-slide-up .75s ease both; }
+
+/* ───────────── Download (QR card) + reviews ───────────── */
+.nf-home-reviews { display: block; padding-block: 90px 20px; }
+.nf-download-layout { display: flex; gap: 30px; }
+.nf-download-qr { display: flex; flex-direction: column; gap: 15px; width: 40%; min-width: 0; }
+.nf-download-copy { display: flex; flex-direction: column; width: 60%; min-width: 0; }
+.nf-home-reviews .nf-download-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: auto;
+  gap: 20px;
+  max-width: none;
+  padding: 28px;
+  border-radius: 32px;
+  background: #ebf2f2;
+  text-align: center;
+}
+.nf-home-reviews .nf-download-card>img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+.nf-home-reviews .nf-download-scan { margin: 0; font-size: 18px; line-height: 23px; font-weight: 300; color: #222; text-align: center; }
+.nf-download-proof { display: flex; align-items: center; justify-content: center; flex: none; width: 100%; }
+.nf-download-proof-mobile { display: none; }
+.nf-download-avatars { display: flex; align-items: center; flex: none; width: 165px; }
+.nf-home-reviews .nf-download-avatars img { flex: none; width: 47.43px; height: 47.43px; margin: 0; border-radius: 0; }
+.nf-home-reviews .nf-download-avatars img:not(:first-child) { margin-inline-start: -20px; }
+.nf-download-rating { display: flex; flex-direction: column; flex: none; width: 113.5px; height: 47.1px; text-align: start; }
+.nf-home-reviews .nf-download-rating img { display: block; width: 113.5px; height: 19.9px; margin: 0; border-radius: 0; }
+.nf-download-rating span { margin-top: 7.3px; font-size: 12px; line-height: 19.8px; font-weight: 400; color: #222; }
+.nf-home-reviews .nf-download-copy h2 { margin: 0 0 15px; font-size: 48px; line-height: 66px; font-weight: 400; color: #222; text-align: start; text-shadow: 0 2px 10px rgba(0, 0, 0, .0784); }
+[dir=rtl] .nf-home-reviews .nf-download-copy h2 { margin-bottom: 20px; font-size: 40px; line-height: 52px; }
+.nf-reviews-title-repeat { display: none; }
+
+/* Two 550px columns (one on mobile) of cards drifting in opposite directions behind top/bottom fade masks. */
+.nf-reviews-wall { position: relative; display: flex; align-items: stretch; gap: 28px; height: 550px; overflow: hidden; }
+.nf-reviews-wall::before, .nf-reviews-wall::after { content: ""; position: absolute; left: 0; z-index: 20; width: 100%; height: 98.823654px; pointer-events: none; }
+.nf-reviews-wall::before { top: 0; background: linear-gradient(180deg, #f7f7f7 0%, rgba(247, 247, 247, 0) 100%); }
+.nf-reviews-wall::after { bottom: 0; background: linear-gradient(0deg, #f7f7f7 0%, rgba(247, 247, 247, 0) 100%); }
+.nf-reviews-col { position: relative; flex: 1 1 0; min-width: 0; height: 550px; overflow: hidden; }
+.nf-reviews-col-mobile { display: none; }
+.nf-reviews-track { display: flex; flex-direction: column; gap: 24px; will-change: transform; animation: nf-reviews-up 25s linear infinite; }
+.nf-reviews-track[data-direction=down] { animation-name: nf-reviews-down; }
+/* The cards are rendered twice; like the original, the loop travels half of the track's own height. */
+@keyframes nf-reviews-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes nf-reviews-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.nf-review-card { display: flex; flex-direction: column; flex: none; gap: 2px; padding: 25px; border-radius: 16px; background: #fff; text-align: start; }
+.nf-home-reviews .nf-review-card h3 { margin: 0; font-size: 20px; line-height: 26px; font-weight: 600; color: #333; }
+.nf-home-reviews .nf-review-meta { margin: 0; font-size: 14px; line-height: 23.1px; font-weight: 300; color: #a6a8a9; }
+.nf-review-stars { display: flex; align-items: flex-end; height: 26.8px; margin-top: 10px; }
+[dir=rtl] .nf-review-stars { height: 27px; }
+.nf-home-reviews .nf-review-stars img { display: block; width: 152px; height: 24px; margin: 0; border-radius: 0; }
+.nf-home-reviews .nf-review-body { margin: 15px 0 28px; font-size: 16px; line-height: 26.4px; font-weight: 300; color: #4d5154; }
+.nf-home-reviews .nf-review-author { margin-top: 15px; }
+
+@media (max-width:767px) {
+  .nf-home-works { padding-top: 120px; padding-bottom: 20px; }
+  .nf-home-works>h2 { margin: 0 0 15px; font-size: 30px; line-height: 66px; text-align: center; }
+  [dir=rtl] .nf-home-works>h2 { margin-bottom: 40px; line-height: 39px; }
+
+  .nf-home-works .nf-works-mobile { display: flex; flex-direction: column; gap: 20px; }
+  .nf-home-works .nf-works-panel { display: flex; flex-direction: column; gap: 20px; padding: 20px 16px; border: 1px solid #dcebec; border-radius: 32px; background: #fff; text-align: center; }
+  .nf-home-works .nf-works-panel-media { position: relative; min-height: 0; overflow: visible; }
+  .nf-home-works .nf-works-number { position: absolute; top: 0; inset-inline-start: 0; z-index: 1; font-size: 40px; line-height: 52px; font-weight: 400; color: #219397; }
+  .nf-home-works .nf-works-panel .nf-works-illustration { width: 100%; min-height: 0; height: auto; }
+  .nf-home-works .nf-works-panel .nf-works-phone { width: 60%; height: auto; }
+  .nf-home-works .nf-works-panel-copy h3 { margin: 0 0 4px; font-size: 20px; line-height: 26px; font-weight: 400; color: #222; }
+  .nf-home-works .nf-works-panel-copy p { margin: 0; font-size: 12px; line-height: 19px; font-weight: 300; color: #4d5154; }
+
+  .nf-home-works .nf-works-specialties { top: 120px; inset-inline: 6% auto; width: 243px; align-items: center; gap: 10px; }
+  .nf-home-works .nf-works-specialties-title strong { font-size: 10px; line-height: 13px; }
+  .nf-home-works .nf-works-specialties ul { margin: 0 -4px; }
+  .nf-home-works .nf-works-specialties li { padding: 4px 9px; margin: 0 4px 6px; font-size: 8px; line-height: 13.2px; }
+  [dir=rtl] .nf-home-works .nf-works-specialties { top: 150px; inset-inline: 12% auto; align-items: stretch; }
+  [dir=rtl] .nf-home-works .nf-works-specialties li { padding: 0; margin: 0 4px; border: 0; }
+  [dir=rtl] .nf-home-works .nf-works-specialties li:first-child { color: #36ced3; }
+
+  .nf-home-works .nf-works-panel .nf-works-times { top: 90px; inset-inline: auto 40px; width: 142.12px; height: 87.8px; }
+  .nf-home-works .nf-works-panel .nf-works-calendar { bottom: 40px; inset-inline: 20px auto; width: 160px; height: 126.3px; }
+  /* the 142x68 artwork sits 7.5px down inside the 87.8px card, as the original's 8px padding places it */
+  .nf-home-works .nf-works-panel .nf-works-times>img { object-position: 50% 38%; }
+  [dir=rtl] .nf-home-works .nf-works-panel .nf-works-times { top: 100px; width: 170px; height: 67.1px; }
+
+  .nf-home-works .nf-works-call { bottom: 30px; inset-inline: 30px auto; width: 145.914px; }
+  .nf-works-call strong { font-size: 13px; line-height: 16.9px; }
+  .nf-works-call span { font-size: 6px; line-height: 9.9px; }
+
+  .nf-home-works .nf-works-mood { top: 100px; inset-inline: 7% auto; width: 243px; }
+  [dir=rtl] .nf-home-works .nf-works-mood { inset-inline: 30px auto; width: 213px; }
+  .nf-works-mood-head strong { font-size: 8px; line-height: 10.4px; }
+  .nf-works-mood-streak span { font-size: 8px; line-height: 10.4px; }
+  .nf-home-works .nf-works-mood p { font-size: 7px; line-height: 9.1px; }
+  .nf-works-mood-faces { height: 24.1px; }
+  .nf-works-mood-faces img { width: 19.929px; }
+
+  .nf-home-reviews { padding-block: 30px 20px; }
+  .nf-download-layout { flex-direction: column; gap: 16px; }
+  .nf-download-qr { width: 100%; }
+  /* the reviews column dissolves into the layout so its heading can sit above the QR card */
+  .nf-download-copy { display: contents; }
+  .nf-home-reviews .nf-download-copy h2 { order: -1; margin-bottom: 15px; font-size: 30px; line-height: 34px; text-align: center; }
+  [dir=rtl] .nf-home-reviews .nf-download-copy h2 { margin-bottom: 20px; font-size: 30px; line-height: 34px; }
+  /* 20px heading margin of the original, less the 16px layout gap that follows it here */
+  [dir=rtl] .nf-home-reviews .nf-reviews-title-repeat { display: block; margin: 0 0 4px; font-size: 30px; line-height: 39px; font-weight: 400; color: #222; text-align: center; text-shadow: 0 2px 10px rgba(0, 0, 0, .0784); }
+  .nf-home-reviews .nf-download-card { margin-bottom: 20px; }
+  .nf-home-reviews .nf-download-scan { font-size: 12px; line-height: 15px; }
+  .nf-download-proof-desktop { display: none; }
+  .nf-download-proof-mobile { display: flex; margin-inline-end: -2%; }
+  .nf-download-proof-mobile .nf-download-avatars { width: 160px; }
+  .nf-download-proof-mobile .nf-download-rating { width: 80px; height: 37.1px; }
+  .nf-home-reviews .nf-download-proof-mobile .nf-download-rating img { width: 80px; height: 12.3px; margin-top: 5px; }
+  .nf-download-proof-mobile .nf-download-rating span { margin-top: 6.8px; font-size: 10px; line-height: 13px; }
+  .nf-reviews-wall { flex: none; }
+  .nf-reviews-col-desktop { display: none; }
+  .nf-reviews-col-mobile { display: block; }
+  .nf-review-stars { height: 25.2px; }
+  [dir=rtl] .nf-review-stars { height: 25.4px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-home-works[data-motion] :is(.nf-works-phone, .nf-works-specialties, .nf-works-times, .nf-works-calendar, .nf-works-call, .nf-works-mood) { visibility: inherit; animation: none; }
+  .nf-reviews-track { animation: none; }
+}

@@ -120,7 +120,7 @@ test('empty/single-card collections do not create misleading carousel controls',
   for (const total of [0, 1]) assert.equal(scenario({ total }).widget.children.length, 0);
 });
 
-test('all 22 article pages retain six recommendations in the native React carousel', async () => {
+test('all 22 article pages retain six recommendations in the React loop carousel', async () => {
   let count = 0;
   const directory = new URL('../content/site/pages/', import.meta.url);
   for (const file of await readdir(directory)) {
@@ -133,9 +133,19 @@ test('all 22 article pages retain six recommendations in the native React carous
   }
   assert.equal(count, 22);
   const article = await readFile(new URL('../components/native/Article.jsx', import.meta.url), 'utf8');
-  assert.match(article, /import Carousel from '\.\/Carousel.jsx'/);
+  // The article page uses the shared Swiper-based carousel (kind "recommended"), matching the live loop carousel.
+  assert.match(article, /import HomeCarousel from '\.\/HomeCarousel.jsx'/);
+  assert.match(article, /<HomeCarousel kind="recommended"/);
+  assert.doesNotMatch(article, /import Carousel from '\.\/Carousel.jsx'/);
   assert.match(article, /article.mobileRecommendations/);
   assert.doesNotMatch(article, /nafsi-recommendations\.js|elementor|swiper/);
+  const carousel = await readFile(new URL('../components/native/HomeCarousel.jsx', import.meta.url), 'utf8');
+  const recommended = carousel.match(/recommended: \{[\s\S]*?\n  \},/)?.[0] || '';
+  assert.match(recommended, /spaceBetween: 32/);
+  assert.match(recommended, /speed: 500/);
+  assert.match(recommended, /autoplay: \{ delay: 5000, disableOnInteraction: true \}/);
+  assert.match(recommended, /breakpoints: \{ 768: \{ slidesPerView: 2 \}, 1025: \{ slidesPerView: 3 \} \}/);
+  assert.match(carousel, /kind === 'news' \|\| kind === 'recommended'/);
   const css = await readFile(new URL('../components/native/content.css', import.meta.url), 'utf8');
   assert.match(css, /\(100% - 64px\)\/3/);
   assert.match(css, /\(100% - 32px\)\/2/);

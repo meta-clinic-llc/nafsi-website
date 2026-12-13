@@ -58,7 +58,8 @@ test('news excerpts cannot become fake reading times', () => {
 });
 
 test('repeated observed article links use distinct React keys without dropping source cards', async () => {
-  for (const name of ['Article', 'Home', 'Listing']) {
+  // The home sections live in components/native/home/ since the per-section split.
+  for (const name of ['Article', 'home/HomeArticles', 'home/HomeNews', 'Listing']) {
     const source = await readFile('components/native/' + name + '.jsx', 'utf8');
     assert.doesNotMatch(source, /key=\{card\.href\}/);
     assert.match(source, /key=\{card\.href \+ ':' \+ index\}/);

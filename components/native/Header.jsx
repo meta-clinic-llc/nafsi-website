@@ -1,14 +1,20 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { appDownloadUrl } from '../../lib/app-download.mjs';
+import { flipTransforms, logoWordState } from '../../lib/home-motion.mjs';
 import Icon, { Logo } from './Icon.jsx';
+
+const useIsomorphicLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
 export default function Header({ locale, links, alternate, hero = false }) {
   const [open, setOpen] = useState(false);
   const [onHero, setOnHero] = useState(hero);
+  const [word, setWord] = useState('idle');
   const toggle = useRef(null);
   const menu = useRef(null);
+  const logo = useRef(null);
+  const logoRects = useRef(null);
   const ar = locale === 'ar';
   const index = ar ? '/ar/' : '/';
   const homeLabel = ar ? 'نفسي، الرئيسية' : 'Nafsi Health, home';
@@ -36,29 +42,40 @@ export default function Header({ locale, links, alternate, hero = false }) {
     return () => desktop.removeEventListener('change', closeOnDesktop);
   }, [ar]);
 
-  async function closeMenu() {
-    const dialog = menu.current;
-    if (!dialog?.open || dialog.dataset.closing) return;
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      dialog.dataset.closing = 'true';
-      const animation = dialog.animate(
-        [{ transform: 'translateY(0)' }, { transform: 'translateY(-100%)' }],
-        { duration: 300, easing: 'ease-in', fill: 'forwards' },
-      );
-      await animation.finished.catch(() => {});
-      dialog.close();
-      animation.cancel();
-      delete dialog.dataset.closing;
-      return;
-    }
-    dialog.close();
+  // The Arabic logo swaps its mark and wordmark on hover; both glide from their previous boxes (FLIP).
+  function hoverLogo(entering) {
+    const next = logoWordState(word, entering);
+    if (next === word) return;
+    if (ar && logo.current) logoRects.current = [...logo.current.children].map(child => child.getBoundingClientRect());
+    setWord(next);
+  }
+
+  useIsomorphicLayoutEffect(() => {
+    const first = logoRects.current;
+    logoRects.current = null;
+    if (!first || !logo.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    [...logo.current.children].forEach((child, position) => {
+      const keyframes = flipTransforms(first[position], child.getBoundingClientRect());
+      if (keyframes) child.animate(keyframes, { duration: 650, easing: 'cubic-bezier(.22,1,.36,1)' });
+    });
+  }, [word]);
+
+  // The original popup has no exit motion: it disappears on the same frame as the click.
+  function closeMenu() {
+    menu.current?.close();
   }
 
   return (
     <header className="nf-header" data-on-hero={onHero}>
       <a className="nf-skip" href="#main">{ar ? 'تخطي إلى المحتوى' : 'Skip to content'}</a>
       <div className="nf-header-inner nf-container">
-        <a className="nf-logo" href={index} aria-label={homeLabel}><Logo /></a>
+        <a ref={logo} className="nf-logo" href={index} aria-label={homeLabel} data-word={word} onMouseEnter={() => hoverLogo(true)} onMouseLeave={() => hoverLogo(false)}>
+          <Logo />
+          <span className="nf-logo-word" aria-hidden="true">
+            <img className="nf-logo-word-light" src="/wp-content/uploads/2026/07/Vector-22-1.svg" width={130} height={34} alt="" />
+            <img className="nf-logo-word-dark" src="/wp-content/uploads/2026/07/Vector-23-1.svg" width={130} height={34} alt="" loading="lazy" />
+          </span>
+        </a>
         <button ref={toggle} className="nf-menu-toggle" type="button" aria-expanded={open} aria-controls="nf-mobile-navigation" aria-label={ar ? 'القائمة' : 'Open menu'} onClick={() => {
           menu.current?.showModal();
           setOpen(true);
