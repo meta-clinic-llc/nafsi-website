@@ -4,15 +4,15 @@
     "email": "support@nafsihealth.com",
     "emailHref": "mailto:support@nafsihealth.com",
     "separator": " | Phone: ",
-    "phone": "800 4673",
-    "phoneHref": "tel: 800 4673"
+    "phone": "+971 4 393 0096",
+    "phoneHref": "tel:+97143930096"
   },
   "ar": {
     "lead": "\n\t\t\t\t\t\t\t\t\tمعلومات التواصل: البريد الإلكتروني: ",
     "email": "support@nafsihealth.com",
     "emailHref": "mailto:support@nafsihealth.com",
     "separator": " | الهاتف: ",
-    "phone": "800 4673",
-    "phoneHref": "tel: 800 4673"
+    "phone": "+971 4 393 0096",
+    "phoneHref": "tel:+97143930096"
   }
 }

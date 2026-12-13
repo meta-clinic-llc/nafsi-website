@@ -1,4 +1,5 @@
 import React from "react";
+import { therapistHref } from "../../lib/therapist-urls.mjs";
 
 const h = React.createElement;
 const STAR = "/wp-content/uploads/2026/08/Vector-18.svg";
@@ -30,9 +31,9 @@ function Card({ item, ar }) {
   const languages = Array.isArray(item.languages)
     ? item.languages.filter(language => typeof language === "string" && language.trim())
       .map(language => ar ? (ARABIC_LANGUAGES[language.toUpperCase()] ?? language) : language).join(ar ? "، " : ", ") : "";
-  const profilePath = ar ? "/ar/المعالج/" : "/therapist-profile/";
-  const hasProfile = item.profileAvailable === true;
-  return h(hasProfile ? "a" : "div", { href: hasProfile ? `${profilePath}?id=${encodeURIComponent(item.id)}` : undefined, className: "therapist-card-link", "data-id": item.id,
+  const profilePath = therapistHref(item.id, ar ? "ar" : "en");
+  const hasProfile = item.profileAvailable === true && Boolean(profilePath);
+  return h(hasProfile ? "a" : "div", { href: hasProfile ? profilePath : undefined, className: "therapist-card-link", "data-id": item.id,
     "data-name": name, "data-title": title || "", "data-name-ar": name, "data-title-ar": title || "" },
     h("div", { className: "therapist-card" },
       score && h("div", { className: "therapist-rating-badge" }, h("img", { loading: "lazy", src: STAR, alt: "", className: "rating-icon" }), h("span", null, score)),

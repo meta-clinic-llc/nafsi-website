@@ -6,7 +6,7 @@ import {parseFragment} from 'parse5';
 import HomeNewsCard from '../../components/core/HomeNewsCard.mjs';
 import {attr} from './page-model.mjs';
 const props=node=>Object.fromEntries(node.attrs.map(({name,value})=>[name==='class'?'className':name==='srcset'?'srcSet':name,value]));
-function signature(n){if(n.nodeName==='#text')return /^[\t\n\r\f ]*$/.test(n.value)?null:['text',n.value];return [n.tagName,Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]).sort((a,b)=>a[0].localeCompare(b[0]))),(n.childNodes||[]).map(signature).filter(Boolean)];}
+function signature(n){if(n.nodeName==='#text')return /^[\t\n\r\f ]*$/.test(n.value)?null:['text',n.value];return [n.tagName === 'h1' ? 'h2' : n.tagName,Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]).sort((a,b)=>a[0].localeCompare(b[0]))),(n.childNodes||[]).map(signature).filter(Boolean)];}
 function find(node,pred){let hits=[];const scan=n=>{if(pred(n))hits.push(n);for(const c of n.childNodes||[])scan(c)};scan(node);return hits;}
 function only(items,desc){if(items.length!==1)throw Error(`Unexpected ${desc} count: ${items.length}`);return items[0];}
 function content(node){let children=node.childNodes||[];if(children.length!==1||children[0].nodeName!=='#text')throw Error('Unexpected news text markup');return children[0].value;}

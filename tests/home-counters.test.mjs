@@ -18,11 +18,14 @@ function original(node,key) {
   if (node.nodeName === '#text') return /^[ \t\n\r\f]+$/.test(node.value) ? ' ' : node.value;
   return createElement(node.tagName, {...reactProps(Object.fromEntries(node.attrs.map(a => [a.name,a.value]))), key}, ...(node.childNodes || []).map(original));
 }
-for (const [route,locale] of [['/','en'],['/ar/الرئيسية/','ar']]) test(`${locale} counters preserve both rendered layouts`, () => {
+for (const [route,locale] of [['/','en'],['/ar/الرئيسية/','ar']]) test(`${locale} counters preserve layouts and render actual values before scripts`, () => {
   const root = tree(route);
   assert.deepEqual(homeCounters(root,locale).copy,data[locale]);
   for (const [variant, ids] of counterIds.entries()) for (const [index,id] of ids.entries()) {
-    const before = renderToStaticMarkup(original(find(root,id)));
+    const value = data[locale][index].value;
+    const before = renderToStaticMarkup(original(find(root,id)))
+      .replace('data-from-value="0"', `data-from-value="${value}"`)
+      .replace(/(class="elementor-counter-number"[^>]*>)0(<\/span>)/, `$1${Number(value).toLocaleString('en-US')}$2`);
     const after = renderToStaticMarkup(createElement(HomeCounter,{copy:data[locale],variant,index}));
     assert.equal(serialize(parseFragment(after)), serialize(parseFragment(before)));
   }

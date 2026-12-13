@@ -1,10 +1,11 @@
+import DirectorySearch from "../therapists/DirectorySearch.mjs";
 import DirectoryFilterChips from "../therapists/DirectoryFilterChips.mjs";
 import TherapistDirectory from "../therapists/TherapistDirectory.mjs";
 // /therapists/
 export default function ContentP1353({ directory, directoryQuery }) {
   return (
     <div id={"content"} className={"site-content"}>
-      <script src="/nafsi-directory-filters.js" defer />
+      <script src="/nafsi-directory-filters.js?ver=async-results-20261210b" defer />
       {" "}
       <div className={"ast-container"}>
         {" "}
@@ -33,9 +34,9 @@ export default function ContentP1353({ directory, directoryQuery }) {
                           {" "}
                           <div className={"elementor-element elementor-element-cb9fbf3 elementor-widget elementor-widget-heading"} data-id={"cb9fbf3"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                             {" "}
-                            <h2 className={"elementor-heading-title elementor-size-default"}>
-                              {"Professionals you can count on"}
-                            </h2>
+                            <h1 className={"elementor-heading-title elementor-size-default"}>
+                              {"Find a therapist in the UAE"}
+                            </h1>
                             {" "}
                           </div>
                           {" "}
@@ -53,11 +54,7 @@ export default function ContentP1353({ directory, directoryQuery }) {
                           {" "}
                           <div className={"elementor-element elementor-element-880f684 elementor-widget elementor-widget-html"} data-id={"880f684"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                             {" "}
-                            <form className={"search-container"} action={"/therapists/"} method={"get"} >
-                              <input type="search" name="q" aria-label="Search therapists" placeholder="Search therapists" defaultValue={directoryQuery?.q || ""} />
-                              {Object.entries(directoryQuery?.filters || {}).flatMap(([key, values]) => values.map(value => <input key={key + value} type="hidden" name={key} value={value} />))}
-                              <button type="submit" aria-label="Search" style={{background:"transparent",border:0,padding:0,cursor:"pointer"}}><img alt="" src="/wp-content/uploads/2026/08/Frame-1984077401-1.svg" /></button>
-                            </form>
+                            <DirectorySearch locale="en" query={directoryQuery} />
                             {" "}
                           </div>
                           {" "}

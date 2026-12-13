@@ -11,7 +11,7 @@ export default function Popup2824V2({ p }) {
           {" "}
           <div className={"elementor-element elementor-element-136571a elementor-widget elementor-widget-image"} data-id={"136571a"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"image.default"}>
             {" "}
-            <a href={"/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"}>
+            <a href={"/ar/"}>
               {" "}
               <img decoding={"async"} loading={"lazy"} width={"1024"} height={"271"} src={new String("/wp-content/uploads/2026/08/Vector-24.svg")} className={"attachment-large size-large wp-image-1649"} alt={"dark logo nafsi health"} />
               {" "}

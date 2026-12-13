@@ -1,0 +1,48 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { chromium, devices } from 'playwright';
+import profiles from '../../content/therapist-slugs.json' with { type: 'json' };
+import { therapistHref } from '../../lib/therapist-urls.mjs';
+
+const base = process.env.NAFSI_LOCAL_URL;
+if (!base || !['127.0.0.1', 'localhost'].includes(new URL(base).hostname)) throw Error('NAFSI_LOCAL_URL must be local');
+const output = process.argv[2];
+await mkdir(join(output, 'native-profile-coverage'), { recursive: true });
+const report = { base, checkedAt: new Date().toISOString(), checks: [], errors: [], scope: 'Native profile browser coverage only; these captures are not original-site pixel comparisons.' };
+const browser = await chromium.launch();
+try {
+  for (const mobile of [false, true]) {
+    const context = await browser.newContext({ viewport: { width: mobile ? 390 : 1440, height: mobile ? 844 : 900 }, userAgent: devices[mobile ? 'iPhone 13' : 'Desktop Chrome'].userAgent, reducedMotion: 'reduce' });
+    await context.route('**/*', route => new URL(route.request().url()).origin === base && route.request().method() === 'GET' ? route.continue() : route.abort());
+    const page = await context.newPage();
+    let errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    for (const profile of profiles) for (const locale of ['en', 'ar']) {
+      const path = therapistHref(profile.id, locale);
+      const screenshot = `${locale}-${mobile ? 'mobile' : 'desktop'}-${profile.slug}.png`;
+      errors = [];
+      try {
+        const response = await page.goto(base + path, { waitUntil: 'networkidle' });
+        await page.evaluate(() => document.fonts.ready);
+        await page.locator('.nf-profile-portrait').evaluate(image => image.decode());
+        const record = await page.evaluate(() => ({
+          h1Count: document.querySelectorAll('h1').length,
+          overflow: document.documentElement.scrollWidth > innerWidth,
+          legacyWidgets: document.querySelectorAll('[data-elementor-type], [data-widget_type]').length,
+          name: document.querySelector('h1')?.textContent,
+          biography: Boolean(document.querySelector('.nf-profile-about')?.textContent.length > 30),
+          optimizedPortrait: document.querySelector('.nf-profile-portrait')?.currentSrc.includes('/_next/image?'),
+          forbiddenText: /Text HOME|291 reviews|October 2026|Martin Kramar/.test(document.body.innerText),
+        }));
+        Object.assign(record, { path, locale, mobile, status: response.status(), pageErrors: [...errors], screenshot });
+        if (record.status !== 200 || record.h1Count !== 1 || record.overflow || record.legacyWidgets || !record.biography || !record.optimizedPortrait || record.forbiddenText || errors.length) report.errors.push({ path, mobile, record });
+        await page.screenshot({ path: join(output, 'native-profile-coverage', screenshot), animations: 'disabled' });
+        report.checks.push(record);
+      } catch (error) { report.errors.push({ path, mobile, error: error.message }); }
+    }
+    await context.close();
+  }
+} finally { await browser.close(); }
+await writeFile(join(output, 'native-profile-coverage.json'), JSON.stringify(report, null, 2));
+console.log(JSON.stringify({ checks: report.checks.length, errors: report.errors }));
+process.exitCode = report.errors.length ? 1 : 0;

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { replaceAuthorArchive, replaceAuthorArchiveSecondPage } from '../source/author-archive.mjs';
 import { attr } from '../source/page-model.mjs';
+import {assertCurrentPage} from './current-parity.mjs';
 
 const fixture = JSON.parse(await readFile('source/wordpress/author-nareman-cards.json', 'utf8'));
 const observedExcerpt = 'If you have booked your first session with an online therapy platform, or even thinking about scheduling a consultation with […]';
@@ -45,9 +46,5 @@ test('second author page uses the separately observed WordPress card', () => {
   assert.throws(() => replaceAuthorArchiveSecondPage(root, fixture.cards, 'post-883', 'Different text'), /Unexpected author excerpt/);
 });
 test('checked-in second author page renders the observed local article destination', async () => {
-  const page = await readFile('components/content/ContentR96f0c954.jsx', 'utf8');
-  assert.equal([...page.matchAll(/id=\{"post-\d+"\}/g)].length, 1);
-  assert.match(page, /id=\{"post-883"\}/);
-  assert.match(page, /href=\{"\/what-to-expect-in-your-first-online-therapy-session\/"\}/);
-  assert.ok(page.includes(observedExcerpt));
+  assertCurrentPage('ContentR96f0c954');
 });

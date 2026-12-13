@@ -13,6 +13,8 @@ test('audit security headers apply in production without changing indexing polic
     assert.equal(values['x-robots-tag'], 'noindex, nofollow');
     assert.equal(values['x-content-type-options'], 'nosniff');
     assert.equal(values['referrer-policy'], 'strict-origin-when-cross-origin');
+    assert.equal(values['x-frame-options'], 'SAMEORIGIN');
+    assert.equal(values['permissions-policy'], 'camera=(), microphone=(), geolocation=()');
     process.env.NODE_ENV = 'development';
     const dev = (await config.headers()).find(rule => rule.source === '/:path*');
     assert.ok(!dev.headers.some(({ key }) => key.toLowerCase() === 'x-content-type-options'));
@@ -20,4 +22,23 @@ test('audit security headers apply in production without changing indexing polic
     if (previous === undefined) delete process.env.NODE_ENV;
     else process.env.NODE_ENV = previous;
   }
+});
+
+test('HSTS is opt-in for an HTTPS deployment and does not affect subdomains', async () => {
+  const previous = process.env.NAFSI_HTTPS_DEPLOYMENT;
+  try {
+    delete process.env.NAFSI_HTTPS_DEPLOYMENT;
+    assert.ok(!(await config.headers())[0].headers.some(header => header.key === 'Strict-Transport-Security'));
+    process.env.NAFSI_HTTPS_DEPLOYMENT = 'true';
+    assert.equal((await config.headers())[0].headers.find(header => header.key === 'Strict-Transport-Security').value, 'max-age=31536000');
+  } finally {
+    if (previous === undefined) delete process.env.NAFSI_HTTPS_DEPLOYMENT;
+    else process.env.NAFSI_HTTPS_DEPLOYMENT = previous;
+  }
+});
+
+test('long caching applies to public static assets, never to API or HTML routes', async () => {
+  const rules = (await config.headers()).filter(rule => rule.headers.some(header => header.key === 'Cache-Control'));
+  assert.deepEqual(rules.map(rule => rule.source), ['/vendor/:path*', '/wp-content/:path*']);
+  for (const rule of rules) assert.equal(rule.headers[0].value, 'public, max-age=86400, stale-while-revalidate=604800');
 });

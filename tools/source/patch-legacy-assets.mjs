@@ -8,6 +8,7 @@ const patches = {
   '/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js': [
     ['i=n.entrance_animation_duration.size', 'i=n.entrance_animation_duration?.size??1'],
     ['o=i?n.entrance_animation_duration.size:0', 'o=i?(n.entrance_animation_duration?.size??1):0'],
+    ['setTimeout(()=>{e==null||e.focus()},t)', 'setTimeout(()=>{e==null||e.focus({preventScroll:this.config.modalType==="popup"})},t)'],
   ],
 };
 

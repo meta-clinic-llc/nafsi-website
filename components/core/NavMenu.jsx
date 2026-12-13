@@ -1,17 +1,18 @@
 // Elementor nav-menu items with WordPress "current item" logic.
 import { reactProps } from "../../lib/html-attrs.mjs";
+import { canonicalSiteHref } from "../../lib/therapist-urls.mjs";
 
 
 function Item({ item, p }) {
   const liClasses = item.li.class.split(" ");
-  const aAttrs = { ...item.a };
+  const aAttrs = { ...item.a, href: canonicalSiteHref(item.a.href) };
   let active = false;
   let current = false;
   if (item.lang) {
     // The language link is page data: the translation, or the other home page.
-    aAttrs.href = p.langHref ?? item.fallbackHref;
+    aAttrs.href = canonicalSiteHref(p.langHref ?? item.fallbackHref);
     if (p.langMissing) liClasses.splice(liClasses.findIndex(c => /^lang-item-[a-z]{2}$/.test(c)) + 1, 0, "no-translation");
-  } else if (item.a.href && item.a.href.split("#")[0] === p.path
+  } else if (aAttrs.href && aAttrs.href.split("#")[0] === canonicalSiteHref(p.path)
     && (!item.a.href.includes("#") || liClasses.includes("menu-item-home"))) {
     // Fragment links only count on the front page (WordPress front-page rule).
     // WordPress marks items whose URL (without fragment) is the current page.

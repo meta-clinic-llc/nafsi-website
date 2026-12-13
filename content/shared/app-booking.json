@@ -1,0 +1,24 @@
+{
+  "en": {
+    "title": "Book on the Nafsi App",
+    "description": "Choose your preferred therapist, view open appointments, and book instantly in just a few taps.",
+    "features": [
+      "See Available Slots: Browse updated dates and time slots directly in the app without needing to message on WhatsApp.",
+      "Book Faster: Confirm your session instantly through the app for a smoother, easier booking experience",
+      "View Session Prices: Check session fees and available discounts before booking, so you can choose the option that suits you best."
+    ],
+    "button": "Book Your Session",
+    "imageAlt": "Nafsi app preview showing a therapist profile, appointment calendar and available session times"
+  },
+  "ar": {
+    "title": "احجز على تطبيق نفسي",
+    "description": "اختر المعالج الذي تفضله، شاهد المواعيد المتاحة، واحجز فورًا ببضع نقرات فقط.",
+    "features": [
+      "اطلع على الأوقات المتاحة: تصفح التواريخ والأوقات المحدثة مباشرة في التطبيق دون الحاجة إلى إرسال رسالة عبر واتساب.",
+      "احجز بشكل أسرع: أكّد جلستك فورًا عبر التطبيق لتجربة حجز أكثر سلاسة وسهولة.",
+      "عرض أسعار الجلسات: تحقق من رسوم الجلسات والخصومات المتاحة قبل الحجز، حتى تتمكن من اختيار الخيار الأنسب لك."
+    ],
+    "button": "احجز جلستك",
+    "imageAlt": "عرض توضيحي لتطبيق نفسي يتضمن ملف المعالج وتقويم الحجز ومواعيد الجلسات المتاحة"
+  }
+}

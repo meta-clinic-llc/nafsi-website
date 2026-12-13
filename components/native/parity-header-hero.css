@@ -1,0 +1,753 @@
+/* Parity overrides: header-hero. Values measured from the live WordPress site. Loaded after native.css, content.css and home.css. */
+
+/* The hover wordmark only exists on the home header. */
+.nf-logo-word { display: none; }
+
+/* ---------------------------------------------------------------- Home header: shared by desktop and mobile */
+.nf-home .nf-header .nf-header-inner {
+  max-width: none;
+  gap: 20px;
+  background-image: linear-gradient(180deg, #22222266 0%, #22222200 100%);
+  animation: nf-header-slide .8s ease both;
+}
+@keyframes nf-header-slide {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.nf-home .nf-header .nf-header-inner::before {
+  background: rgba(255, 255, 255, .15);
+  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(40px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
+}
+.nf-home .nf-header .nf-logo { color: #222; }
+.nf-home .nf-header[data-on-hero=true] .nf-logo { color: #fff; }
+.nf-home .nf-header .nf-logo svg {
+  display: block;
+  width: 50px;
+  height: 50px;
+}
+
+/* ---------------------------------------------------------------- Home header: desktop */
+@media (min-width: 768px) {
+  .nf-home .nf-header,
+  .nf-home .nf-header .nf-header-inner { height: 138px; }
+  .nf-home .nf-header .nf-header-inner {
+    align-items: flex-start;
+    padding: 32px max(64px, calc((100% - 1536px) / 2));
+  }
+  .nf-home .nf-header .nf-header-inner .nf-logo {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    flex: none;
+    width: 50px;
+    height: 57.4px;
+    margin-top: 10px;
+    transition: color .35s ease;
+  }
+  /* Wordmark that rises beside the mark while the mark is hovered. */
+  .nf-home .nf-header .nf-logo-word {
+    position: absolute;
+    top: 2px;
+    inset-inline-start: 30px;
+    display: block;
+    width: 130px;
+    height: 34.2px;
+    opacity: 0;
+    transform: translateY(35px);
+    pointer-events: none;
+  }
+  .nf-home .nf-header .nf-logo-word img {
+    position: absolute;
+    inset: 0;
+    width: 130px;
+    max-width: none;
+    height: auto;
+    transition: opacity .35s ease;
+  }
+  .nf-home .nf-header[data-on-hero=true] .nf-logo-word-dark,
+  .nf-home .nf-header[data-on-hero=false] .nf-logo-word-light { opacity: 0; }
+  .nf-home .nf-header .nf-logo[data-word=in] .nf-logo-word { animation: nf-logo-word-in .4s cubic-bezier(.16, 1, .3, 1) forwards; }
+  .nf-home .nf-header .nf-logo[data-word=out] .nf-logo-word { animation: nf-logo-word-out .4s cubic-bezier(.16, 1, .3, 1) forwards; }
+
+  .nf-home .nf-header .nf-header-inner .nf-navigation {
+    flex: none;
+    width: 770px;
+    height: 74px;
+    gap: 0;
+    padding: 12px;
+    color: #fff;
+    background: #1919196b;
+    border: .5px solid #ffffffcc;
+    border-radius: 24px;
+    box-shadow: 0 5px 20px 0 #00000033;
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
+  .nf-home .nf-header .nf-navigation > a {
+    position: relative;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    flex: none;
+    margin: 0 3px;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 300;
+    color: #fff;
+    background: none;
+    border-radius: 0;
+    transition: .4s;
+  }
+  .nf-home .nf-header .nf-navigation > a:first-child { margin-inline-start: 0; }
+  .nf-home .nf-header .nf-navigation > a:has(+ .nf-language) { margin-inline-end: 10px; }
+  .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 16px;
+    background: #19191966;
+    opacity: 0;
+    transition: .3s;
+  }
+  .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app):is(:hover, :focus)::before { opacity: 1; }
+  /* The current page ("Home") never shows the hover plate. */
+  .nf-home .nf-header .nf-navigation > a:first-child:not(.nf-language):not(.nf-get-app)::before { background: transparent; }
+
+  .nf-home .nf-header .nf-navigation .nf-language {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 16px;
+    background: none;
+    border: 1px solid #ffffffcc;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px 0 #00000033;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+  .nf-home .nf-header .nf-navigation .nf-get-app {
+    display: inline-block;
+    margin: 0;
+    margin-inline-start: 25px;
+    padding: 15px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 400;
+    text-align: center;
+    color: #222;
+    background: #fff;
+    border-radius: 16px;
+    transition: .3s;
+  }
+  .nf-home .nf-header .nf-navigation .nf-get-app:hover { background: #fff; }
+
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo { margin-top: 8px; }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-navigation { width: 800px; }
+  [dir=rtl] .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) { font-size: 13px; }
+  [dir=rtl] .nf-home .nf-header .nf-navigation .nf-get-app {
+    margin-inline-start: 24px;
+    font-size: 12px;
+    line-height: 12px;
+  }
+}
+@keyframes nf-logo-word-in {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes nf-logo-word-out {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(35px); }
+}
+/* Arabic desktop logo: the wordmark sits hidden beside the mark; on hover it appears and the two swap sides (Header.jsx glides them). */
+@media (min-width: 920px) {
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo {
+    align-items: center;
+    width: auto;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-logo svg {
+    flex: none;
+    align-self: flex-start;
+    margin-left: 10px;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-logo .nf-logo-word {
+    position: relative;
+    top: auto;
+    inset-inline-start: auto;
+    flex: none;
+    margin: -20px 10px 0 -20px;
+    visibility: hidden;
+    transform: none;
+    animation: none;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-logo[data-word=in] .nf-logo-word {
+    order: -1;
+    opacity: 1;
+    visibility: visible;
+    animation: none;
+  }
+}
+/* Between the mobile breakpoint and the full pill width the pill shrinks instead of overflowing. */
+@media (min-width: 768px) and (max-width: 1100px) {
+  .nf-home .nf-header .nf-header-inner { padding-inline: 32px; }
+  .nf-home .nf-header .nf-header-inner .nf-navigation,
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-navigation { width: auto; }
+  .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) {
+    margin: 0 1px;
+    padding: 14px 8px;
+    font-size: 14px;
+  }
+  .nf-home .nf-header .nf-navigation .nf-language { margin-inline: 8px; }
+  .nf-home .nf-header .nf-navigation .nf-get-app,
+  [dir=rtl] .nf-home .nf-header .nf-navigation .nf-get-app { margin-inline-start: 8px; }
+}
+
+@media (min-width: 920px) and (max-width: 1100px) {
+  /* Not enough room for the hidden wordmark slot beside the Arabic pill. */
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo { width: 50px; }
+  [dir=rtl] .nf-home .nf-header .nf-logo svg { margin-left: 0; }
+  [dir=rtl] .nf-home .nf-header .nf-logo .nf-logo-word { display: none; }
+}
+
+/* ---------------------------------------------------------------- Home header: mobile bar */
+@media (max-width: 767px) {
+  .nf-home .nf-header,
+  .nf-home .nf-header .nf-header-inner { height: calc(89.56px - 1.5vw); }
+  .nf-home .nf-header .nf-header-inner { padding: 16px; }
+  .nf-home .nf-header .nf-header-inner .nf-logo {
+    top: calc(16.48px - 1.5vw);
+    left: auto;
+    inset-inline-start: calc(58vw - 52.56px);
+    width: 50px;
+    height: 50px;
+    transform: none;
+  }
+  .nf-home .nf-header .nf-menu-toggle {
+    top: 9px;
+    inset-inline-end: 9px;
+    gap: 5px;
+    color: #222;
+  }
+  .nf-home .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
+  .nf-home .nf-home-flow { margin-top: calc(89.56px - 1.5vw); }
+}
+@media (min-width: 768px) and (max-width: 919px) {
+  [dir=rtl] .nf-home .nf-header,
+  [dir=rtl] .nf-home .nf-header .nf-header-inner { height: 84px; }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner { padding: 16px 32px; }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo {
+    position: absolute;
+    top: 11px;
+    left: auto;
+    inset-inline-start: calc(50% - 25px);
+    width: 50px;
+    height: 50px;
+    margin: 0;
+    transform: none;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-logo-word { display: none; }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle {
+    top: 9px;
+    gap: 5px;
+    color: #222;
+  }
+  [dir=rtl] .nf-home .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
+}
+
+/* ---------------------------------------------------------------- Home header: open mobile menu */
+.nf-home .nf-mobile-dialog .nf-mobile-menu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px 64px;
+  -webkit-backdrop-filter: blur(40px);
+  backdrop-filter: blur(40px);
+}
+.nf-home .nf-mobile-dialog { --menu-border: #2222225c; --menu-close: #1f2124; }
+.nf-home .nf-mobile-dialog[data-on-hero=true] { --menu-border: #ffffffcc; --menu-close: #fff; }
+.nf-home .nf-mobile-dialog .nf-mobile-menu-head {
+  display: block;
+  min-height: 0;
+  height: 27px;
+}
+.nf-home .nf-mobile-dialog .nf-mobile-menu-home {
+  display: block;
+  width: 102px;
+  height: 27px;
+  margin: 0 auto;
+}
+.nf-home .nf-mobile-dialog .nf-mobile-menu-head .nf-language {
+  position: absolute;
+  top: 26px;
+  inset-inline-start: 26px;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 13px 14px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 300;
+  border: 1px solid var(--menu-border);
+  border-radius: 16px;
+  box-shadow: 0 5px 20px 0 #00000033;
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+/* The original popup sets its "Ar" switch in Cairo. */
+html:not([dir=rtl]) .nf-home .nf-mobile-dialog .nf-mobile-menu-head .nf-language { font-family: Cairo, sans-serif; }
+.nf-home .nf-mobile-dialog .nf-mobile-menu-close {
+  position: absolute;
+  top: 23px;
+  inset-inline: auto 13px;
+  color: var(--menu-close);
+  transform: none;
+}
+.nf-home .nf-mobile-dialog .nf-mobile-menu nav { margin: 0; }
+.nf-home .nf-mobile-dialog .nf-mobile-menu nav > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 18px 8px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 300;
+}
+.nf-home .nf-mobile-dialog .nf-mobile-menu .nf-get-app {
+  display: inline-block;
+  align-self: center;
+  min-height: 0;
+  margin-top: -15px;
+  padding: 15px 20px;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 400;
+  border-radius: 16px;
+}
+
+/* ---------------------------------------------------------------- Hero: shared */
+.nf-home .nf-hero-shade { background: linear-gradient(to top, #22222280 0%, #22222200 100%); }
+.nf-home .nf-hero-content {
+  display: flex;
+  gap: 5px;
+  align-items: stretch;
+  justify-content: flex-start;
+  max-width: 1664px;
+}
+.nf-home .nf-hero-title {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+}
+.nf-home .nf-hero-title .nf-availability {
+  align-self: flex-start;
+  margin: 0 0 15px;
+  padding: 12px;
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 400;
+  background: #1919196b;
+  border: .5px solid #ffffffcc;
+  border-radius: 40px;
+}
+.nf-home .nf-hero-title .nf-availability::before {
+  width: 8px;
+  height: 8px;
+  box-shadow: none;
+}
+.nf-home .nf-hero-tagline {
+  margin: 0 0 10px;
+  font-size: 34px;
+  line-height: 1.65;
+  font-weight: 300;
+}
+.nf-home .nf-hero-title .nf-hero-headline {
+  margin: -10px 0 5px;
+  padding: 0;
+  font-size: 76px;
+  line-height: 1.2;
+  font-weight: 400;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.nf-home .nf-hero-headline .nf-hero-word { white-space: nowrap; }
+.nf-home .nf-hero-headline .nf-hero-space {
+  width: .3em;
+  white-space: pre;
+  animation: none;
+}
+[dir=rtl] .nf-home .nf-hero-title .nf-hero-headline {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 0 15px;
+  font-size: 78px;
+}
+[dir=rtl] .nf-home .nf-hero-headline .nf-hero-word { animation-duration: 1s; }
+[dir=rtl] .nf-home .nf-hero-headline .nf-hero-space { width: 13px; }
+[dir=rtl] .nf-home .nf-hero-tagline { font-size: 32px; }
+
+.nf-home .nf-hero-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  margin: 0;
+}
+.nf-home .nf-hero-summary > p {
+  max-width: none;
+  margin: 0;
+  font-weight: 300;
+}
+.nf-home .nf-home-counters > div {
+  flex: none;
+  justify-content: flex-end; /* column-reverse: keeps the number on the top edge, the label overflows below like the original */
+  height: 50px;
+  padding: 0;
+  border: 0 solid #fff;
+  border-inline-end-width: 1px;
+}
+.nf-home .nf-home-counters > div:last-child { border-inline-end-width: 0; }
+.nf-home .nf-home-counters dt { font-weight: 300; }
+.nf-home .nf-home-counters dd {
+  margin: 0;
+  font-weight: 400;
+}
+.nf-home .nf-counter-value { display: flex; }
+
+/* Reviews row under the headline: overlapping avatars with a "+1k" bubble, then the copy and the star rating. */
+.nf-home .nf-hero-reviews {
+  display: flex;
+  align-items: flex-end;
+}
+.nf-home .nf-hero-avatars {
+  display: flex;
+  flex: 0 1 270px;
+  align-items: center;
+  min-width: 0;
+}
+.nf-home .nf-hero-avatars picture {
+  display: block;
+  flex: none;
+  align-self: flex-start;
+}
+.nf-home .nf-hero-avatars picture + picture { margin-inline-start: -20px; }
+.nf-home .nf-hero-avatars img {
+  display: block;
+  width: 47.43px;
+  max-width: none;
+  height: 47.43px;
+}
+.nf-home .nf-hero-avatars-more {
+  position: relative;
+  flex: none;
+  margin: 0 0 -19px;
+  margin-inline-start: -35px;
+  padding-bottom: 18.44px;
+  font-size: 10.54px;
+  line-height: 1.65;
+  font-weight: 600;
+}
+.nf-home .nf-hero-reviews-copy {
+  display: flex;
+  flex: 0 1 100%;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.nf-home .nf-hero-reviews-copy > p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  font-weight: 300;
+}
+.nf-home .nf-hero-rating {
+  display: flex;
+  align-items: flex-start;
+}
+.nf-home .nf-hero-rating img {
+  flex: 0 1 129.5px;
+  min-width: 0;
+  height: auto;
+  margin-inline-end: 8px;
+}
+.nf-home .nf-hero-rating p {
+  flex: 0 1 100%;
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.3;
+  font-weight: 400;
+}
+.nf-home .nf-hero-rating-mobile { display: none; }
+[dir=rtl] .nf-home .nf-hero-reviews { align-items: center; }
+[dir=rtl] .nf-home .nf-hero-reviews-copy { padding: 10px; }
+
+/* "Download App": the label and the arrow box swap sides on hover. */
+.nf-home .nf-hero-summary .nf-hero-download {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  gap: 10px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 8px;
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 1.3;
+  font-weight: 400;
+  color: #222;
+  background: #fff;
+  border-radius: 16px;
+}
+.nf-home .nf-hero-download-icon {
+  position: relative;
+  display: flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  color: #fff;
+  background: #222;
+  border-radius: 8px;
+}
+.nf-home .nf-hero-download-icon svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  transform: translate(-50%, -50%) rotate(0deg);
+  transition: transform .65s cubic-bezier(.22, 1, .36, 1);
+}
+
+/* ---------------------------------------------------------------- Hero: desktop */
+@media (min-width: 768px) {
+  .nf-home .nf-home-flow { margin-top: 138px; }
+  .nf-home .nf-hero-title {
+    flex: 0 1 62%;
+  }
+  .nf-home .nf-hero-summary {
+    flex: 0 1 40%;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 5px;
+  }
+  .nf-home .nf-hero-summary .nf-home-counters {
+    align-self: stretch;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+  .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) { padding-inline-end: 20px; }
+  .nf-home .nf-hero-summary .nf-home-counters dt {
+    font-size: 14px;
+    line-height: 35px;
+  }
+  .nf-home .nf-hero-summary .nf-home-counters dd {
+    font-size: 24px;
+    line-height: 24px;
+  }
+  .nf-home .nf-hero-summary > p {
+    align-self: flex-end;
+    font-size: 18px;
+    line-height: 21px;
+  }
+  .nf-home .nf-hero-summary .nf-hero-download {
+    align-self: flex-end;
+    width: max-content;
+    margin-inline-end: 210px;
+    justify-content: space-between;
+  }
+  .nf-home .nf-hero-download[data-hovered=true] .nf-hero-download-icon { order: -1; }
+  .nf-home .nf-hero-download[data-hovered=true] .nf-hero-download-icon svg { transform: translate(-50%, -50%) rotate(-25deg); }
+  [dir=rtl] .nf-home .nf-hero-download[data-hovered=true] .nf-hero-download-icon svg { transform: translate(-50%, -50%) rotate(25deg); }
+
+  [dir=rtl] .nf-home .nf-hero-title {
+    flex-basis: 65%;
+  }
+  [dir=rtl] .nf-home .nf-hero-summary {
+    flex-basis: 35%;
+    align-items: flex-start;
+    padding-bottom: 0;
+  }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters { justify-content: flex-start; }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div:nth-child(2) .nf-counter-value {
+    gap: 3px;
+    padding-inline-start: 3px;
+  }
+  [dir=rtl] .nf-home .nf-hero-summary > p {
+    align-self: stretch;
+    min-width: 0;
+    min-height: 42px;
+  }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-hero-download {
+    align-self: flex-start;
+    margin: 0 0 10px;
+  }
+}
+
+/* Narrow desktop: the original's fixed offsets no longer fit, so the summary column simply fills its share. */
+@media (min-width: 768px) and (max-width: 1100px) {
+  .nf-home .nf-hero-summary,
+  [dir=rtl] .nf-home .nf-hero-summary { align-items: flex-start; }
+  .nf-home .nf-hero-summary .nf-home-counters {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    row-gap: 12px;
+    padding-inline-end: 0;
+  }
+  .nf-home .nf-hero-summary .nf-home-counters > div { height: 59px; }
+  .nf-home .nf-hero-summary > p {
+    align-self: stretch;
+    min-width: 0;
+  }
+  .nf-home .nf-hero-summary > p br { display: none; }
+  .nf-home .nf-hero-summary .nf-hero-download {
+    align-self: flex-start;
+    margin-inline-end: 0;
+  }
+  .nf-home .nf-hero-title .nf-hero-headline,
+  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: clamp(48px, 6.6vw, 76px); }
+}
+
+/* ---------------------------------------------------------------- Hero: mobile */
+@media (max-width: 767px) {
+  .nf-home .nf-home-hero { padding-bottom: calc(16px + .12 * (100vw - 32px)); }
+  .nf-home .nf-hero-content {
+    flex-direction: column;
+    gap: 0;
+  }
+  .nf-home .nf-hero-title {
+    flex: none;
+  }
+  .nf-home .nf-hero-title .nf-availability {
+    padding: 10px;
+    font-size: 10px;
+  }
+  .nf-home .nf-hero-title .nf-availability::before {
+    width: 6px;
+    height: 6px;
+  }
+  .nf-home .nf-hero-tagline,
+  [dir=rtl] .nf-home .nf-hero-tagline { font-size: 14px; }
+  .nf-home .nf-hero-title .nf-hero-headline,
+  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline {
+    margin: -10px 0 5px;
+    font-size: 33px;
+  }
+  .nf-home .nf-hero-reviews,
+  [dir=rtl] .nf-home .nf-hero-reviews { align-items: center; }
+  .nf-home .nf-hero-avatars { flex: 0 0 125px; }
+  .nf-home .nf-hero-avatars picture + picture { margin-inline-start: -15px; }
+  .nf-home .nf-hero-avatars img {
+    width: 32.34px;
+    height: 32.34px;
+  }
+  .nf-home .nf-hero-avatars-more { margin-inline-start: -26px; }
+  .nf-home .nf-hero-reviews-copy,
+  [dir=rtl] .nf-home .nf-hero-reviews-copy {
+    flex: 1 1 0;
+    gap: 4px;
+    padding: 0;
+  }
+  .nf-home .nf-hero-reviews-copy > p { font-size: 9px; }
+  .nf-home .nf-hero-rating {
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .nf-home .nf-hero-rating img {
+    flex-basis: 80px;
+    margin: 0;
+  }
+  .nf-home .nf-hero-rating p { font-size: 10px; }
+  [dir=rtl] .nf-home .nf-hero-rating { display: block; }
+  [dir=rtl] .nf-home .nf-hero-rating img {
+    display: block;
+    width: 80px;
+    margin: 5px 0 6.8px;
+  }
+  [dir=rtl] .nf-home .nf-hero-rating-desktop { display: none; }
+  [dir=rtl] .nf-home .nf-hero-rating-mobile { display: inline; }
+  /* The original English mobile headline is plain text: it has no word reveal. */
+  html:not([dir=rtl]) .nf-home .nf-hero-headline :is(.nf-hero-word, .nf-hero-space) {
+    display: inline;
+    width: auto;
+    white-space: normal;
+    animation: none;
+  }
+  [dir=rtl] .nf-home .nf-hero-headline .nf-hero-space { width: auto; }
+  .nf-home .nf-hero-summary {
+    flex: none;
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+  }
+  .nf-home .nf-hero-summary > p {
+    align-self: stretch;
+    min-height: 42px;
+    font-size: 12px;
+    line-height: 21px;
+    text-align: center;
+  }
+  .nf-home .nf-hero-summary .nf-hero-download {
+    width: 100%;
+    justify-content: center;
+  }
+  .nf-home .nf-hero-summary .nf-hero-download-icon {
+    position: absolute;
+    top: 8px;
+    inset-inline-end: 8px;
+  }
+  .nf-home .nf-hero-download-icon svg { margin-left: 1px; }
+  [dir=rtl] .nf-home .nf-hero-download-icon svg { margin-left: -1px; }
+
+  /* Counters strip under the hero. */
+  .nf-home .nf-mobile-counters { padding: 16px; }
+  .nf-home .nf-mobile-counters .nf-home-counters {
+    justify-content: space-between;
+    text-align: start;
+  }
+  .nf-home .nf-mobile-counters .nf-home-counters > div:not(:last-child) { padding-inline-end: 10px; }
+  .nf-home .nf-mobile-counters .nf-home-counters dt {
+    font-size: 12px;
+    line-height: 30px;
+  }
+  [dir=rtl] .nf-home .nf-mobile-counters .nf-home-counters dt {
+    font-size: 10px;
+    line-height: 25px;
+  }
+  .nf-home .nf-mobile-counters .nf-home-counters dd {
+    font-size: 21px;
+    line-height: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-home .nf-header .nf-header-inner,
+  .nf-home .nf-header .nf-logo .nf-logo-word { animation: none; }
+  .nf-home .nf-header .nf-logo[data-word=in] .nf-logo-word {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The original theme renders all text with grayscale antialiasing; without it weight 300 reads visibly heavier on macOS. */
+.nf-header,
+.nf-home .nf-home-hero,
+.nf-home .nf-mobile-counters {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

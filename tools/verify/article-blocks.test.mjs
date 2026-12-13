@@ -60,5 +60,5 @@ test('render refuses unsafe or malformed stored data', () => {
   assert.throws(() => render([{ tag: 'p', attrs: { onclick: 'alert(1)' }, children: [] }]), /Invalid article attribute/);
   assert.throws(() => render([{ tag: 'span', attrs: { style: 'background:url(javascript:x)' }, children: [] }]), /Invalid article style/);
   assert.throws(() => render([{ text: 'x', tag: 'script' }]), /Invalid article text/);
-  assert.throws(() => render([{ tag: 'br', attrs: {}, children: [{ text: 'x' }] }]), /Invalid article line break/);
+  assert.throws(() => render([{ tag: 'br', attrs: {}, children: [{ text: 'x' }] }]), /Invalid article void element/);
 });

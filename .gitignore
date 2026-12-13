@@ -1,6 +1,7 @@
 node_modules/
 .next/
 .env*
+!.env.example
 .DS_Store
 .migration/
 verification/
@@ -8,3 +9,5 @@ __pycache__/
 verification/
 .next/
 .next-dev/
+.next-*/
+.cms/

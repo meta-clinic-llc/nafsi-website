@@ -2,6 +2,8 @@ import resources from "../../content/shared/emergency-resources.json";
 
 export default function EmergencyResources({ locale }) {
   const copy = resources[locale];
+  if (!copy) throw new Error(`Unknown emergency locale: ${locale}`);
+  if (copy.approvalStatus !== 'approved') return null;
   return (
 /* BEGIN EMERGENCY MARKUP */
             <div className={"elementor-element elementor-element-ed400aa e-con-full e-flex e-con e-child"} data-id={"ed400aa"} data-element_type={"container"} data-e-type={"container"}>

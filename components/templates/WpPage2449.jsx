@@ -575,7 +575,7 @@ export default function WpPage2449({ p }) {
                               {" "}
                               <div className={"elementor-element elementor-element-a7a674f e-con-full e-flex e-con e-child"} data-id={"a7a674f"} data-element_type={"container"} data-e-type={"container"}>
                                 {" "}
-                                <a className={"elementor-element elementor-element-ee3f9cc e-con-full buttons elementor-hidden-mobile e-flex e-con e-child"} data-id={"ee3f9cc"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/ar/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/#download"}>
+                                <a className={"elementor-element elementor-element-ee3f9cc e-con-full buttons elementor-hidden-mobile e-flex e-con e-child"} data-id={"ee3f9cc"} data-element_type={"container"} data-e-type={"container"} data-settings={"{\"background_background\":\"classic\"}"} href={"/ar/#download"}>
                                   {" "}
                                   <div className={"elementor-element elementor-element-aa8315c headi elementor-widget elementor-widget-heading"} data-id={"aa8315c"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
                                     {" "}

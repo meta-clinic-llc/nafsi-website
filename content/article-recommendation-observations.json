@@ -4,11 +4,11 @@
     "P2347": {
       "desktop": [
         "Card2362:3195",
-        "Card2362:2367",
-        "Card2362:2347",
         "Card2362:2349",
         "Card2362:2351",
-        "Card2362:2353"
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357"
       ],
       "mobile": [
         "Card2362:3195",
@@ -19,33 +19,33 @@
         "Card2362:2351"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:49:48.491Z",
-        "mobile": "2026-12-06T07:49:56.398Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P2349": {
       "desktop": [
         "Card2362:3195",
-        "Card2362:2353",
-        "Card2362:2355",
-        "Card2362:2357",
-        "Card2362:2359",
-        "Card2362:2361"
-      ],
-      "mobile": [
-        "Card2362:3195",
-        "Card2362:2367",
         "Card2362:2347",
         "Card2362:2349",
         "Card2362:2351",
-        "Card2362:2353"
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:53:05.323Z",
-        "mobile": "2026-12-06T07:53:12.415Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P2351": {
       "desktop": [
@@ -65,58 +65,12 @@
         "Card2362:2355"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:48:17.436Z",
-        "mobile": "2026-12-06T07:48:25.995Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P2353": {
-      "desktop": [
-        "Card2362:3195",
-        "Card2362:2367",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351",
-        "Card2362:2353"
-      ],
-      "mobile": [
-        "Card2362:3195",
-        "Card2362:2367",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351",
-        "Card2362:2353"
-      ],
-      "observedAt": {
-        "desktop": "2026-12-06T07:47:58.599Z",
-        "mobile": "2026-12-06T07:48:07.873Z"
-      },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
-    },
-    "P2355": {
-      "desktop": [
-        "Card2362:3195",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351",
-        "Card2362:2353",
-        "Card2362:2355"
-      ],
-      "mobile": [
-        "Card2362:3195",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351",
-        "Card2362:2353",
-        "Card2362:2355"
-      ],
-      "observedAt": {
-        "desktop": "2026-12-06T07:49:04.371Z",
-        "mobile": "2026-12-06T07:49:11.589Z"
-      },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
-    },
-    "P2357": {
       "desktop": [
         "Card2362:3195",
         "Card2362:2353",
@@ -127,19 +81,19 @@
       ],
       "mobile": [
         "Card2362:3195",
-        "Card2362:2347",
         "Card2362:2349",
         "Card2362:2351",
         "Card2362:2353",
-        "Card2362:2355"
+        "Card2362:2355",
+        "Card2362:2357"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:48:33.896Z",
-        "mobile": "2026-12-06T07:48:42.024Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
-    "P2359": {
+    "P2355": {
       "desktop": [
         "Card2362:3195",
         "Card2362:2361",
@@ -150,19 +104,19 @@
       ],
       "mobile": [
         "Card2362:3195",
-        "Card2362:2365",
-        "Card2362:2367",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351"
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:47:41.441Z",
-        "mobile": "2026-12-06T07:47:48.887Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
-    "P2361": {
+    "P2357": {
       "desktop": [
         "Card2362:3195",
         "Card2362:2367",
@@ -173,17 +127,63 @@
       ],
       "mobile": [
         "Card2362:3195",
-        "Card2362:2367",
         "Card2362:2347",
         "Card2362:2349",
         "Card2362:2351",
-        "Card2362:2353"
+        "Card2362:2353",
+        "Card2362:2355"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:49:19.155Z",
-        "mobile": "2026-12-06T07:49:26.665Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2359": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2347",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
+    },
+    "P2361": {
+      "desktop": [
+        "Card2362:3195",
+        "Card2362:2361",
+        "Card2362:2365",
+        "Card2362:2367",
+        "Card2362:2347",
+        "Card2362:2349"
+      ],
+      "mobile": [
+        "Card2362:3195",
+        "Card2362:2349",
+        "Card2362:2351",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357"
+      ],
+      "observedAt": {
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
+      },
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P2365": {
       "desktop": [
@@ -196,26 +196,26 @@
       ],
       "mobile": [
         "Card2362:3195",
-        "Card2362:2347",
-        "Card2362:2349",
-        "Card2362:2351",
         "Card2362:2353",
-        "Card2362:2355"
+        "Card2362:2355",
+        "Card2362:2357",
+        "Card2362:2359",
+        "Card2362:2361"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:49:33.883Z",
-        "mobile": "2026-12-06T07:49:41.241Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P2367": {
       "desktop": [
         "Card2362:3195",
+        "Card2362:2353",
+        "Card2362:2355",
+        "Card2362:2357",
         "Card2362:2359",
-        "Card2362:2361",
-        "Card2362:2365",
-        "Card2362:2367",
-        "Card2362:2347"
+        "Card2362:2361"
       ],
       "mobile": [
         "Card2362:3195",
@@ -226,33 +226,33 @@
         "Card2362:2355"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:53:20.611Z",
-        "mobile": "2026-12-06T07:53:27.651Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P3190": {
       "desktop": [
         "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
         "Card1027:876",
-        "Card1027:877",
-        "Card1027:878",
-        "Card1027:879",
-        "Card1027:881"
+        "Card1027:877"
       ],
       "mobile": [
         "Card1027:3190",
-        "Card1027:881",
-        "Card1027:883",
         "Card1027:885",
         "Card1027:873",
-        "Card1027:874"
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:54:47.371Z",
-        "mobile": "2026-12-06T07:54:54.643Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P3195": {
       "desktop": [
@@ -265,72 +265,72 @@
       ],
       "mobile": [
         "Card2362:3195",
+        "Card2362:2347",
         "Card2362:2349",
         "Card2362:2351",
         "Card2362:2353",
-        "Card2362:2355",
-        "Card2362:2357"
+        "Card2362:2355"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:48:49.249Z",
-        "mobile": "2026-12-06T07:48:57.184Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P873": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:885",
         "Card1027:873",
         "Card1027:874",
         "Card1027:875",
-        "Card1027:876"
+        "Card1027:876",
+        "Card1027:877"
       ],
       "mobile": [
         "Card1027:3190",
-        "Card1027:878",
-        "Card1027:879",
-        "Card1027:881",
-        "Card1027:883",
-        "Card1027:885"
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:55:47.211Z",
-        "mobile": "2026-12-06T07:55:54.639Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P874": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876",
-        "Card1027:877",
-        "Card1027:878"
-      ],
-      "mobile": [
-        "Card1027:3190",
-        "Card1027:885",
         "Card1027:873",
         "Card1027:874",
         "Card1027:875",
-        "Card1027:876"
+        "Card1027:876",
+        "Card1027:877"
+      ],
+      "mobile": [
+        "Card1027:3190",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:54:18.779Z",
-        "mobile": "2026-12-06T07:54:25.807Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P875": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:873",
-        "Card1027:874",
-        "Card1027:875",
         "Card1027:876",
-        "Card1027:877"
+        "Card1027:877",
+        "Card1027:878",
+        "Card1027:879",
+        "Card1027:881"
       ],
       "mobile": [
         "Card1027:3190",
@@ -341,33 +341,33 @@
         "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:53:49.148Z",
-        "mobile": "2026-12-06T07:53:56.249Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P876": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:885",
-        "Card1027:873",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876"
+        "Card1027:876",
+        "Card1027:877",
+        "Card1027:878",
+        "Card1027:879",
+        "Card1027:881"
       ],
       "mobile": [
         "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
         "Card1027:873",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876",
-        "Card1027:877"
+        "Card1027:874"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:55:19.034Z",
-        "mobile": "2026-12-06T07:55:27.566Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P877": {
       "desktop": [
@@ -380,132 +380,132 @@
       ],
       "mobile": [
         "Card1027:3190",
-        "Card1027:885",
         "Card1027:873",
         "Card1027:874",
         "Card1027:875",
-        "Card1027:876"
+        "Card1027:876",
+        "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:55:01.795Z",
-        "mobile": "2026-12-06T07:55:08.861Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P878": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:885",
         "Card1027:873",
         "Card1027:874",
         "Card1027:875",
-        "Card1027:876"
+        "Card1027:876",
+        "Card1027:877"
       ],
       "mobile": [
         "Card1027:3190",
-        "Card1027:883",
-        "Card1027:885",
         "Card1027:873",
         "Card1027:874",
-        "Card1027:875"
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:54:32.910Z",
-        "mobile": "2026-12-06T07:54:39.958Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P879": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876",
-        "Card1027:877",
-        "Card1027:878"
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
       ],
       "mobile": [
         "Card1027:3190",
+        "Card1027:873",
+        "Card1027:874",
+        "Card1027:875",
         "Card1027:876",
-        "Card1027:877",
-        "Card1027:878",
-        "Card1027:879",
-        "Card1027:881"
+        "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:47:26.053Z",
-        "mobile": "2026-12-06T07:47:33.534Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P881": {
       "desktop": [
         "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
+        "Card1027:873",
+        "Card1027:874"
+      ],
+      "mobile": [
+        "Card1027:3190",
         "Card1027:873",
         "Card1027:874",
         "Card1027:875",
         "Card1027:876",
         "Card1027:877"
       ],
-      "mobile": [
-        "Card1027:3190",
-        "Card1027:879",
-        "Card1027:881",
-        "Card1027:883",
-        "Card1027:885",
-        "Card1027:873"
-      ],
       "observedAt": {
-        "desktop": "2026-12-06T07:54:03.357Z",
-        "mobile": "2026-12-06T07:54:10.433Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P883": {
       "desktop": [
         "Card1027:3190",
-        "Card1027:881",
-        "Card1027:883",
-        "Card1027:885",
         "Card1027:873",
-        "Card1027:874"
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
       ],
       "mobile": [
         "Card1027:3190",
-        "Card1027:881",
-        "Card1027:883",
-        "Card1027:885",
         "Card1027:873",
-        "Card1027:874"
+        "Card1027:874",
+        "Card1027:875",
+        "Card1027:876",
+        "Card1027:877"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:56:01.718Z",
-        "mobile": "2026-12-06T07:56:08.753Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     },
     "P885": {
       "desktop": [
         "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
         "Card1027:873",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876",
-        "Card1027:877"
+        "Card1027:874"
       ],
       "mobile": [
         "Card1027:3190",
+        "Card1027:881",
+        "Card1027:883",
+        "Card1027:885",
         "Card1027:873",
-        "Card1027:874",
-        "Card1027:875",
-        "Card1027:876",
-        "Card1027:877"
+        "Card1027:874"
       ],
       "observedAt": {
-        "desktop": "2026-12-06T07:53:34.691Z",
-        "mobile": "2026-12-06T07:53:41.719Z"
+        "desktop": "2026-12-10",
+        "mobile": "2026-12-10"
       },
-      "evidence": "One HTML response per device; card fields matched against the local catalogue by hash."
+      "evidence": "Current HTML captured separately by device; titles, destinations and image sources checked against catalogue."
     }
   }
 }

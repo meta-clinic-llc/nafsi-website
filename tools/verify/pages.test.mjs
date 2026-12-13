@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { resolve } from "../../lib/pages.mjs";
+import { canonicalSiteHref } from "../../lib/therapist-urls.mjs";
 
 const routes = JSON.parse(await readFile("content/site/routes.json", "utf8"));
 
@@ -10,10 +11,11 @@ for (const path of ["/therapist-profile/", "/ar/المعالج/"]) {
     const prefix = `${path}?id=`;
     const valid = Object.keys(routes).find(key => key.startsWith(prefix));
     assert.ok(valid, "fixture contains a known therapist");
-    assert.equal(resolve(path, new URLSearchParams(valid.slice(path.length))).status, 200);
+    assert.equal(resolve(path, new URLSearchParams(valid.slice(path.length))).redirect, canonicalSiteHref(valid));
     assert.equal(resolve(path, new URLSearchParams("id=not-a-therapist")).status, 404);
-    assert.equal(resolve(path, new URLSearchParams("id=")).status, 200);
-    assert.equal(resolve(path, new URLSearchParams()).status, 200);
+    const directory = path.startsWith('/ar/') ? '/ar/المعالجون/' : '/therapists/';
+    assert.equal(resolve(path, new URLSearchParams("id=")).redirect, directory);
+    assert.equal(resolve(path, new URLSearchParams()).redirect, directory);
   });
 }
 

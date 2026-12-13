@@ -6,8 +6,10 @@ export function migrateArticleListingIntro(source, name) {
   const locale = localeFor(name);
   if (!locale) return source;
   const before = baseline[locale];
-  if (source.split(before).length !== 2) throw new Error(`Unexpected article listing intro: ${name}`);
-  return introImport + source.replace(before, `                      <ArticleListingIntro locale={"${locale}"} />\n`);
+  const count = source.split(before).length - 1;
+  const expectedCount = name === 'ContentP2391' && source.includes('if (mobile) return (') ? 2 : 1;
+  if (count !== expectedCount) throw new Error(`Unexpected article listing intro: ${name}`);
+  return introImport + source.replaceAll(before, `                      <ArticleListingIntro locale={"${locale}"} />\n`);
 }
 export function restoreArticleListingIntro(source, name) {
   const locale = localeFor(name);
@@ -15,6 +17,8 @@ export function restoreArticleListingIntro(source, name) {
   if (!source.startsWith(introImport)) throw new Error(`Missing article listing intro import: ${name}`);
   source = source.slice(introImport.length);
   const token = `                      <ArticleListingIntro locale={"${locale}"} />\n`;
-  if (source.split(token).length !== 2) throw new Error(`Unexpected migrated article listing intro: ${name}`);
-  return source.replace(token, baseline[locale]);
+  const count = source.split(token).length - 1;
+  const expectedCount = name === 'ContentP2391' && source.includes('if (mobile) return (') ? 2 : 1;
+  if (count !== expectedCount) throw new Error(`Unexpected migrated article listing intro: ${name}`);
+  return source.replaceAll(token, baseline[locale]);
 }

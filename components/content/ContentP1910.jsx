@@ -1,6 +1,8 @@
 // /ar/الرئيسية/
 import HomeHeroIntro from "../core/HomeHeroIntro.mjs";
 import HomeHeroHeadline from "../core/HomeHeroHeadline.mjs";
+import HomeCareCopy from "../core/HomeCareCopy.mjs";
+import homeCareContent from "../../content/site/home-care-copy.json";
 import { HomeTherapistText, HomeTherapistPortrait } from "../core/HomeTherapistFields.mjs";
 import homeTherapistsContent from "../../content/site/home-therapists.json";
 import HomeSectionCopy from "../core/HomeSectionCopy.mjs";
@@ -45,7 +47,7 @@ export default function ContentP1910({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-a32c1a8 elementor-widget elementor-widget-html"} data-id={"a32c1a8"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <HomeHeroHeadline locale={"ar"} />
+                    <HomeHeroHeadline locale={"ar"} primary={!mobile} />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n.ar-blur-text-reveal {\n font-family: 'Cairo', sans-serif !important;\n  font-size: 78px;\n  font-weight: 400;\n  color: #ffffff;\n  display: flex;\n  flex-wrap: wrap;\n  line-height: 1.2;\n  direction: rtl;\n  column-gap: 13px; \n}\n\n.ar-blur-text-reveal .ar-word {\n  display: inline-block;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: arBlurIn 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n@keyframes arBlurIn {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n" }} />
                     {" "}
@@ -241,7 +243,7 @@ export default function ContentP1910({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-ca7172d elementor-widget elementor-widget-html"} data-id={"ca7172d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                     {" "}
-                    <HomeHeroHeadline locale={"ar"} mobile />
+                    <HomeHeroHeadline locale={"ar"} mobile primary={mobile} />
                     {" "}
                     <style dangerouslySetInnerHTML={{ __html: "\n@import url('/vendor/93b32d159716608a291c.css');\n.ar-blur-text-reveal2 {\n font-family: 'Cairo', sans-serif !important;\n  font-size: 33px;\n  font-weight: 400;\n  color: #ffffff;\n  display: flex;\n  flex-wrap: wrap;\n  line-height: 1.2;\n  direction: rtl;\n}\n\n.ar-blur-text-reveal2 .ar-word {\n  display: inline-block;\n  opacity: 0;\n  filter: blur(12px);\n  transform: translateY(10px);\n  animation: arBlurIn 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;\n  will-change: transform, filter, opacity;\n}\n\n.ar-blur-text-reveal .ar-whitespace {\n  display: inline-block;\n  flex: 0 0 auto;\n  width: 0.45em;\n}\n\n@keyframes arBlurIn {\n  0% {\n    opacity: 0;\n    filter: blur(12px);\n    transform: translateY(10px);\n  }\n  100% {\n    opacity: 1;\n    filter: blur(0px);\n    transform: translateY(0);\n  }\n}\n@media (max-width: 767px) {\n  .blur-text-reveal2 {\n    font-size: 33px !important;\n  }\n}\n" }} />
                     {" "}
@@ -448,21 +450,9 @@ export default function ContentP1910({ mobile }) {
                   {" "}
                   <div className={"elementor-element elementor-element-95f99f2 e-con-full e-flex e-con e-child"} data-id={"95f99f2"} data-element_type={"container"} data-e-type={"container"}>
                     {" "}
-                    <div className={"elementor-element elementor-element-9a04cc0 elementor-widget elementor-widget-heading"} data-id={"9a04cc0"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                      {" "}
-                      <h2 className={"elementor-heading-title elementor-size-default"}>
-                        {"احصل على رعاية نفسية على مدار الساعة"}
-                      </h2>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"heading"} copy={homeCareContent["ar"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-9e489c7 elementor-widget elementor-widget-text-editor"} data-id={"9e489c7"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {" بين يديك، في أي وقت."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"tagline"} copy={homeCareContent["ar"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-8a2ca68 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"} data-id={"8a2ca68"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"icon-list.default"}>
                       {" "}
@@ -552,35 +542,13 @@ export default function ContentP1910({ mobile }) {
                       {" "}
                     </div>
                     {" "}
-                    <div className={"elementor-element elementor-element-a3003ee elementor-hidden-mobile elementor-widget elementor-widget-text-editor"} data-id={"a3003ee"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت."}
-                        <br />
-                        {" كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"desktop"} copy={homeCareContent["ar"]} />
                     {" "}
-                    <div className={"elementor-element elementor-element-57f625e elementor-hidden-desktop elementor-hidden-tablet elementor-widget elementor-widget-text-editor"} data-id={"57f625e"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"text-editor.default"}>
-                      {" "}
-                      <p>
-                        {"مع تطبيق نفسي هيلث، يمكنك الوصول إلى أدوات وخدمات الصحة النفسية أينما كنت وفي أي وقت."}
-                        <br />
-                        {" كل ما تحتاجه للحفاظ على توازنك النفسي بين يديك."}
-                      </p>
-                      {" "}
-                    </div>
+                    <HomeCareCopy locale={"ar"} field={"mobile"} copy={homeCareContent["ar"]} />
                     {" "}
                     <div className={"elementor-element elementor-element-d830dd6 e-con-full e-flex e-con e-child"} data-id={"d830dd6"} data-element_type={"container"} data-e-type={"container"}>
                       {" "}
-                      <div className={"elementor-element elementor-element-a476aeb elementor-widget elementor-widget-heading"} data-id={"a476aeb"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"heading.default"}>
-                        {" "}
-                        <h2 className={"elementor-heading-title elementor-size-default"}>
-                          {"موثوق به من قِبل المؤسسات حول العالم"}
-                        </h2>
-                        {" "}
-                      </div>
+                      <HomeCareCopy locale={"ar"} field={"trusted"} copy={homeCareContent["ar"]} />
                       {" "}
                       <div className={"elementor-element elementor-element-602863d elementor-widget elementor-widget-html"} data-id={"602863d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"html.default"}>
                         {" "}
@@ -815,7 +783,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6ade6dcace2302c21fb79967"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/ayesha-abdulla/"} data-nafsi-profile-id={"6ade6dcace2302c21fb79967"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -887,7 +855,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6a686d90df2787af76ec31a9"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/ayesha-ali-aljaberi/"} data-nafsi-profile-id={"6a686d90df2787af76ec31a9"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -959,7 +927,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=665aeddc023d0b1a2f5bbcfd"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/dana-ihsan/"} data-nafsi-profile-id={"665aeddc023d0b1a2f5bbcfd"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1031,7 +999,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6acdd5c680bd05527160fe3e"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/layth-sahib/"} data-nafsi-profile-id={"6acdd5c680bd05527160fe3e"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1103,7 +1071,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6a35110ddf2787af76ec31a1"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/fatima-abu-haliqa/"} data-nafsi-profile-id={"6a35110ddf2787af76ec31a1"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1175,7 +1143,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6640d952fb71e306c5c8489a"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/greta-lomurno/"} data-nafsi-profile-id={"6640d952fb71e306c5c8489a"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1247,7 +1215,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=66fc02eeb5ed104fd0b915ea"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/haifa-bitar/"} data-nafsi-profile-id={"66fc02eeb5ed104fd0b915ea"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}
@@ -1319,7 +1287,7 @@ export default function ContentP1910({ mobile }) {
                                 {" "}
                                 <div className={"swiper-slide"}>
                                   {" "}
-                                  <a href={"/ar/المعالج/?id=6a9ee2c40e6d54331df3fb74"} className={"therapist-card-link"}>
+                                  <a href={"/ar/المعالجون/hanadi-alsallakh/"} data-nafsi-profile-id={"6a9ee2c40e6d54331df3fb74"} className={"therapist-card-link"}>
                                     {" "}
                                     <div className={"therapist-card"}>
                                       {" "}

@@ -47,7 +47,7 @@ test('Arabic mobile logo and menu are clickable without changing the header imag
         await page.waitForTimeout(500);
         assert.equal(await page.locator('.elementor-popup-modal:visible').count(), 0);
         await logo.click({ timeout: 5000 });
-        assert.equal(decodeURIComponent(new URL(page.url()).pathname), '/ar/الرئيسية/');
+        assert.equal(decodeURIComponent(new URL(page.url()).pathname), '/ar/');
       } finally { await page.close(); }
     }
   } finally { await browser.close(); }

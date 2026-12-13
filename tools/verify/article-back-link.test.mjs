@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { migrateArticleBackLink, restoreArticleBackLink } from '../source/article-back-link.mjs';
+import { restoreNativeArticleBody } from './restore-native-article-body.mjs';
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -30,7 +31,7 @@ function compile(source) {
 test('article back link preserves rendered DOM, paths and regenerated templates in both languages', async () => {
   const component = compile(await readFile(componentUrl, 'utf8'));
   for (const [name, locale] of [['SinglePost1802', 'en'], ['SinglePost2384', 'ar']]) {
-    const current = await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8');
+    const current = restoreNativeArticleBody(await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8'), name);
     assert.equal(current.split(imported).length, 2);
     const withoutImport = current.replace(imported, '');
     const previous = restoreArticleBackLink(withoutImport, name);

@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { migrateNewsSpotlight, restoreNewsSpotlight } from '../source/news-spotlight.mjs';
+import { restoreNewsShareAnchor } from '../source/news-share-anchor.mjs';
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -35,7 +36,7 @@ test('editable news spotlight preserves original HTML and template for both loca
   ]) {
     const current = await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8');
     assert.equal(current.split(imported).length, 2);
-    const withoutImport = current.replace(imported, '');
+    const withoutImport = restoreNewsShareAnchor(current.replace(imported, '').replace('import NewsShareAnchor from "../core/NewsShareAnchor.jsx";\n', ''), name);
     const previous = restoreNewsSpotlight(withoutImport, name);
     assert.equal(createHash('sha256').update(previous).digest('hex'), baselines[name], name);
     assert.equal(migrateNewsSpotlight(previous, name), withoutImport);

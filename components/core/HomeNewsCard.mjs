@@ -11,7 +11,7 @@ export default function HomeNewsCard({news}) {
    h('div',{className:'e-con-inner'},s,
     h('div',container('9e0a63b'),s,
      h('div',container('505f2e5'),s,
-      h('div',data('6010a14','elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading','widget','theme-post-title.default'),s,h('h1',{className:'elementor-heading-title elementor-size-default'},title),s),s,
+      h('div',data('6010a14','elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading','widget','theme-post-title.default'),s,h('h2',{className:'elementor-heading-title elementor-size-default'},title),s),s,
       h('div',data('75a839c','elementor-widget elementor-widget-text-editor','widget','text-editor.default'),excerpt),s),s,
      h('div',data('dd8479a','elementor-mobile-align-justify elementor-widget elementor-widget-button','widget','button.default'),s,
       h('a',{className:'elementor-button elementor-button-link elementor-size-sm',href},s,h('span',{className:'elementor-button-content-wrapper'},s,h('span',{className:'elementor-button-text'},button),s),s),s),s),s,

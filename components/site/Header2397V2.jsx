@@ -19,7 +19,7 @@ export default function Header2397V2({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={"/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={"/ar/"}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"#222222"} />
@@ -103,7 +103,7 @@ export default function Header2397V2({ p }) {
               {" "}
               <div className={"elementor-element elementor-element-1ed5d6d elementor-widget elementor-widget-button"} data-id={"1ed5d6d"} data-element_type={"widget"} data-e-type={"widget"} data-widget_type={"button.default"}>
                 {" "}
-                <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"/ar/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/#download"}>
+                <a className={"elementor-button elementor-button-link elementor-size-sm"} href={"/ar/#download"}>
                   {" "}
                   <span className={"elementor-button-content-wrapper"}>
                     {" "}
@@ -139,7 +139,7 @@ export default function Header2397V2({ p }) {
                   {" "}
                   <div className={"elementor-icon-wrapper"}>
                     {" "}
-                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={"/ar/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a%d8%a9/"}>
+                    <a className={"elementor-icon"} aria-label={"نفسي هيلث، الصفحة الرئيسية"} href={"/ar/"}>
                       {" "}
                       <svg xmlns={"http://www.w3.org/2000/svg"} width={"56"} height={"23"} viewBox={"0 0 56 23"} fill={"none"}>
                         <path d={"M0.690918 6.82074C-0.607389 4.79299 -0.0210567 2.08222 1.98923 0.758851C3.99951 -0.543174 6.67988 0.0544739 7.97819 2.08222C12.8783 9.78765 20.1446 14.2273 27.9554 14.2273C35.7871 14.2273 43.0953 9.7663 48.0163 2.01819C49.3146 -0.0309024 51.995 -0.60721 54.0053 0.694815C56.0155 1.99684 56.6019 4.70762 55.3245 6.7567C48.7911 17.0662 38.8234 23 27.9763 23C17.1501 23 7.20339 17.1089 0.690918 6.82074Z"} fill={"#222222"} />

@@ -6,7 +6,6 @@ import Module from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { restoreFooterCopy } from '../source/footer-copy.mjs';
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -25,15 +24,13 @@ function compile(source) {
 }
 const moduleForRequire = require.cache[require.resolve('react')];
 
-test('shared component renders the exact original emergency box for both languages', async () => {
+test('unapproved crisis instructions are withheld in both languages', async () => {
   const component = compile(await readFile(base, 'utf8'));
-  for (const [locale, file] of [['en', 'Footer317'], ['ar', 'Footer2310']]) {
-    const normalized = await readFile(new URL(`../../components/site/${file}.jsx`, import.meta.url), 'utf8');
-    const source = restoreFooterCopy(file, normalized);
-    const start = source.indexOf('            <div className={"elementor-element elementor-element-ed400aa');
-    const end = source.indexOf('\n            </div>', start) + '\n            </div>'.length;
-    assert.ok(start >= 0 && end > start);
-    const original = compile(`export default function Original() { return (${source.slice(start, end)}); }`);
-    assert.equal(renderToStaticMarkup(createElement(component, { locale })), renderToStaticMarkup(createElement(original)), locale);
+  const copy = JSON.parse(await readFile('content/shared/emergency-resources.json', 'utf8'));
+  for (const locale of ['en', 'ar']) {
+    assert.equal(copy[locale].approvalStatus, 'pending');
+    assert.equal(copy[locale].crisisText, '');
+    assert.equal(renderToStaticMarkup(createElement(component, { locale })), '');
   }
+  assert.throws(() => renderToStaticMarkup(createElement(component, { locale: 'fr' })), /Unknown emergency/);
 });

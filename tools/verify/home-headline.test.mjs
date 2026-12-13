@@ -7,6 +7,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { parse, parseFragment } from 'parse5';
 import HomeHeroHeadline from '../../components/core/HomeHeroHeadline.mjs';
+import approvedPageSeo from '../../content/shared/page-seo.json' with { type: 'json' };
 import { convertHomeHeadline, restoreHomeHeadline } from '../source/home-headline.mjs';
 import { pageModel, attr } from '../source/page-model.mjs';
 import { toJSX } from '../source/jsx.mjs';
@@ -15,6 +16,8 @@ import { homeNewsCards } from '../source/home-news-cards.mjs';
 import { homeReviewCards } from '../source/home-review-cards.mjs';
 import { homeBusiness } from '../source/home-business.mjs';
 import { homeSectionCopy } from '../source/home-section-copy.mjs';
+import { homeCareCopy } from '../source/home-care-copy.mjs';
+import { careFields } from '../../components/core/HomeCareCopy.mjs';
 import { homeTherapists } from '../source/home-therapists.mjs';
 import { convertHomeArticleOrder, restoreHomeArticleOrder } from '../source/home-article-order.mjs';
 
@@ -25,7 +28,7 @@ function allById(node, id) {
 }
 function canonical(node){if(node.nodeName==='#text')return {text:node.value};return {tag:node.tagName,attrs:Object.fromEntries((node.attrs??[]).map(a=>[a.name,a.value]).sort(([a],[b])=>a.localeCompare(b))),children:(node.childNodes??[]).map(canonical)}}
 
-test('four responsive headlines preserve the saved WordPress DOM and text',async()=>{
+test('four responsive headlines preserve the saved DOM with approved heading copy',async()=>{
  const index=JSON.parse(await readFile('source/wordpress/index.json','utf8'));
  for(const [locale,path] of [['en','/'],['ar','/ar/الرئيسية/']]){
   const saved=parse(await readFile(`source/wordpress/${index[path].desktop.file}`,'utf8'));
@@ -34,7 +37,9 @@ test('four responsive headlines preserve the saved WordPress DOM and text',async
    const actual=fragment.childNodes[0];
    const id=locale==='en'?'blurText':mobile?'blurText-ar2':'blurText-ar';
    const matches=allById(saved,id);
-   assert.deepEqual(canonical(actual),canonical(matches[locale==='en'&&mobile?1:0]),`${locale}, mobile=${mobile}`);
+   const expected = canonical(matches[locale==='en'&&mobile?1:0]);
+   expected.children = [{text: approvedPageSeo[locale === 'ar' ? '/ar/' : '/'].h1}];
+   assert.deepEqual(canonical(actual),expected,`${locale}, mobile=${mobile}`);
   }
  }
 });
@@ -177,16 +182,46 @@ async function restoreHomeTherapists(source,locale){
  return source;
 }
 
+async function restoreCareCopy(source, locale) {
+ const index = JSON.parse(await readFile('source/wordpress/index.json', 'utf8'));
+ const path = locale === 'en' ? '/' : '/ar/الرئيسية/';
+ const { body } = pageModel(await readFile(`source/wordpress/${index[path].desktop.file}`, 'utf8'));
+ const data = JSON.parse(await readFile('content/site/home-care-copy.json', 'utf8'))[locale];
+ assert.deepEqual(homeCareCopy(body, locale).copy, data);
+ for (const [field, definition] of Object.entries(careFields)) {
+  const id = typeof definition.id === 'string' ? definition.id : definition.id[locale];
+  const nodes = [];
+  function visit(node) {
+   if (attr(node, 'data-id') === id) nodes.push(node);
+   for (const child of node.childNodes ?? []) visit(child);
+  }
+  visit(body);
+  assert.equal(nodes.length, 1);
+  const token = `<HomeCareCopy locale={"${locale}"} field={"${field}"} copy={homeCareContent["${locale}"]} />`;
+  const lines = source.split('\n').filter(line => line.trim() === token);
+  assert.equal(lines.length, 1, `unexpected care widget ${field}`);
+  const indent = lines[0].length - token.length;
+  assert.equal(indent % 2, 0);
+  source = source.replace(lines[0], toJSX(nodes[0], { indent: indent / 2 }));
+ }
+ for (const imported of ['import HomeCareCopy from "../core/HomeCareCopy.mjs";\n', 'import homeCareContent from "../../content/site/home-care-copy.json";\n']) {
+  assert.equal(source.split(imported).length, 2);
+  source = source.replace(imported, '');
+ }
+ return source;
+}
+
 test('conversion preserves the rest of each page byte for byte',async()=>{
  const hashes=JSON.parse(await readFile(new URL('./home-headline-digests.json',import.meta.url)));
  for(const [file,locale] of [['ContentP11.jsx','en'],['ContentP1910.jsx','ar']]){
-  const output=await readFile(new URL('../../components/content/'+file,import.meta.url),'utf8');
+  const updated=(await readFile(new URL('../../components/content/'+file,import.meta.url),'utf8')).replace(/ primary=\{!?mobile\}/g, '');
+  const output=updated.replace(/href=\{"\/(?:therapists|ar\/المعالجون)\/[^"]+\/"\} data-nafsi-profile-id=\{"([a-f0-9]{24})"\}/g, (_, id) => `href={"${locale === 'ar' ? '/ar/المعالج/' : '/therapist-profile/'}?id=${id}"}`);
   const withoutOrder=restoreHomeArticleOrder(output,locale);
   const original=restoreHomeHeadline(withoutOrder,locale);
   // The Arabic homepage deliberately repairs eight profile links; undo only
   // those independently tested changes when comparing the historical digest.
   const restoredCards = await restoreHomeTherapists(await restoreSectionCopy(await restoreBusiness(await restoreReviewCards(await restoreNewsCards(await restoreArticleCards(original,locale),locale),locale),locale),locale),locale);
-  const undeduplicated = restoreHomeMoodGifs(restoredCards, file.slice(0, -4));
+  const undeduplicated = restoreHomeMoodGifs(await restoreCareCopy(restoredCards, locale), file.slice(0, -4));
   const baseline = locale === 'ar' ? undeduplicated.replace(/href=\{"\/ar\/المعالج\/\?id=([0-9a-f]{24})"\} className=\{"therapist-card-link"\}/g, 'href={"/المعالج/?id=$1"} className={"therapist-card-link"}') : undeduplicated;
   assert.equal(createHash('sha256').update(baseline).digest('hex'),hashes[file]);
   assert.equal(convertHomeHeadline(original,locale),withoutOrder);

@@ -6,13 +6,13 @@
   const idPattern = /^[0-9a-f]{24}$/;
   const ids = new Set();
   for (const card of root.querySelectorAll(selector)) {
-    const id = new URL(card.href, document.baseURI).searchParams.get('id');
+    const id = card.getAttribute('data-nafsi-profile-id') || new URL(card.href, document.baseURI).searchParams.get('id');
     if (idPattern.test(id || '')) ids.add(id);
   }
   if (!ids.size || ids.size > 32) return;
   let scores = new Map();
   function update(card) {
-    const id = new URL(card.href, document.baseURI).searchParams.get('id');
+    const id = card.getAttribute('data-nafsi-profile-id') || new URL(card.href, document.baseURI).searchParams.get('id');
     const badge = card.querySelector('.therapist-rating-badge');
     const label = badge?.querySelector('span');
     if (!badge || !label) return;

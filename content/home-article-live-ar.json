@@ -1,7 +1,7 @@
 {
   "source": "https://nafsihealth.com/ar/الرئيسية/",
-  "captured": "2026-12-06",
-  "notice": "Static snapshots; source ordering may change.",
+  "captured": "2026-12-10",
+  "notice": "Current reference snapshots captured separately for desktop and mobile; not a live feed.",
   "desktop": [
     {
       "wrapper": {
@@ -275,6 +275,82 @@
       "wrapper": {
         "data-elementor-type": "loop-item",
         "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2349 post-2349 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.avif 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.avif 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.avif 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.avif 1150w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png.webp 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png.webp 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png.webp 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png.webp 1150w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "449",
+        "src": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png",
+        "className": "attachment-large size-large wp-image-915",
+        "alt": "",
+        "srcSet": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png 1024w, /wp-content/uploads/2026/08/Rectangle-3463364-300x131.png 300w, /wp-content/uploads/2026/08/Rectangle-3463364-768x337.png 768w, /wp-content/uploads/2026/08/Rectangle-3463364.png 1150w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "نَفْسي: المنصة التي توصلك مع المعالج المناسب",
+      "href": "/ar/%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a-%d8%aa%d9%88%d8%b5%d9%84%d9%83-%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d9%84%d8%ac-%d8%a7%d9%84/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
+        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2351 post-2351 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
+        "data-elementor-post-type": "elementor_library",
+        "role": "group",
+        "aria-roledescription": "slide",
+        "data-custom-edit-handle": "1"
+      },
+      "sources": [
+        {
+          "type": "image/avif",
+          "srcSet": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.avif 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.avif 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.avif 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.avif 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.avif 1625w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        },
+        {
+          "type": "image/webp",
+          "srcSet": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png.webp 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png.webp 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png.webp 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png.webp 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png.webp 1625w",
+          "sizes": "(max-width: 1024px) 100vw, 1024px"
+        }
+      ],
+      "image": {
+        "loading": "lazy",
+        "decoding": "async",
+        "width": "1024",
+        "height": "560",
+        "src": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png",
+        "className": "attachment-large size-large wp-image-913",
+        "alt": "Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1",
+        "srcSet": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png 1024w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-300x164.png 300w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-768x420.png 768w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1536x840.png 1536w, /wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1.png 1625w",
+        "sizes": "(max-width: 1024px) 100vw, 1024px"
+      },
+      "readingTime": "4 mins read",
+      "title": "الملذات المذنبة: لماذا نشعر بالذنب أثناء الحصول على المتعة؟",
+      "href": "/ar/%d8%a7%d9%84%d9%85%d9%84%d8%b0%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%b0%d9%86%d8%a8%d8%a9-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%86%d8%b4%d8%b9%d8%b1-%d8%a8%d8%a7%d9%84%d8%b0%d9%86%d8%a8-%d8%a3%d8%ab%d9%86/",
+      "button": "قراءة"
+    },
+    {
+      "wrapper": {
+        "data-elementor-type": "loop-item",
+        "data-elementor-id": "2362",
         "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2353 post-2353 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
         "data-elementor-post-type": "elementor_library",
         "role": "group",
@@ -383,82 +459,6 @@
       "readingTime": "4 mins read",
       "title": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
       "href": "/ar/%d8%b4%d8%b1%d8%a7%d9%83%d8%a9-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86-desert-barbell-%d9%88%d9%86%d9%8e%d9%81%d9%92%d8%b3%d9%8a/",
-      "button": "قراءة"
-    },
-    {
-      "wrapper": {
-        "data-elementor-type": "loop-item",
-        "data-elementor-id": "2362",
-        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2359 post-2359 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
-        "data-elementor-post-type": "elementor_library",
-        "role": "group",
-        "aria-roledescription": "slide",
-        "data-custom-edit-handle": "1"
-      },
-      "sources": [
-        {
-          "type": "image/avif",
-          "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png.avif 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png.avif 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png.avif 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png.avif 768w",
-          "sizes": "(max-width: 1024px) 100vw, 1024px"
-        },
-        {
-          "type": "image/webp",
-          "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png.webp 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png.webp 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png.webp 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png.webp 768w",
-          "sizes": "(max-width: 1024px) 100vw, 1024px"
-        }
-      ],
-      "image": {
-        "loading": "lazy",
-        "decoding": "async",
-        "width": "1024",
-        "height": "1024",
-        "src": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png",
-        "className": "attachment-large size-large wp-image-905",
-        "alt": "10 Daily Habits to Improve Your Mental Health",
-        "srcSet": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png 1024w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-300x300.png 300w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-150x150.png 150w, /wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1-768x768.png 768w",
-        "sizes": "(max-width: 1024px) 100vw, 1024px"
-      },
-      "readingTime": "4 mins read",
-      "title": "10 عادات يومية لتحسين صحتك النفسية",
-      "href": "/ar/10-%d8%b9%d8%a7%d8%af%d8%a7%d8%aa-%d9%8a%d9%88%d9%85%d9%8a%d8%a9-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d8%b5%d8%ad%d8%aa%d9%83-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a%d8%a9/",
-      "button": "قراءة"
-    },
-    {
-      "wrapper": {
-        "data-elementor-type": "loop-item",
-        "data-elementor-id": "2362",
-        "className": "elementor elementor-2362 swiper-slide e-loop-item e-loop-item-2361 post-2361 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized-ar category-61 ast-article-single",
-        "data-elementor-post-type": "elementor_library",
-        "role": "group",
-        "aria-roledescription": "slide",
-        "data-custom-edit-handle": "1"
-      },
-      "sources": [
-        {
-          "type": "image/avif",
-          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.avif 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.avif 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.avif 768w",
-          "sizes": "(max-width: 940px) 100vw, 940px"
-        },
-        {
-          "type": "image/webp",
-          "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png.webp 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png.webp 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png.webp 768w",
-          "sizes": "(max-width: 940px) 100vw, 940px"
-        }
-      ],
-      "image": {
-        "loading": "lazy",
-        "decoding": "async",
-        "width": "940",
-        "height": "571",
-        "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
-        "className": "attachment-large size-large wp-image-903",
-        "alt": "How to Choose the Right Therapist in Dubai / UAE?",
-        "srcSet": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png 940w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-300x182.png 300w, /wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1-768x467.png 768w",
-        "sizes": "(max-width: 940px) 100vw, 940px"
-      },
-      "readingTime": "4 mins read",
-      "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
-      "href": "/ar/%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84%d8%a3%d8%ae%d8%b5%d8%a7%d8%a6%d9%8a-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d8%b3%d8%a8-%d9%81%d9%8a-%d8%af/",
       "button": "قراءة"
     }
   ]

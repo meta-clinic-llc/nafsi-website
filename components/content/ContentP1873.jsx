@@ -27,7 +27,7 @@ export default function ContentP1873() {
                     {" "}
                     <div className={"e-con-inner"}>
                       {" "}
-                      <LegalWidget widget={legal["ContentP1873"][0]} />
+                      <LegalWidget widget={legal["ContentP1873"][0]} primary heading={"Terms and conditions"} />
                       {" "}
                       <LegalWidget widget={legal["ContentP1873"][1]} />
                       {" "}

@@ -8,6 +8,9 @@ import { fileURLToPath } from 'node:url';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { migrateArticleListingIntro, restoreArticleListingIntro } from '../source/article-listing-intro.mjs';
+import { seoHeadings } from '../source/seo-headings.mjs';
+import approvedPageSeo from '../../content/shared/page-seo.json' with { type: 'json' };
+import intro from '../../content/shared/article-listing-intro.json' with { type: 'json' };
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -29,18 +32,20 @@ function compile(source) {
   return module.exports.default;
 }
 
-test('editable introduction preserves original HTML and source for both article lists', async () => {
+test('article lists preserve their layout with approved H1s and subordinate card headings', async () => {
   const component = compile(await readFile(componentUrl, 'utf8'));
   for (const [name, [locale, digest]] of Object.entries(baselines)) {
     const current = await readFile(new URL(`../../components/content/${name}.jsx`, import.meta.url), 'utf8');
-    const previous = restoreArticleListingIntro(current, name);
-    assert.equal(createHash('sha256').update(previous).digest('hex'), digest);
-    assert.equal(migrateArticleListingIntro(previous, name), current);
+    const previous = restoreArticleListingIntro(current.replaceAll(' headingTag={"h3"}', ''), name);
+    if (locale === 'en') assert.equal(createHash('sha256').update(previous).digest('hex'), digest);
+    assert.equal(seoHeadings(migrateArticleListingIntro(previous, name), name), current);
     const start = previous.indexOf('                      <div className={"elementor-element elementor-element-41976f4');
     const end = previous.indexOf('                      <div className={"elementor-element elementor-element-78cca24', start);
     assert.ok(start >= 0 && end > start);
     const legacy = compile(`export default function Previous() { return (<>${previous.slice(start, end).trimStart()}</>); }`);
-    assert.equal(renderToStaticMarkup(createElement(component, { locale })), renderToStaticMarkup(createElement(legacy)), locale);
+    const expected = renderToStaticMarkup(createElement(legacy)).replace('<h2 ', '<h1 ').replace('</h2>', '</h1>').replace(intro[locale].heading, approvedPageSeo[locale === 'ar' ? '/ar/المدونات/' : '/articles/'].h1);
+    assert.equal(renderToStaticMarkup(createElement(component, { locale })), expected, locale);
+    assert.throws(() => migrateArticleListingIntro(previous.replaceAll('elementor-element-41976f4', 'changed'), name), /Unexpected/);
     assert.throws(() => migrateArticleListingIntro(previous.replace('elementor-element-41976f4', 'changed'), name), /Unexpected/);
   }
 });

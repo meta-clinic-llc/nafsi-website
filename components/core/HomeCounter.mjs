@@ -11,6 +11,6 @@ export default function HomeCounter({copy, variant, index}) {
       h('div', {className: 'elementor-counter-title'}, title), ' ',
       h('div', {className: 'elementor-counter-number-wrapper'}, ' ',
         h('span', {className: 'elementor-counter-number-prefix'}), ' ',
-        h('span', {className: 'elementor-counter-number', 'data-duration': '2000', 'data-to-value': value, 'data-from-value': '0', 'data-delimiter': ','}, '0'), ' ',
+        h('span', {className: 'elementor-counter-number', 'data-duration': '2000', 'data-to-value': value, 'data-from-value': value, 'data-delimiter': ','}, Number(value).toLocaleString('en-US')), ' ',
         h('span', {className: 'elementor-counter-number-suffix'}, suffix), ' '), ' '), ' ');
 }

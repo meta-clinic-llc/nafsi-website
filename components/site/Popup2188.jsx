@@ -526,7 +526,7 @@ export default function Popup2188({ p }) {
                   {" "}
                 </div>
                 {" "}
-                <div className={"footer-actions"} dangerouslySetInnerHTML={{ __html: "\n\n<button id=\"reset-filters\">\nإعادة تعيين جميع الفلاتر\n</button>\n\n<button id=\"apply-filters\" type=\"button\" onclick=\"setTimeout(function(){ if(typeof elementorProFrontend !== 'undefined'){ elementorProFrontend.modules.popup.closePopup(); } }, 500);\">\nعرض النتائج\n</button>\n\n\n" }} />
+                <div className={"footer-actions"} dangerouslySetInnerHTML={{ __html: "\n\n<button id=\"reset-filters\">\nإعادة تعيين جميع الفلاتر\n</button>\n\n<button id=\"apply-filters\" type=\"button\">\nعرض النتائج\n</button>\n\n\n" }} />
                 {" "}
               </div>
               {" "}

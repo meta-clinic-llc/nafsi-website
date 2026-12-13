@@ -9,6 +9,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { migrateArticleSectionHeadings, restoreArticleSectionHeadings } from '../source/article-section-headings.mjs';
 import { restoreArticleBackLink } from '../source/article-back-link.mjs';
+import { restoreNativeArticleBody } from './restore-native-article-body.mjs';
 
 const require = createRequire(import.meta.url);
 const babel = require('next/dist/compiled/babel/core');
@@ -32,7 +33,7 @@ function compile(source) {
 test('shared article section headings preserve original output and template in both languages', async () => {
   const component = compile(await readFile(componentUrl, 'utf8'));
   for (const [name, locale] of [['SinglePost1802', 'en'], ['SinglePost2384', 'ar']]) {
-    const current = await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8');
+    const current = restoreNativeArticleBody(await readFile(new URL(`../../components/templates/${name}.jsx`, import.meta.url), 'utf8'), name);
     assert.equal(current.split(imported).length, 2);
     const withoutImport = restoreArticleBackLink(current.replace('import ArticleBackLink from "../core/ArticleBackLink.jsx";\n', ''), name).replace(imported, '');
     const previous = restoreArticleSectionHeadings(withoutImport, name);

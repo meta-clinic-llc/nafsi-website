@@ -1,0 +1,106 @@
+/* Parity overrides: listing pages. Values measured from the live WordPress site. Loaded after every other stylesheet. */
+
+/* ---------- /articles/ and /ar/المدونات/ (Elementor loop grid) ---------- */
+main.nf-listing { padding-top:0;padding-bottom:40px }
+.nf-listing>header { margin:0 0 20px;text-align:center }
+.nf-listing>header h2 { margin:0 0 20px;font-size:48px;line-height:66px;font-weight:400;color:#222 }
+.nf-listing>header p { margin:0;font-size:18px;line-height:21px;font-weight:300;color:#4d5154 }
+.nf-listing .nf-article-grid { gap:20px;align-items:start }
+.nf-listing .nf-article-card { gap:0;padding:24px;border-radius:32px;box-shadow:0 8px 28px 0 #f5f6f6 }
+.nf-listing .nf-article-card-image { height:280px }
+.nf-listing .nf-article-card-image img { height:280px;border-radius:16px }
+.nf-listing .nf-article-card-image>span { inset-block-start:20px;inset-inline-end:20px;z-index:1;padding:6px 10px;background:rgba(25,25,25,.42);border:1px solid rgba(255,255,255,.8);border-radius:20px;font-size:10px;line-height:16.5px;font-weight:400;color:#fff }
+.nf-listing .nf-article-card h3 { margin:16px 0 0;font-size:14px;line-height:16px;font-weight:400;color:#222 }
+.nf-listing .nf-article-card h3 a { color:inherit }
+.nf-listing .nf-article-card .nf-read { margin-top:20px;padding:14px 24px;border:1px solid #222;border-radius:16px;background:transparent;font-size:16px;line-height:16px;font-weight:400;color:#222;text-align:center;transition:all .3s }
+.nf-listing .nf-article-card .nf-read:hover,.nf-listing .nf-article-card .nf-read:focus { background:#b4b4b457 }
+
+@media (max-width:1024px) {
+  .nf-listing .nf-article-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:767px) {
+  main.nf-listing { padding-top:16px;padding-bottom:36px }
+  .nf-listing>header h2 { margin-bottom:15px;font-size:24px;line-height:27px }
+  .nf-listing>header p { font-size:12px;line-height:17px }
+  .nf-listing .nf-article-grid { grid-template-columns:minmax(0,1fr);gap:20px }
+}
+
+/* Arabic listing: the intro sits in a 10px-padded box, titles use an 18px line and cards never drop below 442px. */
+[dir=rtl] .nf-listing>header p { padding:10px;font-weight:400;color:#7a7a7a }
+[dir=rtl] .nf-listing .nf-article-card { min-height:442px }
+[dir=rtl] .nf-listing .nf-article-card h3 { display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:18px }
+
+/* ---------- Category and author archives (theme archive layout) ---------- */
+.nf-site:has(>main.nf-archive) { background:#f0f5fa }
+.nf-archive>header { padding:48px;margin:0 0 32px;background:#fff;text-align:start }
+.nf-archive>header h1 { margin:0 0 4px;font-size:32px;line-height:44.8px;font-weight:600;color:#1e293b }
+.nf-archive-author>header { display:flex;align-items:center;column-gap:50px }
+.nf-archive-author>header h1 { flex:1;margin:0 0 14px }
+.nf-archive-avatar { display:block;flex:none;width:100px;height:100px;margin:0 5px;border-radius:50% }
+.nf-archive .nf-article-grid { gap:32px;align-items:stretch }
+.nf-archive .nf-archive-card { gap:0;padding:24px;overflow:hidden;border-radius:6px;box-shadow:0 6px 15px -2px rgba(16,24,40,.05) }
+.nf-archive .nf-archive-card .nf-article-card-image { margin:-24px -24px 24px;overflow:hidden }
+.nf-archive .nf-archive-card .nf-article-card-image img { display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;transform:scale(1);transition:transform .5s ease }
+.nf-archive .nf-archive-card:hover .nf-article-card-image img { transform:scale(1.1) }
+.nf-archive .nf-archive-card a { transition:all .2s linear }
+.nf-archive .nf-archive-card .nf-card-category { margin:0 0 12.8px;font-size:16px;line-height:26.4px;font-weight:600;color:#334155 }
+.nf-archive .nf-archive-card .nf-card-category a { font-size:14px;line-height:1.65;color:#046bd2 }
+.nf-archive .nf-archive-card h3 { margin:0 0 12px;font-size:20px;line-height:26px;font-weight:600;color:#1e293b }
+.nf-archive .nf-archive-card h3 a { color:#1e293b }
+.nf-archive .nf-archive-card .nf-archive-date { margin:0 0 15.6px;font-size:13px;line-height:1.45;font-weight:600;color:#046bd2 }
+.nf-archive .nf-archive-card .nf-archive-date a { color:inherit }
+.nf-archive .nf-archive-card .nf-archive-date+p { margin:0;font-size:16px;line-height:26.4px;font-weight:400;color:#334155 }
+/* The title link keeps its colour on hover on the live site; only the category and author links change. */
+.nf-archive .nf-archive-card :is(.nf-card-category,.nf-archive-date) a:is(:hover,:focus) { color:#045cb4 }
+
+/* Pagination: numbers centred in the space left of the floated previous / next links. */
+.nf-archive .nf-pagination { display:block;margin:32px 0 0;padding-top:32px;text-align:center;font-size:16px;line-height:26.4px }
+.nf-archive .nf-pagination::after { content:"";display:block;clear:both }
+.nf-archive .nf-pagination .nf-page-slot { display:inline;min-width:0;padding:0;border:0 }
+.nf-archive .nf-pagination :is(.nf-page-number,.nf-page-prev,.nf-page-next) { display:inline-block;box-sizing:border-box;min-width:0;width:2.33333em;height:2.33333em;padding:0;border:0;border-radius:0;background:none;font-size:17.0667px;line-height:calc(2.33333em - 3px);font-weight:500;color:#334155;text-align:center;transition:all .2s linear }
+.nf-archive .nf-pagination :is(.nf-page-prev,.nf-page-next) { width:auto;padding:0 1.5em }
+.nf-archive .nf-pagination .nf-page-prev { float:inline-start }
+.nf-archive .nf-pagination .nf-page-next { float:inline-end }
+.nf-archive .nf-pagination a:is(:hover,:focus) { color:#045cb4 }
+.nf-archive .nf-pagination .nf-page-number[aria-current] { background:#046bd2;color:#fff }
+/* Arabic archives use Cairo throughout and inset the desktop pagination row. */
+[dir=rtl] main.nf-archive { font-family:Cairo,sans-serif }
+@media (min-width:922px) {
+  [dir=rtl] .nf-archive .nf-pagination { padding-inline:53.3333px }
+}
+
+/* The archive theme drops its root font size to 91.2% (14.592px) at <=921px; em/rem based values scale with it. */
+@media (max-width:921px) {
+  main.nf-archive { width:auto;max-width:none;margin:0 20px;padding:58.368px 0;font-size:14.592px }
+  .nf-archive>header { padding:43.776px;margin-bottom:29.184px }
+  .nf-archive>header h1 { font-size:29.184px;line-height:40.8576px }
+  .nf-archive-author>header { display:block }
+  .nf-archive-author>header h1 { margin:0 }
+  .nf-archive-avatar { width:30px;height:30px;margin:20px 5px 0 }
+  .nf-archive .nf-article-grid { grid-template-columns:minmax(0,1fr);gap:29.184px;margin-inline:14.592px }
+  .nf-archive .nf-archive-card { padding:21.888px }
+  .nf-archive .nf-archive-card .nf-article-card-image { margin:-21.888px -21.888px 21.888px }
+  .nf-archive .nf-archive-card .nf-card-category { margin-bottom:11.6736px;font-size:14.592px;line-height:24.0768px }
+  .nf-archive .nf-archive-card .nf-card-category a { font-size:12.768px }
+  .nf-archive .nf-archive-card h3 { margin-bottom:10.944px;font-size:18.24px;line-height:23.712px }
+  .nf-archive .nf-archive-card .nf-archive-date { margin-bottom:11.6736px;font-size:11.856px }
+  .nf-archive .nf-archive-card .nf-archive-date+p { font-size:14.592px;line-height:24.0768px }
+  .nf-archive .nf-pagination { margin-top:29.184px;padding-top:29.184px;font-size:14.592px;line-height:24.0768px }
+  .nf-archive .nf-pagination :is(.nf-page-number,.nf-page-prev,.nf-page-next) { font-size:15.5648px }
+}
+@media (max-width:544px) {
+  main.nf-archive { margin-inline:7.88px }
+}
+@media (max-width:420px) {
+  .nf-archive .nf-pagination :is(.nf-page-prev,.nf-page-next) { width:100%;margin:0;text-align:center }
+}
+
+/* ---------- Mobile header bar on listing / archive pages (the shared header parity rules are home-scoped) ---------- */
+@media (max-width:767px) {
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header,
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header .nf-header-inner { height:calc(89.56px - 1.5vw) }
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header .nf-header-inner { padding:16px }
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header .nf-header-inner .nf-logo { top:calc(16.48px - 1.5vw);left:auto;inset-inline-start:calc(58vw - 52.56px);width:50px;height:50px;transform:none }
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header .nf-logo svg { display:block;width:50px;height:50px }
+  .nf-site:has(>main:is(.nf-listing,.nf-archive)) .nf-header .nf-menu-toggle { top:9px;inset-inline-end:9px;gap:5px }
+}

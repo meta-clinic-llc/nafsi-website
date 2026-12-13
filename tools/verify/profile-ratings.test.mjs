@@ -8,7 +8,7 @@ const source = await readFile(new URL('../../public/nafsi-profile-ratings.js', i
 const testId = '0123456789abcdef01234567'; // Fictional fixture, never an actual clinician.
 const payload = (row, totalPages = 1) => ({ data: row ? [row] : [], meta: { totalPages } });
 
-async function scenario(responses, locale = 'en') {
+async function scenario(responses, locale = 'en', slug = false) {
   const texts = [{ textContent: '' }, { textContent: '' }];
   const badges = texts.map(text => ({ attributes: {}, querySelector: () => text, setAttribute(name, value) { this.attributes[name] = value; } }));
   const number = { textContent: '' };
@@ -22,6 +22,7 @@ async function scenario(responses, locale = 'en') {
   };
   const heading = { setAttribute() {} };
   const document = {
+    body: { getAttribute: () => slug ? testId : null },
     documentElement: { lang: locale }, readyState: 'complete',
     querySelector(selector) { return selector.includes('0e7f002') ? area : heading; },
     querySelectorAll() { return badges; }, createElement() { return { style: {} }; },
@@ -35,7 +36,7 @@ async function scenario(responses, locale = 'en') {
     if (response instanceof Error) throw response;
     return { ok: true, json: async () => response };
   }
-  vm.runInNewContext(source, { document, window: { location: { search: `?id=${testId}` } }, URLSearchParams, AbortSignal, fetch, Number });
+  vm.runInNewContext(source, { document, window: { location: { search: slug ? '' : `?id=${testId}` } }, URLSearchParams, AbortSignal, fetch, Number });
   await done;
   return { number, description, stars, texts, badges, calls, maximum };
 }
@@ -46,6 +47,16 @@ test('positive review count and valid average are displayed', async () => {
   assert.equal(s.description.textContent, 'Based on 3 reviews');
   assert.equal(s.texts[0].textContent, '4.7');
   assert.equal(s.stars.children.length, 1);
+});
+
+test('slug profiles still request the correct rating and never restore zero-review fallback stars', async () => {
+  for (const locale of ['en', 'ar']) {
+    const result = await scenario([payload({ id: testId, reviewCount: 0, averageRating: 4.8 })], locale, true);
+    assert.equal(result.calls, 1);
+    assert.equal(result.stars.children.length, 0);
+    assert.ok(result.description.textContent.length > 0);
+    assert.equal(result.texts[0].textContent, '');
+  }
 });
 
 test('zero reviews never show a rating or stars even if an average is present', async () => {

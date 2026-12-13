@@ -23,7 +23,7 @@ function compile(source) {
   return module.exports.default;
 }
 
-test('contact data renders the identical original HTML in every footer variant', async () => {
+test('all footer variants preserve markup with the approved Nafsi contact number', async () => {
   const component = compile(await readFile(base, 'utf8'));
   const dir = new URL('../../components/site/', import.meta.url);
   const files = (await readdir(dir)).filter(f => /^Footer(?:317|2310)(?:V\d+)?\.jsx$/.test(f));
@@ -36,7 +36,8 @@ test('contact data renders the identical original HTML in every footer variant',
     const end = source.indexOf('\n            </div>', start) + '\n            </div>'.length;
     assert.ok(start >= 0 && end > start, file);
     const original = compile(`export default function Original() { return (${source.slice(start, end)}); }`);
-    assert.equal(renderToStaticMarkup(createElement(component, { locale })), renderToStaticMarkup(createElement(original)), file);
+    const expected = renderToStaticMarkup(createElement(original)).replace(/href="tel:[^"]*"/g, 'href="tel:+97143930096"').replaceAll('800 4673', '+971 4 393 0096');
+    assert.equal(renderToStaticMarkup(createElement(component, { locale })), expected, file);
   }
   assert.throws(() => renderToStaticMarkup(createElement(component, { locale: 'fr' })), /Unknown footer locale/);
 });

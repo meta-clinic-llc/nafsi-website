@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   const locale = document.documentElement.lang.toLowerCase().startsWith('ar') ? 'ar' : 'en';
-  const id = new URLSearchParams(window.location.search).get('id');
+  const id = document.body?.getAttribute('data-nafsi-profile-id') || new URLSearchParams(window.location.search).get('id');
 
   function display(row) {
     const area = document.querySelector('[data-id="0e7f002"]');
