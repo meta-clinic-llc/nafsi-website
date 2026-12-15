@@ -18,12 +18,15 @@ test('all 22 pages preserve their captured card content and expected order', asy
     if (!['SinglePost1802','SinglePost2384'].includes(page.template)) continue;
     found.push(file);
     assert.equal(page.data.cards, undefined);
-    const records = page.data.recommendationIds.map(id => {
-      assert.ok(catalogue[id], `Missing ${id}`);
-      referenced.add(id);
-      return catalogue[id];
-    });
-    assert.equal(createHash('sha256').update(JSON.stringify(records)).digest('hex'),hashes[file],file);
+    for (const [device, ids] of [['desktop', page.data.recommendationIds], ['mobile', page.data.mobileRecommendationIds]]) {
+      assert.equal(ids.length, 6, file);
+      const records = ids.map(id => {
+        assert.ok(catalogue[id], `Missing ${id}`);
+        referenced.add(id);
+        return catalogue[id];
+      });
+      assert.equal(createHash('sha256').update(JSON.stringify(records)).digest('hex'), hashes[file][device], file + ' ' + device);
+    }
   }
   assert.deepEqual(found.sort(), Object.keys(hashes).sort());
   assert.deepEqual([...referenced].sort(), Object.keys(catalogue).sort());

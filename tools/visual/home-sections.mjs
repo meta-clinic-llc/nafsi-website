@@ -27,12 +27,14 @@ const heightAt = w => ({320:658,360:800,375:812,390:844,393:852,412:915,430:932,
 const rootPublic=resolve(root,'public')+sep;
 const paths = {ar:'/ar/الرئيسية/', en:'/'};
 const json=async (p,v)=>writeFile(p, JSON.stringify(v,null,2));
-async function reference(context, locale, mobile, failed, key = paths[locale]) {
+async function reference(context, locale, mobile, failed, key = paths[locale], id = locale + '-home-1') {
   const device = mobile ? 'mobile':'desktop';
   const file = index[key][device]?.file || index[key].desktop.file;
   const saved = key === paths[locale] ? locale+'-'+(mobile?'small':'wide')+'.html'
     : !mobile && /^\/(articles|therapists)\/$/.test(key) ? key.slice(1,-1)+'.html' : null;
-  const latest = saved && args.docs && join(args.docs, saved);
+  // A phone capture can have different markup and article order, even on the same URL.
+  const capture = args.docs && join(args.docs, `wp-${id}-${device}.html`);
+  const latest = capture && existsSync(capture) ? capture : saved && args.docs && join(args.docs, saved);
   const fresh = latest && existsSync(latest) && /<\/html>\s*(?:<!--[\s\S]*?-->\s*)*$/i.test((await readFile(latest,'utf8')).slice(-3000));
   const htmlPath= fresh ? latest : join('source/wordpress',file);
   const html=await readFile(htmlPath,'utf8');

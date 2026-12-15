@@ -49,6 +49,16 @@ try {
         Object.assign(record, { path, locale, mobile, bookingArt, status: response.status(), pageErrors: [...errors], screenshot });
         if (record.status !== 200 || record.h1Count !== 1 || record.overflow || record.legacyWidgets || !record.biography || !record.optimizedPortrait || !bookingArt || record.forbiddenText || errors.length) report.errors.push({ path, mobile, record });
         await page.screenshot({ path: join(output, 'native-profile-coverage', screenshot), animations: 'disabled' });
+        if (mobile) {
+          const action = page.locator('.nf-booking-bar');
+          await action.waitFor({ state: 'visible', timeout: 3000 });
+          await page.evaluate(() => window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }));
+          await action.waitFor({ state: 'hidden', timeout: 3000 });
+          const bottomGap = await page.locator('.nf-footer').evaluate(footer => innerHeight - footer.getBoundingClientRect().bottom);
+          if (Math.abs(bottomGap) > 1) throw Error('Footer offset ' + bottomGap);
+          await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+          await action.waitFor({ state: 'visible', timeout: 3000 });
+        }
         report.checks.push(record);
       } catch (error) { report.errors.push({ path, mobile, error: error.message }); }
     }

@@ -96,7 +96,7 @@ export async function comparePages({browser,args,out,name,modes,port,locales,wid
       const errors = [], failed = [], legacy = [];
       try {
         await context.routeWebSocket('**/*', ws => ws.close());
-        const source = wp ? await reference(context,locale,mobile,failed,key) : {source:origin};
+        const source = wp ? await reference(context,locale,mobile,failed,key,id) : {source:origin};
         if (!wp) await context.route('**/*', route => {
           const request = route.request();
           const url = new URL(request.url());

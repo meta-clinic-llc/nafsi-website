@@ -14,18 +14,6 @@
         "button": "Read"
       },
       {
-        "title": "Are Online Therapy Sessions Effective?",
-        "href": "/are-online-therapy-sessions-effective/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
-          "alt": "Are Online Therapy Sessions Effective?",
-          "width": 1024,
-          "height": 804
-        },
-        "readingTime": "4 mins read",
-        "button": "Read"
-      },
-      {
         "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
         "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
         "image": {
@@ -72,6 +60,18 @@
         },
         "readingTime": "4 mins read",
         "button": "Read"
+      },
+      {
+        "title": "The Art of Saying “No” – Protect Your Mental Health",
+        "href": "/the-art-of-saying-no-protect-your-mental-health/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
+          "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
+          "width": 1024,
+          "height": 669
+        },
+        "readingTime": "4 mins read",
+        "button": "Read"
       }
     ],
     "mobile": [
@@ -83,42 +83,6 @@
           "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
           "width": 1024,
           "height": 768
-        },
-        "readingTime": "4 mins read",
-        "button": "Read"
-      },
-      {
-        "title": "What to Expect in Your First Online Therapy Session?",
-        "href": "/what-to-expect-in-your-first-online-therapy-session/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png",
-          "alt": "What to Expect in Your First Online Therapy Session?",
-          "width": 1024,
-          "height": 830
-        },
-        "readingTime": "4 mins read",
-        "button": "Read"
-      },
-      {
-        "title": "Are Online Therapy Sessions Effective?",
-        "href": "/are-online-therapy-sessions-effective/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
-          "alt": "Are Online Therapy Sessions Effective?",
-          "width": 1024,
-          "height": 804
-        },
-        "readingTime": "4 mins read",
-        "button": "Read"
-      },
-      {
-        "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
-        "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
-          "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left",
-          "width": 988,
-          "height": 549
         },
         "readingTime": "4 mins read",
         "button": "Read"
@@ -146,6 +110,42 @@
         },
         "readingTime": "4 mins read",
         "button": "Read"
+      },
+      {
+        "title": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
+        "href": "/uae-high-costs-and-social-stigma-force-young-people-to-turn-to-self-help-books-for-psychological-support/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png",
+          "alt": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
+          "width": 1024,
+          "height": 445
+        },
+        "readingTime": "4 mins read",
+        "button": "Read"
+      },
+      {
+        "title": "The Art of Saying “No” – Protect Your Mental Health",
+        "href": "/the-art-of-saying-no-protect-your-mental-health/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
+          "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
+          "width": 1024,
+          "height": 669
+        },
+        "readingTime": "4 mins read",
+        "button": "Read"
+      },
+      {
+        "title": "Nafsi & Desert Barbell Announce Wellness Partnership",
+        "href": "/nafsi-desert-barbell-announce-wellness-partnership/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png",
+          "alt": "Nafsi & Desert Barbell Announce Wellness Partnership",
+          "width": 937,
+          "height": 701
+        },
+        "readingTime": "4 mins read",
+        "button": "Read"
       }
     ]
   },
@@ -159,6 +159,92 @@
           "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
           "width": 1024,
           "height": 768
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
+        "href": "/ar/كيف-تختار-الأخصائي-النفسي-المناسب-في-د/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
+          "alt": "How to Choose the Right Therapist in Dubai / UAE?",
+          "width": 940,
+          "height": 571
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "ما الذي يجب أن تتوقعه في جلستك الأولى من العلاج النفسي عبر الإنترنت؟",
+        "href": "/ar/ما-الذي-يجب-أن-تتوقعه-في-جلستك-الأولى-من/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png",
+          "alt": "What to Expect in Your First Online Therapy Session?",
+          "width": 1024,
+          "height": 830
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "هل جلسات العلاج النفسي عبر الإنترنت فعالة؟",
+        "href": "/ar/هل-جلسات-العلاج-النفسي-عبر-الإنترنت-فع/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
+          "alt": "Are Online Therapy Sessions Effective?",
+          "width": 1024,
+          "height": 804
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "ماذا تفعل عندما يصبح الخوف من فوات الفرصة حقيقيًا؟",
+        "href": "/ar/ماذا-تفعل-عندما-يصبح-الخوف-من-فوات-الفر/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+          "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left",
+          "width": 988,
+          "height": 549
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "نَفْسي: المنصة التي توصلك مع المعالج المناسب",
+        "href": "/ar/نَفْسي-المنصة-التي-توصلك-مع-المعالج-ال/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png",
+          "alt": "",
+          "width": 1024,
+          "height": 449
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      }
+    ],
+    "mobile": [
+      {
+        "title": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
+        "href": "/ar/شراكة-نفسي-هيلث-مع-ascs-مليحة-لتعزيز-الصحة/",
+        "image": {
+          "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
+          "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+          "width": 1024,
+          "height": 768
+        },
+        "readingTime": "4 mins read",
+        "button": "قراءة"
+      },
+      {
+        "title": "ماذا تفعل عندما يصبح الخوف من فوات الفرصة حقيقيًا؟",
+        "href": "/ar/ماذا-تفعل-عندما-يصبح-الخوف-من-فوات-الفر/",
+        "image": {
+          "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+          "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left",
+          "width": 988,
+          "height": 549
         },
         "readingTime": "4 mins read",
         "button": "قراءة"
@@ -207,92 +293,6 @@
           "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
           "width": 1024,
           "height": 669
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
-        "href": "/ar/شراكة-استراتيجية-بين-desert-barbell-ونَفْسي/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png",
-          "alt": "Nafsi & Desert Barbell Announce Wellness Partnership",
-          "width": 937,
-          "height": 701
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      }
-    ],
-    "mobile": [
-      {
-        "title": "شراكة نفسي هيلث مع ASCS مليحة لتعزيز الصحة النفسية ورفاهية الطلاب في الإمارات",
-        "href": "/ar/شراكة-نفسي-هيلث-مع-ascs-مليحة-لتعزيز-الصحة/",
-        "image": {
-          "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
-          "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
-          "width": 1024,
-          "height": 768
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "الإمارات العربية المتحدة: التكاليف الباهظة والوصمة الاجتماعية تجبر الشباب على اللجوء إلى كتب المساعدة الذاتية للحصول على الدعم النفسي",
-        "href": "/ar/الإمارات-العربية-المتحدة-التكاليف-ال/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png",
-          "alt": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
-          "width": 1024,
-          "height": 445
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "فن قول “لا” – دليلك لحماية صحتك النفسية",
-        "href": "/ar/فن-قول-لا-دليلك-لحماية-صحتك-النفسية/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
-          "alt": "The Art of Saying \"No\" - Protect Your Mental Health",
-          "width": 1024,
-          "height": 669
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "شراكة استراتيجية بين Desert Barbell ونَفْسي",
-        "href": "/ar/شراكة-استراتيجية-بين-desert-barbell-ونَفْسي/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/Desert-Barbell-partners-with-online-therapy-platform-Nafsi-1.png",
-          "alt": "Nafsi & Desert Barbell Announce Wellness Partnership",
-          "width": 937,
-          "height": 701
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "10 عادات يومية لتحسين صحتك النفسية",
-        "href": "/ar/10-عادات-يومية-لتحسين-صحتك-النفسية/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/10-Daily-Habits-to-Improve-Your-Mental-Health-1.png",
-          "alt": "10 Daily Habits to Improve Your Mental Health",
-          "width": 1024,
-          "height": 1024
-        },
-        "readingTime": "4 mins read",
-        "button": "قراءة"
-      },
-      {
-        "title": "كيف تختار الأخصائي النفسي المناسب في دبي والإمارات؟",
-        "href": "/ar/كيف-تختار-الأخصائي-النفسي-المناسب-في-د/",
-        "image": {
-          "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
-          "alt": "How to Choose the Right Therapist in Dubai / UAE?",
-          "width": 940,
-          "height": 571
         },
         "readingTime": "4 mins read",
         "button": "قراءة"

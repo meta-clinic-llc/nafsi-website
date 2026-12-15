@@ -96,6 +96,20 @@ test('responsive archive data retains real cards, pagination, and local images',
   }
 });
 
+test('pagination covers every article once in each language and layout', () => {
+  for (const [path, listing] of Object.entries(listings)) {
+    const tail = listings[path + 'page/2/'];
+    if (!tail) continue;
+    const all = ['desktop', 'mobile'].map(device => {
+      const links = [...listing[device].cards, ...tail[device].cards].map(card => decodeURIComponent(card.href));
+      assert.equal(new Set(links).size, 11, path + ' ' + device);
+      assert.ok(links.every(link => link.startsWith('/ar/') === path.startsWith('/ar/')), path);
+      return new Set(links);
+    });
+    assert.deepEqual(all[0], all[1], path);
+  }
+});
+
 test('active native components do not import legacy renderers or captured HTML', async () => {
   async function files(directory) { return (await Promise.all((await readdir(directory, { withFileTypes: true })).map(entry => entry.isDirectory() ? files(join(directory, entry.name)) : join(directory, entry.name)))).flat(); }
   const paths = [...await files('components/native'), ...await files('app')].filter(path => /\.[cm]?jsx?$/.test(path));

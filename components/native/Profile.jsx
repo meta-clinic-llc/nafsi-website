@@ -3,6 +3,7 @@ import { mediaSrc } from '../../lib/native-media.mjs';
 import Shell from './Shell.jsx';
 import Faq from './Faq.jsx';
 import BookingMock from './BookingMock.jsx';
+import ProfileBookingBar from './ProfileBookingBar.jsx';
 import ArrowSwapLink from './ArrowSwapLink.jsx';
 import appCopy from '../../content/shared/app-booking.json';
 import { profileSchema } from '../../lib/native-profile.mjs';
@@ -39,7 +40,7 @@ export default function Profile({ profile }) {
           {rating.average !== null && <span className="nf-profile-badge"><img src="/media/uploads/2026/08/Vector-18.svg" alt="" width={17} height={17} /><span>{rating.average.toFixed(1)}</span></span>}
           {profile.image && <Image className="nf-profile-portrait" src={mediaSrc(profile.image)} alt={profile.name} width={500} height={500} sizes="(max-width: 767px) 180px, (max-width: 1024px) 30vw, 350px" priority />}
           <div className="nf-profile-card-copy"><h1>{profile.name}</h1><p className="nf-profile-role">{profile.role}</p><div className="nf-profile-meta"><span><PIcon name="years" size={15} />{profile.experienceLabel}</span><span><PIcon name="languages" size={15} />{profile.languagesLabel}</span></div></div>
-          <div className="nf-booking-bar"><a className="nf-whatsapp" href={profile.bookingHref} target="_blank" rel="noopener noreferrer"><PIcon name="whatsapp" size={16} />{locale === 'ar' ? <><span className="nf-wa-desktop">{profile.bookingLabel}</span><span className="nf-wa-mobile">احجز عبر الواتساب</span></> : profile.bookingLabel}</a></div>
+          <ProfileBookingBar><a className="nf-whatsapp" href={profile.bookingHref} target="_blank" rel="noopener noreferrer"><PIcon name="whatsapp" size={16} />{locale === 'ar' ? <><span className="nf-wa-desktop">{profile.bookingLabel}</span><span className="nf-wa-mobile">احجز عبر الواتساب</span></> : profile.bookingLabel}</a></ProfileBookingBar>
         </aside>
       </article>
       <section className="nf-booking nf-container" aria-labelledby="nf-booking-title">

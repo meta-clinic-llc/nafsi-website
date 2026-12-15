@@ -210,7 +210,6 @@
 [dir=rtl] .nf-directory .nf-dc-meta { margin-top: -10px; }
 [dir=rtl] .nf-directory .nf-dc-meta>span { font-size: 13px; }
 [dir=rtl] .nf-directory .nf-dc-photo { flex-shrink: 1; margin: 0 0 0 17px; }
-[dir=rtl] .nf-directory .nf-dc-photo::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 80%; pointer-events: none; background: linear-gradient(to top, #fff 10%, rgba(255,255,255,0) 100%); }
 [dir=rtl] .nf-directory .nf-dc-photo>img { width: calc(100% - 10px); height: calc(100% - 10px); transform: translate(-10px,-10px); }
 
 .nf-directory .nf-directory-pagination { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 45px; direction: ltr; }

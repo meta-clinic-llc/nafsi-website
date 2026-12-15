@@ -1404,8 +1404,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible {
   .nf-specialties li  {
     font-size: 14px;
   }
-  body:has(.nf-profile)  {
+  /* Keep the contact links reachable if the footer observer is unavailable. */
+  body:has(.nf-profile .nf-booking-bar:not([data-at-footer])) {
     padding-bottom: 78px;
+  }
+  .nf-profile .nf-booking-bar[data-at-footer=true]:not(:focus-within) {
+    display: none;
   }
 }
 
