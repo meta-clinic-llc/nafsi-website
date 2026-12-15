@@ -14,15 +14,10 @@ const images = [
 const numbers = ['01', '02', '03', '04'];
 // The app mockup overlays are English in both locales on the original site.
 const filters = ['Anxiety', 'PTSD', 'Depression', 'ADHD', 'Stress Management', 'Burnout', 'Trauma/PTSD', 'Trauma'];
-const moods = [
-  'dbc7585f08e23e6a0c87de5951e575dc6edb80fd-1.gif',
-  '3663ddb2c832d30c34ec28e934b29511d73f67b4-1.gif',
-  '09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1.gif',
-  '09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-1.gif',
-  '09e70c0ddc0b45ef344c0c6a799a894e1a4ca1d3-1-2.gif',
-];
+// The last three faces in the original are byte-identical. Reuse one URL.
+const moods = ['delighted', 'neutral', 'smile', 'smile', 'smile'];
 
-function Illustration({ index, locale }) {
+function Illustration({ index, locale, icons }) {
   const ar = locale === 'ar';
   return (
     <div className="nf-works-illustration" data-step={index + 1} aria-hidden="true">
@@ -50,16 +45,16 @@ function Illustration({ index, locale }) {
         <strong>Martin Kramar</strong>
         <span>Clinical Psychologist</span>
         <span className="nf-works-call-time">00:21:45</span>
-        <Image src={uploads + 'Frame-1410106085.png'} alt="" width={287} height={138} sizes="147px" />
+        <Image src={icons.controls} alt="" width={287} height={138} unoptimized />
       </div>}
       {index === 3 && <div className="nf-works-mood">
         <div className="nf-works-mood-head">
           <strong>What is your mood?</strong>
-          <span className="nf-works-mood-streak"><Image src="/native/works-streak.png" alt="" width={48} height={48} unoptimized /><span>14</span></span>
+          <span className="nf-works-mood-streak"><Image src={icons.streak} alt="" width={48} height={48} unoptimized /><span>14</span></span>
         </div>
         <p>Streak your mood for 30 days and earn 200 AED</p>
         <div className="nf-works-mood-faces">
-          {moods.map(mood => <span key={mood}><Image src={uploads + mood} alt="" width={256} height={256} loading="lazy" unoptimized /></span>)}
+          {moods.map((mood, slot) => <span key={slot}><Image src={'/native/mood-' + mood + '.webp'} alt="" width={56} height={56} loading="lazy" unoptimized /></span>)}
         </div>
       </div>}
     </div>
@@ -92,7 +87,7 @@ function useEntrance(ref) {
   }, [ref]);
 }
 
-export default function HowItWorks({ locale }) {
+export default function HowItWorks({ locale, icons }) {
   const [selected, setSelected] = useState(0);
   const section = useRef(null);
   const ar = locale === 'ar';
@@ -119,7 +114,7 @@ export default function HowItWorks({ locale }) {
           </div>
         </div>
         <div className="nf-works-sidebar"><div className="nf-works-graphic">
-          {copy.map((step, index) => <div className="nf-works-frame" id={'nf-works-visual-' + index} data-active={selected === index} key={step.title}><Illustration index={index} locale={locale} /></div>)}
+          {copy.map((step, index) => <div className="nf-works-frame" id={'nf-works-visual-' + index} data-active={selected === index} key={step.title}><Illustration index={index} locale={locale} icons={icons} /></div>)}
         </div></div>
       </div>
       <div className="nf-works-mobile">
@@ -127,7 +122,7 @@ export default function HowItWorks({ locale }) {
           <article className="nf-works-panel" key={step.title}>
             <div className="nf-works-panel-media">
               <span className="nf-works-number" aria-hidden="true">{numbers[index]}</span>
-              <Illustration index={index} locale={locale} />
+              <Illustration index={index} locale={locale} icons={icons} />
             </div>
             <div className="nf-works-panel-copy">
               <h3>{step.title.trim()}</h3>

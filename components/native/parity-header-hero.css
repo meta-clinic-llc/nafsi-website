@@ -3,6 +3,21 @@
 /* The hover wordmark only exists on the home header. */
 .nf-logo-word { display: none; }
 
+/* Match the fixed, fading band behind the navigation. The entrance animation
+   on .nf-header-inner isolates its own backdrop from the scrolling page. */
+.nf-header::before {
+  content: '';
+  position: fixed;
+  z-index: 49;
+  inset: 0 0 auto;
+  height: 137px;
+  pointer-events: none;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(25px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent);
+}
+
 /* ---------------------------------------------------------------- Home header: shared by desktop and mobile */
 .nf-home .nf-header .nf-header-inner {
   max-width: none;

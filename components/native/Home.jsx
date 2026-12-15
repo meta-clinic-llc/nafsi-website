@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import Shell from './Shell.jsx';
 import Hero, { HeroCounters } from './Hero.jsx';
 import HowItWorks from './HowItWorks.jsx';
@@ -17,6 +19,13 @@ import HomeDownload from './home/HomeDownload.jsx';
 import HomeBusiness from './home/HomeBusiness.jsx';
 import HomeNews from './home/HomeNews.jsx';
 import HomeArticles from './home/HomeArticles.jsx';
+
+// Inline the two small PNGs once on the server. These decorative icons no
+// longer need a separate request or a trip through the image optimizer.
+const bookingIcons = {
+  controls: 'data:image/png;base64,' + readFileSync(join(process.cwd(), 'public/wp-content/uploads/2026/08/Frame-1410106085.png'), 'base64'),
+  streak: 'data:image/png;base64,' + readFileSync(join(process.cwd(), 'public/native/works-streak.png'), 'base64'),
+};
 
 function featuredTherapists(catalog, locale) {
   const rows = new Map(catalog.data.map(row => [row.id, row]));
@@ -53,7 +62,7 @@ export default async function Home({ page }) {
             <div className="nf-mobile-counters"><HeroCounters locale={locale} animate /></div>
             <HomeCare locale={locale} ar={ar} copy={care[locale]} />
             <HomeTherapists locale={locale} ar={ar} featured={featuredTherapists(catalog, locale)} directoryHref={therapistDirectories[locale]} />
-            <HowItWorks locale={locale} />
+            <HowItWorks locale={locale} icons={bookingIcons} />
             <HomeDownload ar={ar} />
             <HomeBusiness locale={locale} ar={ar} businessCopy={business[locale].widgets} />
             <HomeNews locale={locale} section={section} />

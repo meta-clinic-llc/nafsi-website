@@ -82,22 +82,6 @@ body:not(:has(.nf-home)) .nf-header .nf-header-inner::before {
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
 }
-/* Second sticky layer of the original inner-page header: a fixed 137px blur band under the bar that fades out below 55%.
-   It sits on the un-animated <header> itself; inside the animated bar Chromium would confine the blur to the bar. */
-body:not(:has(.nf-home)) .nf-header::before {
-  content: '';
-  position: fixed;
-  z-index: 49;
-  top: 0;
-  right: 0;
-  left: 0;
-  height: 137px;
-  -webkit-backdrop-filter: blur(15px);
-  backdrop-filter: blur(25px);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
-  pointer-events: none;
-}
 body:not(:has(.nf-home)) .nf-header .nf-logo { color: #222; }
 body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-logo { color: #fff; }
 body:not(:has(.nf-home)) .nf-header .nf-logo svg {

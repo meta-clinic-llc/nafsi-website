@@ -30,6 +30,34 @@ async function swipe(page, track, rtl) {
 const therapistSelector = '.nf-home-carousel-therapists .swiper';
 const articleSelector = '.nf-home-carousel-articles:visible .swiper';
 
+async function checkHeaderGlass(page) {
+  const style = await page.locator('.nf-header').evaluate(header => {
+    const band = getComputedStyle(header, '::before');
+    return [band.position, band.top, band.height, band.backdropFilter, band.maskImage, band.pointerEvents, band.display];
+  });
+  assert.deepEqual(style.slice(0, 4), ['fixed', '0px', '137px', 'blur(25px)']);
+  assert.match(style[4], /55%.*(?:rgba\(0, 0, 0, 0\)|transparent)/);
+  assert.equal(style[5], 'none');
+  assert.notEqual(style[6], 'none');
+}
+
+async function checkIllustrations(page, mobile) {
+  const panel = page.locator(mobile ? '.nf-works-mobile' : '.nf-works-graphic');
+  if (!mobile) await page.locator('.nf-works-step button').nth(3).focus();
+  await panel.locator('.nf-works-mood-faces').scrollIntoViewIfNeeded();
+  const images = await panel.locator('.nf-works-mood-faces img, .nf-works-call img, .nf-works-mood-streak img')
+    .evaluateAll(async elements => Promise.all(elements.map(async image => {
+      image.loading = 'eager';
+      await image.decode();
+      return image.currentSrc.startsWith('data:image/png;base64,') ? 'inline' : new URL(image.currentSrc).pathname;
+    })));
+  assert.equal(images.filter(s => s === 'inline').length, 2);
+  const faces = images.filter(s => s !== 'inline');
+  assert.equal(faces.length, 5);
+  assert.equal(new Set(faces).size, 3);
+  assert.ok(faces.every(s => /^\/native\/mood-(delighted|neutral|smile)\.webp$/.test(s)));
+}
+
 test('tablet controls stay outside the directory and close the menu on desktop', { skip: !origin, timeout: 60_000 }, async () => {
   const base = new URL(origin);
   assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
@@ -153,10 +181,13 @@ test('native homepages keep the responsive geometry, gestures, and navigation af
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth === innerWidth), true);
 
           const screen = page.viewportSize();
+          await checkHeaderGlass(page);
           await scrollTo(page, 300);
           assert.equal(Math.round((await page.locator('.nf-home-hero').boundingBox()).y), 0);
           await scrollTo(page, screen.height + 250);
           await page.waitForSelector('.nf-header[data-on-hero=false]');
+          await checkHeaderGlass(page);
+          await checkIllustrations(page, mobile);
           await scrollTo(page, 0);
           await page.waitForSelector('.nf-header[data-on-hero=true]');
 
