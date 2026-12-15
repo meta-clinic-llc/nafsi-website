@@ -1,8 +1,6 @@
 import Image from 'next/image';
 import BusinessArtwork from '../BusinessArtwork.jsx';
-import { Logos } from './HomeShared.jsx';
-import { Benefits } from './HomeShared.jsx';
-import { text } from './HomeShared.jsx';
+import { Logos, Benefits, text } from './HomeShared.jsx';
 
 // The live button uses its own 14px arrow artwork (a different drawing per language), not the shared icon set.
 const arrow = {
@@ -10,7 +8,7 @@ const arrow = {
   ar: <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><g transform="translate(0,14) scale(0.1,-0.1)" fill="#000000" stroke="none"><path d="M30 105 l-34 -35 34 -35 c18 -19 36 -33 39 -30 2 3 -6 16 -19 30 l-23 25 56 0 c31 0 57 5 57 10 0 6 -26 10 -57 10 l-56 0 23 25 c13 14 21 27 19 30 -3 3 -21 -11 -39 -30z" /></g></svg>,
 };
 
-export default function HomeBusiness({ locale, ar, copy, section, businessCopy, featured, articles, articleHref, directoryHref, directoryLabel }) {
+export default function HomeBusiness({ locale, ar, businessCopy }) {
   const heading = text(businessCopy['93beeba']);
   return <section className="nf-home-business nf-container">
     <BusinessArtwork locale={locale} heading={heading} />
@@ -19,7 +17,7 @@ export default function HomeBusiness({ locale, ar, copy, section, businessCopy, 
       <Benefits locale={locale} business />
       <div className="nf-business-body">
         <div className="nf-business-detail">
-          <Image className="nf-business-logo" src="/wp-content/uploads/2026/08/Vector-19.svg" alt="Nafsi for Business" width={171} height={48} />
+          <Image className="nf-business-logo" src="/media/uploads/2026/08/Vector-19.svg" alt="Nafsi for Business" width={171} height={48} />
           <p className="nf-business-lead">{text(businessCopy['c75313b'])}</p>
           <div className="nf-business-trust">
             <div className="nf-business-trusted"><p>{text(businessCopy['4a2ff2e'])}</p><Logos /></div>

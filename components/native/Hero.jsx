@@ -84,7 +84,7 @@ function HeroReviews({ locale }) {
   return <div className="nf-hero-reviews">
     <div className="nf-hero-avatars">
       {avatars.map((name, index) => {
-        const src = '/wp-content/uploads/2026/07/' + name + '.png';
+        const src = '/media/uploads/2026/07/' + name + '.png';
         return <picture key={name}>
           <source type="image/avif" srcSet={src + '.avif'} />
           <source type="image/webp" srcSet={src + '.webp'} />
@@ -96,7 +96,7 @@ function HeroReviews({ locale }) {
     <div className="nf-hero-reviews-copy">
       <p>{copy.text}</p>
       <div className="nf-hero-rating">
-        <img src="/wp-content/uploads/2026/07/Frame-9-2.svg" width={130} height={20} alt={copy.stars} />
+        <img src="/media/uploads/2026/07/Frame-9-2.svg" width={130} height={20} alt={copy.stars} />
         {copy.ratingMobile
           ? <p><span className="nf-hero-rating-desktop">{copy.rating}</span><span className="nf-hero-rating-mobile">{copy.ratingMobile}</span></p>
           : <p>{copy.rating}</p>}
@@ -157,7 +157,7 @@ export default function Hero({ locale }) {
         <source media="(max-width:767px)" srcSet="/media/home-hero-mobile.webp" />
         <img src="/media/home-hero-desktop.webp" width="1920" height="1000" alt="" fetchPriority="high" />
       </picture>
-      {canPlay && <video className="nf-hero-video" ref={video} src={'/wp-content/uploads/2026/09/Woman_Sea_' + (mobile ? 'Mobile' : 'Desktop') + '.mp4'} muted loop playsInline preload="metadata" aria-hidden="true" />}
+      {canPlay && <video className="nf-hero-video" ref={video} src={'/media/uploads/2026/09/Woman_Sea_' + (mobile ? 'Mobile' : 'Desktop') + '.mp4'} muted loop playsInline preload="metadata" aria-hidden="true" />}
       <div className="nf-hero-shade" />
       <div className="nf-hero-content nf-container">
         <div className="nf-hero-title">

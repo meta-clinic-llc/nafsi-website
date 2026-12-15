@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { mediaSrc } from '../../lib/native-media.mjs';
 import { useEffect, useRef, useState } from 'react';
 import labels from '../therapists/filter-labels.mjs';
 import { directoryQuery, filterTherapists, FILTERS } from '../../lib/therapist-directory.mjs';
@@ -8,7 +9,7 @@ import { profileRating } from '../../lib/native-profile.mjs';
 
 const languages = { AR: 'العربية', EN: 'الإنكليزية', FR: 'الفرنسية', IT: 'الإيطالية', UR: 'الأردية', HI: 'الهندية', TR: 'التركية', TL: 'التاغالوغية', RU: 'الروسية' };
 
-const uploads = '/wp-content/uploads/2026/08/';
+const uploads = '/media/uploads/2026/08/';
 const filterIcons = { type: 'Icon-Stroke-16.svg', specialistType: 'Vector-33.svg', focus: 'Icon-Stroke-18.svg', language: 'Icon-Stroke-19.svg' };
 const PAGE_SIZE = 20;
 
@@ -30,7 +31,7 @@ function Card({ row, locale }) {
       <div className="nf-dc-info"><h2>{ar ? name : name.split(/\s+/).slice(0, 2).join(' ')}</h2><p>{role}</p>
         <div className="nf-dc-meta">{typeof year === 'number' && year >= 0 && <span><img src={uploads + 'Icon-Stroke-12.svg'} alt="" width={12} height={12} /><span>{`${year} ${ar ? 'سنة' : 'yrs'}`}</span></span>}{language && <span><img src={uploads + 'Icon-Stroke-13.svg'} alt="" width={12} height={12} /><span>{language}</span></span>}</div>
       </div>
-      <div className="nf-dc-photo">{row.nativeImage && <Image src={row.nativeImage} alt={name} width={500} height={500} sizes="(max-width: 575px) 184px, 223px" />}<span className="nf-dc-fade" /></div>
+      <div className="nf-dc-photo">{row.nativeImage && <Image src={mediaSrc(row.nativeImage)} alt={name} width={500} height={500} sizes="(max-width: 575px) 184px, 223px" />}<span className="nf-dc-fade" /></div>
     </div>
     {row.profileHref && <span className="nf-dc-button">{ar ? 'قراءة المزيد' : 'Learn More'}</span>}
   </Tag>;
@@ -118,7 +119,9 @@ export default function Directory({ catalog, locale, initialQuery, heading, desc
     <div className="nf-directory-results nf-container" ref={results}>
       <p role="status" className="nf-sr-only">{announce ? (ar ? `${matches.length} من المعالجين` : `${matches.length} therapists`) : ''}</p>
       {!catalog.ok ? <p className="nf-directory-note" role="alert">{ar ? 'تعذّر تحميل قائمة المعالجين. يرجى المحاولة لاحقاً.' : 'Unable to load therapists. Please try again later.'}</p> : <>
-        {catalog.stale && <p className="nf-directory-note" role="status">{ar ? 'تعذّر تحديث القائمة؛ تُعرض آخر بيانات متاحة مؤقتاً.' : 'Unable to refresh the directory; showing the last available results temporarily.'}</p>}
+        {catalog.stale && <p className="nf-directory-note" role="status">{catalog.asOf
+          ? (ar ? 'آخر تحديث للدليل ' : 'Directory last updated ') + catalog.asOf
+          : (ar ? 'تعذّر تحديث القائمة، تُعرض آخر بيانات متاحة مؤقتاً.' : 'Showing the last available results while the directory refreshes.')}</p>}
         <div className="nf-therapist-grid">{visible.map(row => <Card key={row.id} row={row} locale={locale} />)}{!matches.length && <p className="nf-directory-empty">{ar ? 'لا يوجد معالجون يطابقون البحث.' : 'No therapists match your search.'}</p>}</div>
         {pages > 1 && <nav className="nf-directory-pagination" aria-label={ar ? 'صفحات المعالجين' : 'Therapist pages'}>
           {page > 1 && <a className="nf-page-step" href={href(page - 1)} onClick={event => go(event, page - 1)}>{ar ? 'السابق' : 'Previous'}</a>}
@@ -131,7 +134,7 @@ export default function Directory({ catalog, locale, initialQuery, heading, desc
       <form method="dialog" onSubmit={event => { event.preventDefault(); apply({ ...query, q: search, filters: draft }); setOpen(false); }}>
         <button ref={closeButton} type="button" className="nf-dialog-close" onClick={() => setOpen(false)} aria-label={ar ? 'إغلاق' : 'Close'}><svg viewBox="0 0 1000 1000" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z" /></svg></button>
         <div className="nf-dialog-heading"><h2 id="nf-filter-heading">{ar ? 'فلتر' : 'Filters'}</h2></div>
-        <div className="nf-filter-groups">{Object.keys(groups).map(key => <fieldset key={key} className={'nf-filter-group nf-filter-' + key}><legend><img src={'/wp-content/uploads/2026/09/' + filterIcons[key]} alt="" width={24} height={24} />{groups[key]}</legend><div className={key === 'focus' && expanded ? 'nf-expanded' : undefined}>{Object.entries(labels[locale][key]).map(([value, label]) => <label key={value}><input type="checkbox" name={key} value={value} checked={(draft[key] || []).includes(value)} onChange={() => toggleFilter(key, value)} /><span>{label}</span></label>)}</div>{key === 'focus' && <button className="nf-expand-filters" type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{ar ? (expanded ? 'عرض أقل' : 'عرض المزيد من التخصصات') : expanded ? 'Show fewer Specializations' : 'Show more Specializations'}</button>}</fieldset>)}</div>
+        <div className="nf-filter-groups">{Object.keys(groups).map(key => <fieldset key={key} className={'nf-filter-group nf-filter-' + key}><legend><img src={'/media/uploads/2026/09/' + filterIcons[key]} alt="" width={24} height={24} />{groups[key]}</legend><div className={key === 'focus' && expanded ? 'nf-expanded' : undefined}>{Object.entries(labels[locale][key]).map(([value, label]) => <label key={value}><input type="checkbox" name={key} value={value} checked={(draft[key] || []).includes(value)} onChange={() => toggleFilter(key, value)} /><span>{label}</span></label>)}</div>{key === 'focus' && <button className="nf-expand-filters" type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{ar ? (expanded ? 'عرض أقل' : 'عرض المزيد من التخصصات') : expanded ? 'Show fewer Specializations' : 'Show more Specializations'}</button>}</fieldset>)}</div>
         <div className="nf-filter-actions"><button type="button" onClick={() => setDraft({})}>{ar ? 'إعادة تعيين جميع الفلاتر' : 'Reset all filters'}</button><button className={'nf-filter-apply' + (selected ? ' nf-active' : '')} type="submit">{ar ? 'عرض النتائج' : 'Show Results'}</button></div>
       </form>
     </dialog>

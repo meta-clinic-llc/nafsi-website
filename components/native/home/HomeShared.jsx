@@ -8,7 +8,7 @@ export function Logos() {
   return <div className="nf-partner-logos" aria-hidden="true">
     <div className="nf-partner-track">
       {[0, 1].map(group => <div key={group}>{logos.map(([src, width, height]) => (
-        <Image key={src} src={'/wp-content/uploads/2026/08/' + src} width={width} height={height} alt="" sizes="271px" />
+        <Image key={src} src={'/media/uploads/2026/08/' + src} width={width} height={height} alt="" sizes="271px" />
       ))}</div>)}
     </div>
   </div>;

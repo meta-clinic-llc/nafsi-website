@@ -25,17 +25,29 @@ try {
         const response = await page.goto(base + path, { waitUntil: 'networkidle' });
         await page.evaluate(() => document.fonts.ready);
         await page.locator('.nf-profile-portrait').evaluate(image => image.decode());
+        const bookingArt = await page.locator('.nf-booking-mock[role="img"]').evaluate(mock => {
+          const stage = mock.querySelector('.nf-bm-stage[aria-hidden="true"]');
+          if (!stage || !mock.getAttribute('aria-label')?.trim() || stage.querySelector('a, button, input, [tabindex]')) return false;
+          return ['times', 'calendar'].every(type => {
+            const panel = stage.querySelector('svg.nf-bm-' + type);
+            if (!panel) return false;
+            const active = [...panel.querySelectorAll('use')].filter(el => getComputedStyle(el).display !== 'none');
+            if (active.length !== 1) return false;
+            const bounds = active[0].getBoundingClientRect();
+            return bounds.width > panel.clientWidth * .6 && bounds.height > panel.clientHeight * .5;
+          });
+        });
         const record = await page.evaluate(() => ({
           h1Count: document.querySelectorAll('h1').length,
           overflow: document.documentElement.scrollWidth > innerWidth,
           legacyWidgets: document.querySelectorAll('[data-elementor-type], [data-widget_type]').length,
           name: document.querySelector('h1')?.textContent,
           biography: Boolean(document.querySelector('.nf-profile-about')?.textContent.length > 30),
-          optimizedPortrait: document.querySelector('.nf-profile-portrait')?.currentSrc.includes('/_next/image?'),
-          forbiddenText: /Text HOME|291 reviews|October 2026|Martin Kramar/.test(document.body.innerText),
+          optimizedPortrait: /^\/_next\/image\/?$/.test(new URL(document.querySelector('.nf-profile-portrait').currentSrc).pathname),
+          forbiddenText: /Text HOME|291 reviews|October 2026|Martin Kramar|08:00 AM 09:00 AM/.test(document.body.innerText),
         }));
-        Object.assign(record, { path, locale, mobile, status: response.status(), pageErrors: [...errors], screenshot });
-        if (record.status !== 200 || record.h1Count !== 1 || record.overflow || record.legacyWidgets || !record.biography || !record.optimizedPortrait || record.forbiddenText || errors.length) report.errors.push({ path, mobile, record });
+        Object.assign(record, { path, locale, mobile, bookingArt, status: response.status(), pageErrors: [...errors], screenshot });
+        if (record.status !== 200 || record.h1Count !== 1 || record.overflow || record.legacyWidgets || !record.biography || !record.optimizedPortrait || !bookingArt || record.forbiddenText || errors.length) report.errors.push({ path, mobile, record });
         await page.screenshot({ path: join(output, 'native-profile-coverage', screenshot), animations: 'disabled' });
         report.checks.push(record);
       } catch (error) { report.errors.push({ path, mobile, error: error.message }); }

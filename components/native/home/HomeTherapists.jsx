@@ -1,19 +1,22 @@
 import Image from 'next/image';
+import { mediaSrc } from '../../../lib/native-media.mjs';
 import HomeCarousel from '../HomeCarousel.jsx';
 import { profileRating } from '../../../lib/native-profile.mjs';
 
-const uploads = '/wp-content/uploads/2026/08/';
+const uploads = '/media/uploads/2026/08/';
 
 function TherapistCard({ row, ar }) {
   const name = ar ? row.name_ar || row.name : row.name;
-  const title = (ar ? row.title_ar || row.title : row.title || '').replace(/Psycologist/g, 'Psychologist');
+  const shortName = row.homeDisplayName;
+  const displayName = shortName && name.startsWith(shortName + ' ') ? shortName : name;
+  const title = ((ar && row.title_ar) || row.title || '').replace(/Psycologist/g, 'Psychologist');
   const score = profileRating(row);
   const languages = (row.languages || []).map(language => String(language).toUpperCase()).join(ar ? '، ' : ', ');
-  return <a className="nf-therapist-card" href={row.profileHref}>
+  return <a className="nf-therapist-card" href={row.profileHref} aria-label={name}>
     {score.average !== null && <div className="nf-tc-rating"><img src={uploads + 'Vector-18.svg'} alt="" width={14} height={14} loading="lazy" /><span>{score.average.toFixed(1)}/5</span></div>}
     <div className="nf-tc-body">
       <div className="nf-tc-info">
-        <h3 className="nf-tc-name">{name}</h3>
+        <h3 className="nf-tc-name" title={name}>{displayName}</h3>
         <p className="nf-tc-title">{title}</p>
         <div className="nf-tc-meta">
           <div><img src={uploads + 'Icon-Stroke-12.svg'} alt="" width={12} height={12} loading="lazy" /><span>{row.yearsOfExperience} {ar ? 'سنة' : 'yrs'}</span></div>
@@ -21,7 +24,7 @@ function TherapistCard({ row, ar }) {
         </div>
       </div>
       <div className="nf-tc-photo">
-        {row.nativeImage && <Image src={row.nativeImage} alt={name} width={500} height={500} sizes="(max-width:575px) 184px, 223px" />}
+        {row.nativeImage && <Image src={mediaSrc(row.nativeImage)} alt="" width={500} height={500} sizes="(max-width:575px) 184px, 223px" />}
         <div className="nf-tc-fade" />
       </div>
     </div>

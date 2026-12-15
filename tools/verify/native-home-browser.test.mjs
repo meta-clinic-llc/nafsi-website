@@ -30,6 +30,94 @@ async function swipe(page, track, rtl) {
 const therapistSelector = '.nf-home-carousel-therapists .swiper';
 const articleSelector = '.nf-home-carousel-articles:visible .swiper';
 
+test('tablet controls stay outside the directory and close the menu on desktop', { skip: !origin, timeout: 60_000 }, async () => {
+  const base = new URL(origin);
+  assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
+  const browser = await chromium.launch();
+  try {
+    for (const path of ['/therapists/', '/ar/المعالجون/']) {
+      const page = await browser.newPage({ viewport: { width: 768, height: 1024 }, reducedMotion: 'reduce' });
+      await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
+      await page.goto(new URL(path, base).href);
+      const toggle = page.locator('.nf-menu-toggle');
+      const dialog = page.locator('#nf-mobile-navigation');
+      for (const width of [768, 820, 1024]) {
+        await page.setViewportSize({ width, height: 850 });
+        await scrollTo(page, 0);
+        assert.equal((await page.locator('main').boundingBox()).y, 0);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+        for (const locator of [toggle, page.locator('.nf-header .nf-logo')]) {
+          const box = await locator.boundingBox();
+          assert.ok(box && (box.x >= width - 64 || box.x + box.width <= 64));
+          await locator.click({ trial: true });
+        }
+        await page.locator('.nf-filter-open').click({ trial: true });
+        await toggle.click();
+        await dialog.waitFor();
+        assert.ok(await dialog.locator('nav a:visible').count() >= 5);
+        await dialog.locator('.nf-mobile-menu-close').click();
+        await dialog.waitFor({ state: 'hidden' });
+        await toggle.click();
+        await dialog.waitFor();
+        await page.setViewportSize({ width: 1025, height: 850 });
+        await dialog.waitFor({ state: 'hidden' });
+        assert.equal(await toggle.isVisible(), false);
+        assert.equal(await page.locator('.nf-navigation a:first-child').isVisible(), true);
+      }
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
+test('homepage preserves the mobile review row, tablet FAQ and sticky phone spacing', { skip: !origin, timeout: 60_000 }, async () => {
+  const base = new URL(origin);
+  assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
+  const browser = await chromium.launch({ channel: 'chromium' });
+  try {
+    for (const path of ['/', '/ar/']) {
+      const page = await browser.newPage({ reducedMotion: 'reduce', serviceWorkers: 'block' });
+      await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
+      await page.goto(new URL(path, base).href);
+      for (const width of [320, 390, 768, 820, 1024, 1440, 1512, 1920]) {
+        await page.setViewportSize({ width, height: 900 });
+        await scrollTo(page, 0);
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+          await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        });
+        if (width < 768) {
+          const proof = page.locator('.nf-download-proof-mobile');
+          const rating = await proof.locator('.nf-download-rating').boundingBox();
+          const faces = await proof.locator('.nf-download-avatars').boundingBox();
+          assert.equal(rating.y >= faces.y + faces.height - .5, width === 320);
+        } else if (width <= 1024 && path === '/') {
+          const layout = await page.locator('.nf-faq-intro h2').evaluate(element => {
+            const range = document.createRange();
+            range.selectNodeContents(element);
+            const right = Math.max(...[...range.getClientRects()].map(rect => rect.right));
+            return { right, left: document.querySelector('.nf-faq-questions details').getBoundingClientRect().left,
+              height: element.getBoundingClientRect().height };
+          });
+          assert.ok(layout.right < layout.left);
+          assert.equal(layout.height, width === 1024 ? 195 : 325);
+        } else if (width >= 1440) {
+          await scrollTo(page, 3360);
+          const phone = await page.locator('.nf-works-frame[data-active=true] .nf-works-phone').boundingBox();
+          const title = await page.locator('.nf-download-copy h2').first().boundingBox();
+          const gap = title.y - phone.y - phone.height;
+          const expected = { 1440: 118, 1512: 85, 1920: 15 }[width];
+          assert.ok(Math.abs(gap - expected) < 1, path + ' ' + width + ' phone clearance ' + gap);
+        }
+      }
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
 test('native homepages keep the responsive geometry, gestures, and navigation after hydration', { skip: !origin, timeout: 120_000 }, async () => {
   assert.ok(['localhost', '127.0.0.1'].includes(new URL(origin).hostname));
   const browser = await chromium.launch();
@@ -95,14 +183,18 @@ test('native homepages keep the responsive geometry, gestures, and navigation af
             await toggle.click();
             await dialog.locator('.nf-mobile-menu-close').click();
             await dialog.waitFor({ state: 'hidden' });
-            if (ar) {
-              await page.setViewportSize({ width: 820, height: 844 });
-              assert.equal(await page.locator('.nf-navigation').isVisible(), false);
+            for (const width of [768, 820, 1024]) {
+              await page.setViewportSize({ width, height: 844 });
+              assert.equal(await toggle.isVisible(), true);
+              assert.equal(await page.locator('.nf-navigation .nf-language').isVisible(), ar);
+              assert.equal(await page.locator('.nf-navigation a:first-child').isVisible(), false);
               await toggle.click();
               await dialog.waitFor();
-              await page.setViewportSize({ width: 1024, height: 844 });
+              assert.equal(await dialog.locator('nav a:visible').count(), 6);
+              await page.setViewportSize({ width: 1025, height: 844 });
               await dialog.waitFor({ state: 'hidden' });
-              assert.equal(await page.locator('.nf-navigation').isVisible(), true);
+              assert.equal(await page.locator('.nf-navigation a:first-child').isVisible(), true);
+              assert.equal(await toggle.isVisible(), false);
             }
           } else {
             await therapist.press(ar ? 'ArrowLeft' : 'ArrowRight');

@@ -229,12 +229,12 @@
 .nf-home-therapists .nf-tc-button:hover { background: #25a6aa; }
 
 /* Arabic cards follow the original Arabic widget, which is styled separately. */
-[dir=rtl] .nf-home-therapists .nf-tc-info { text-align: right; }
+[dir=rtl] .nf-home-therapists .nf-tc-info { text-align: right; min-width: auto; max-width: 72%; }
 [dir=rtl] .nf-home-therapists .nf-tc-name { width: 100%; font-size: 24px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 [dir=rtl] .nf-home-therapists .nf-tc-title { width: 100%; }
 [dir=rtl] .nf-home-therapists .nf-tc-meta { margin-top: -10px; }
 [dir=rtl] .nf-home-therapists .nf-tc-meta span { font-weight: 300; font-size: 13px; }
-[dir=rtl] .nf-home-therapists .nf-tc-photo { margin: 0 0 0 17px; border-radius: 28px 0 0 28px; }
+[dir=rtl] .nf-home-therapists .nf-tc-photo { flex-shrink: 1; margin: 0 0 0 17px; border-radius: 28px 0 0 28px; }
 [dir=rtl] .nf-home-therapists .nf-tc-photo>img { transform: translate(-10px,-10px); }
 
 @media (min-width:768px) and (max-width:1024px) {
@@ -251,7 +251,7 @@
   .nf-home-care .nf-care-copy, [dir=rtl] .nf-home-care .nf-care-copy { order: 1; width: auto; padding: 24px 12px 0; text-align: center; }
   .nf-home-care .nf-care-visual, [dir=rtl] .nf-home-care .nf-care-visual { order: 2; width: 100%; padding: 0 12px; }
   .nf-home-care .nf-care-image-desktop { display: none; }
-  .nf-home-care .nf-care-image-mobile, [dir=rtl] .nf-home-care .nf-care-image-mobile { display: block; width: 100%; height: auto; margin: 0; border-radius: 0 0 32px; }
+  .nf-home-care .nf-care-image-mobile, [dir=rtl] .nf-home-care .nf-care-image-mobile { display: block; width: 100%; height: auto; margin: 0; border-radius: 0 0 32px 32px; }
   :root:not([dir=rtl]) .nf-home-care .nf-care-image-mobile { margin-left: -14px; }
   .nf-home-care .nf-care-tagline { font-size: 20px; }
   .nf-home-care .nf-benefits { justify-content: center; margin: 10px -4px 0; }

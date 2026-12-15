@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { mediaSrc } from '../../lib/native-media.mjs';
 import Shell from './Shell.jsx';
 import Faq from './Faq.jsx';
 import BookingMock from './BookingMock.jsx';
@@ -11,13 +12,14 @@ const PIcon = ({ name, size }) => <img className="nf-picon" src={icons + name + 
 
 function Reviews({ rating, locale }) {
   const ar = locale === 'ar';
-  if (!rating.available) return <p>{ar ? 'التقييمات غير متاحة مؤقتاً' : 'Reviews are temporarily unavailable'}</p>;
-  if (!rating.count) return <p>{ar ? 'لا توجد تقييمات بعد' : 'No reviews yet'}</p>;
+  if (!rating.available) return <p className="nf-reviews-empty">{ar ? 'التقييمات غير متاحة مؤقتاً' : 'Reviews are temporarily unavailable'}</p>;
+  if (!rating.count) return <p className="nf-reviews-empty">{ar ? 'لا توجد تقييمات بعد' : 'No reviews yet'}</p>;
   return <div className="nf-reviews"><strong>{rating.count}</strong><div>{rating.average !== null && <span className="nf-rating-stars" role="img" aria-label={ar ? `التقييم ${rating.average.toFixed(1)} من 5` : `Rating ${rating.average.toFixed(1)} out of 5`}><span aria-hidden="true">★★★★★</span><span aria-hidden="true" style={{ clipPath: `inset(0 ${(5 - rating.average) * 20}% 0 0)` }}>★★★★★</span></span>}<p>{ar ? `بناءً على ${rating.count} تقييم` : `Based on ${rating.count} ${rating.count === 1 ? 'review' : 'reviews'}`}</p></div></div>;
 }
 
 function Section({ title, icon, children }) {
-  return <section className="nf-profile-section"><h2>{icon && <PIcon name={icon} size={15} />}{title}</h2>{children}</section>;
+  const sectionClass = icon === 'experience' ? 'nf-profile-section nf-work-history' : 'nf-profile-section';
+  return <section className={sectionClass}><h2>{icon && <PIcon name={icon} size={15} />}{title}</h2>{children}</section>;
 }
 
 export default function Profile({ profile }) {
@@ -34,8 +36,8 @@ export default function Profile({ profile }) {
           <Section title={headings.reviews}><Reviews rating={rating} locale={locale} /></Section>
         </div>
         <aside className="nf-profile-card">
-          {rating.average !== null && <span className="nf-profile-badge"><img src="/wp-content/uploads/2026/08/Vector-18.svg" alt="" width={17} height={17} /><span>{rating.average.toFixed(1)}</span></span>}
-          {profile.image && <Image className="nf-profile-portrait" src={profile.image} alt={profile.name} width={500} height={500} sizes="(max-width: 767px) 180px, (max-width: 1024px) 30vw, 350px" priority />}
+          {rating.average !== null && <span className="nf-profile-badge"><img src="/media/uploads/2026/08/Vector-18.svg" alt="" width={17} height={17} /><span>{rating.average.toFixed(1)}</span></span>}
+          {profile.image && <Image className="nf-profile-portrait" src={mediaSrc(profile.image)} alt={profile.name} width={500} height={500} sizes="(max-width: 767px) 180px, (max-width: 1024px) 30vw, 350px" priority />}
           <div className="nf-profile-card-copy"><h1>{profile.name}</h1><p className="nf-profile-role">{profile.role}</p><div className="nf-profile-meta"><span><PIcon name="years" size={15} />{profile.experienceLabel}</span><span><PIcon name="languages" size={15} />{profile.languagesLabel}</span></div></div>
           <div className="nf-booking-bar"><a className="nf-whatsapp" href={profile.bookingHref} target="_blank" rel="noopener noreferrer"><PIcon name="whatsapp" size={16} />{locale === 'ar' ? <><span className="nf-wa-desktop">{profile.bookingLabel}</span><span className="nf-wa-mobile">احجز عبر الواتساب</span></> : profile.bookingLabel}</a></div>
         </aside>

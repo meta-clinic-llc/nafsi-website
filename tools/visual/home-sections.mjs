@@ -12,6 +12,8 @@ const args = Object.fromEntries(process.argv.slice(2).map(s=>s.replace(/^--/,'')
 const root = process.cwd();
 const out = resolve(args.out || 'verification/home');
 const port = Number(args.port || 3107);
+const hostname = args.hostname || '127.0.0.1';
+if (!['localhost', '127.0.0.1', 'nafsi.localhost'].includes(hostname)) throw Error('Local preview hostname required');
 const widths = (args.widths || '390,1280,1440').split(',').map(Number);
 const locales = (args.locales || 'en,ar').split(',');
 const name = args.name || 'next';
@@ -25,11 +27,12 @@ const heightAt = w => ({320:658,360:800,375:812,390:844,393:852,412:915,430:932,
 const rootPublic=resolve(root,'public')+sep;
 const paths = {ar:'/ar/الرئيسية/', en:'/'};
 const json=async (p,v)=>writeFile(p, JSON.stringify(v,null,2));
-async function reference(context, locale, mobile, failed) {
+async function reference(context, locale, mobile, failed, key = paths[locale]) {
   const device = mobile ? 'mobile':'desktop';
-  const key=paths[locale];
   const file = index[key][device]?.file || index[key].desktop.file;
-  const latest = args.docs && join(args.docs,locale+'-'+(mobile?'small':'wide')+'.html');
+  const saved = key === paths[locale] ? locale+'-'+(mobile?'small':'wide')+'.html'
+    : !mobile && /^\/(articles|therapists)\/$/.test(key) ? key.slice(1,-1)+'.html' : null;
+  const latest = saved && args.docs && join(args.docs, saved);
   const fresh = latest && existsSync(latest) && /<\/html>\s*(?:<!--[\s\S]*?-->\s*)*$/i.test((await readFile(latest,'utf8')).slice(-3000));
   const htmlPath= fresh ? latest : join('source/wordpress',file);
   const html=await readFile(htmlPath,'utf8');
@@ -37,7 +40,7 @@ async function reference(context, locale, mobile, failed) {
     const req=route.request(), url=new URL(req.url());
     if(req.method()!=='GET'||/googletag|analytics|facebook|doubleclick|hotjar|clarity\.ms|googleadservices/.test(url.host)) return route.abort();
     if (req.resourceType()==='document') {
-      if(url.hostname!=='nafsihealth.com'||decodeURIComponent(url.pathname)!==key) return route.abort();
+      if(url.hostname!=='nafsihealth.com'||decodeURIComponent(url.pathname+url.search)!==key) return route.abort();
       return route.fulfill({body:html,contentType:'text/html; charset=utf-8'});
     }
     const cached=cache && join(cache,createHash('sha256').update(url.href).digest('hex'));
@@ -130,13 +133,19 @@ async function diff(dir,shot){
 }
 const browser=await chromium.launch({channel:args.engine || 'chromium',args:['--autoplay-policy=no-user-gesture-required']});
 try{
-  for(const locale of locales) for(const width of widths) {
+  if(args.suite==='footer') {
+    const { footerProof } = await import('./footer-proof.mjs');
+    await footerProof({ browser, port, locales, widths });
+  } else if(args.suite==='site') {
+    const { comparePages } = await import('./site-pages.mjs');
+    await comparePages({ browser, args, out, name, modes, port, locales, widths, mobileUA, heightAt, reference, inspect, diff });
+  } else for(const locale of locales) for(const width of widths) {
     const mobile=width<768, height=Number(args.height)||heightAt(width);
     const dir=join(out,locale+'-'+width+'x'+height);
     await mkdir(dir,{recursive:true});
     for(const mode of modes){
       const wp=mode==='wp';
-      const origin=wp?'https://nafsihealth.com':'http://127.0.0.1:'+port;
+      const origin=wp?'https://nafsihealth.com':'http://'+hostname+':'+port;
       const context=await browser.newContext({viewport:{width,height},reducedMotion:'no-preference',isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1,serviceWorkers:'block',...(mobile?{userAgent:mobileUA}:{})});
       await context.routeWebSocket('**/*',ws=>ws.close());
       const failed=[],errors=[];
@@ -156,6 +165,9 @@ try{
       const result=await page.goto(origin+(wp?paths[locale]:locale==='ar'?'/ar/':'/'),{waitUntil:'load',timeout:60000});
       if(!result?.ok())throw Error('Status '+result?.status()+' for '+page.url());
       if (!wp && args.styles) for(const path of args.styles.split(',')) await page.addStyleTag({path});
+      if (!wp) await page.waitForFunction(() =>
+        document.querySelector('.nf-home-carousel-therapists .swiper')?.swiper?.initialized &&
+        document.querySelector('.nf-hero-video')?.readyState >= 2, null, {timeout:20000});
       await settle(page,mode);
       const details=await inspect(page);
       const diagnostics=await page.evaluate(()=>({
@@ -164,16 +176,21 @@ try{
         scripts:[...document.scripts].map(s=>s.src).filter(Boolean).slice(0,40),
         video:document.querySelector('video')?.outerHTML.slice(0,300),
         motion:matchMedia('(prefers-reduced-motion: reduce)').matches,
-        react:document.querySelector('.nf-home-hero')?.dataset.covered
+        heroCovered:document.querySelector('.nf-home-hero')?.dataset.covered
       }));
-      if(!wp) console.log('hydration',diagnostics.react,diagnostics.swiper,diagnostics.scripts.length,logs.slice(0,2));
       const file=join(dir,mode);
       await page.screenshot({path:file+'-hero.png'});
       if(args.full!=='no')await page.screenshot({path:file+'-full.png',fullPage:true});
       for(const at of (args.scroll||'').split(',').filter(Boolean)){
         await page.evaluate(y=>window.scrollTo({top:y,behavior:'instant'}),Number(at));
-        await page.waitForTimeout(680);
+        await page.waitForTimeout(1000);
         await page.screenshot({path:file+'-scroll'+at+'.png'});
+        if (args.measure === 'yes') {
+          const view = await inspect(page);
+          view.data = view.data.filter(({b:[x,y,w,h]})=>
+            x < width && x+w > 0 && y < view.scrollY+height && y+h > view.scrollY);
+          await json(file+'-scroll'+at+'.json',view);
+        }
       }
       const hero=wp?null:await diff(dir,'hero');
       await json(file+'.json',{...source,...details,failed,errors,hero,logs,diagnostics});

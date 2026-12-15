@@ -4,7 +4,7 @@
 .nf-directory { color: #334155; }
 .nf-directory .nf-directory-top {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   grid-template-areas: "title tools" "intro intro" "chips chips";
   column-gap: 20px;
   padding-bottom: 10px;
@@ -52,7 +52,7 @@
   line-height: 19px;
   color: #a6a8a9;
 }
-.nf-directory .nf-directory-search input::placeholder { color: #a6a8a9; opacity: 1; }
+.nf-directory .nf-directory-search input::placeholder { color: #9ca3af; opacity: 1; }
 .nf-directory .nf-directory-search button { flex: none; display: block; margin: 0; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; }
 .nf-directory .nf-directory-search button img { display: block; width: 35px; height: 35px; }
 .nf-directory .nf-filter-open {
@@ -109,6 +109,7 @@
 
 .nf-directory .nf-directory-results { padding-block: 40px 80px; overflow: hidden; }
 .nf-directory .nf-directory-note { margin: 0 0 10px; color: #717476; }
+.nf-directory .nf-directory-note[role=status] { font-size: 13px; line-height: 20px; margin: -30px 0 10px; }
 .nf-directory .nf-therapist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; padding: 10px 0; }
 .nf-directory .nf-directory-empty { grid-column: 1 / -1; margin: 0; padding: 40px 20px; text-align: center; font-size: 16px; color: #717476; }
 
@@ -203,12 +204,12 @@
 .nf-directory .nf-dc-button:hover { background: #25a6aa; }
 
 /* The Arabic widget is styled separately on the original. */
-[dir=rtl] .nf-directory .nf-dc-info { text-align: right; }
+[dir=rtl] .nf-directory .nf-dc-info { text-align: right; min-width: auto; max-width: 72%; }
 [dir=rtl] .nf-directory .nf-dc-info h2 { display: block; width: 100%; font-size: 24px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 [dir=rtl] .nf-directory .nf-dc-info>p { width: 100%; }
 [dir=rtl] .nf-directory .nf-dc-meta { margin-top: -10px; }
 [dir=rtl] .nf-directory .nf-dc-meta>span { font-size: 13px; }
-[dir=rtl] .nf-directory .nf-dc-photo { margin: 0 0 0 17px; }
+[dir=rtl] .nf-directory .nf-dc-photo { flex-shrink: 1; margin: 0 0 0 17px; }
 [dir=rtl] .nf-directory .nf-dc-photo::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 80%; pointer-events: none; background: linear-gradient(to top, #fff 10%, rgba(255,255,255,0) 100%); }
 [dir=rtl] .nf-directory .nf-dc-photo>img { width: calc(100% - 10px); height: calc(100% - 10px); transform: translate(-10px,-10px); }
 
@@ -438,6 +439,8 @@
 .nf-profile .nf-profile-section h2 svg { flex: none; width: 15px; height: 15px; }
 .nf-profile .nf-profile-about,
 .nf-profile .nf-qualification p { color: #717476; }
+[dir=rtl] .nf-profile .nf-work-history:has(.nf-qualification) h2 { margin-bottom: 5px; }
+[dir=rtl] .nf-profile .nf-work-history .nf-qualification p { margin-bottom: 0; }
 .nf-profile .nf-specialties { gap: 10px 15px; margin: 0; }
 .nf-profile .nf-specialties li { box-sizing: border-box; height: 28px; margin: 0 0 10px; padding: 0 16px; border: 1px solid #edeeee; border-radius: 555px; font-size: 16px; line-height: 26px; color: #717476; }
 
@@ -447,9 +450,14 @@
 .nf-profile .nf-reviews>strong { font-size: 32px; line-height: 1.65; font-weight: 600; color: #000; }
 .nf-profile .nf-reviews>div { padding-top: 4px; line-height: 0; }
 .nf-profile .nf-rating-stars { display: block; width: 96px; height: 15.2px; margin: 0 0 7.2px; font-size: 0; line-height: 0; letter-spacing: 0; }
-.nf-profile .nf-rating-stars>span { position: absolute; inset: 0; font-size: 0; color: transparent; background: url('/wp-content/uploads/2026/08/Frame-1410105927-1.svg') 0 0 / 96px 15.2px no-repeat; }
+.nf-profile .nf-rating-stars>span { position: absolute; inset: 0; font-size: 0; color: transparent; background: url('/media/uploads/2026/08/Frame-1410105927-1.svg') 0 0 / 96px 15.2px no-repeat; }
 .nf-profile .nf-rating-stars>span:first-child { filter: grayscale(1); opacity: .3; }
 .nf-profile .nf-reviews p { margin: 0; font-size: 14px; line-height: 1.65; color: #838587; }
+/* Reserve the rating row's height when there is no score to display. */
+.nf-profile .nf-reviews-empty { display: flex; align-items: center; min-height: 49.48px; }
+@media (max-width: 767px) {
+  .nf-profile .nf-reviews-empty { min-height: 47.17px; }
+}
 
 .nf-profile .nf-profile-card {
   box-sizing: border-box;
@@ -491,6 +499,20 @@
 
 /* App-booking block under the profile */
 .nf-profile~.nf-booking { align-items: center; }
+@media (min-width: 768px) {
+  .nf-profile~.nf-booking { column-gap: 0; grid-template-columns: minmax(0, calc(40% + 8px)) minmax(0, calc(50% + 10px)); }
+  .nf-profile~.nf-booking .nf-booking-mock { min-height: 590px; }
+  .nf-profile~.nf-booking .nf-booking-copy { min-width: 0; overflow-wrap: anywhere; }
+}
+@media (min-width: 768px) and (max-width: 1200px) {
+  .nf-directory .nf-directory-top, .nf-directory .nf-directory-results,
+  .nf-profile, .nf-profile~.nf-booking { padding-inline: 64px; }
+  .nf-directory .nf-directory-tools, [dir=rtl] .nf-directory .nf-directory-tools { gap: 14px; }
+  .nf-directory .nf-directory-search { min-width: 0; }
+}
+@media (min-width: 768px) and (max-width: 920px) {
+  .nf-directory .nf-filter-open { padding: 20px 10px; }
+}
 .nf-profile~.nf-booking .nf-booking-image { border-radius: 32px; box-shadow: 0 8px 26px rgba(0,0,0,.04); }
 .nf-profile~.nf-booking .nf-booking-copy h2 { margin: 0; font-size: 60px; line-height: 65px; font-weight: 400; color: #222; }
 .nf-profile~.nf-booking .nf-booking-copy>p { margin: 20px 0 0; font-size: 24px; line-height: 27px; font-weight: 300; color: #717476; }
@@ -550,44 +572,29 @@
 
 /* Layered booking illustration (English). Every length is a share of the card width (532.8px desktop, 358px mobile). */
 .nf-profile~.nf-booking .nf-booking-mock { position: relative; width: 100%; aspect-ratio: 532.8 / 590; container-type: inline-size; border-radius: 32px; background: #eef7ea; box-shadow: 0 8px 26px rgba(0,0,0,.04); }
-.nf-profile~.nf-booking .nf-bm-stage { --u: calc(100cqw / 532.8); position: absolute; inset: 0; }
+.nf-profile~.nf-booking .nf-bm-small { display: none; }
+.nf-profile~.nf-booking .nf-bm-stage { --u: calc(100cqw / 532.8); position: absolute; inset: 0; pointer-events: none; user-select: none; }
 .nf-profile~.nf-booking .nf-bm-phone { position: absolute; z-index: 1; top: calc(var(--u) * -40); inset-inline-start: calc(var(--u) * 119); width: calc(var(--u) * 311.3); height: calc(var(--u) * 665.6); max-width: none; }
 .nf-profile~.nf-booking :is(.nf-bm-times, .nf-bm-calendar) { position: absolute; box-sizing: border-box; border-radius: calc(var(--u) * 17.47); box-shadow: 0 calc(var(--u) * 6.99) calc(var(--u) * 17.47) rgba(0,0,0,.12); -webkit-backdrop-filter: blur(8.73px); backdrop-filter: blur(8.73px); }
-.nf-profile~.nf-booking .nf-bm-times { z-index: 4; top: calc(var(--u) * 120); inset-inline-start: calc(var(--u) * 217); width: calc(var(--u) * 235.9); height: calc(var(--u) * 127.6); padding: calc(var(--u) * 12); background: rgba(255,255,255,.85); }
-.nf-profile~.nf-booking .nf-bm-times>div { display: flex; justify-content: space-between; align-items: center; margin-bottom: calc(var(--u) * 10); }
-.nf-profile~.nf-booking .nf-bm-times>div>span { font-size: calc(var(--u) * 12); line-height: 1.3; font-weight: 400; color: #000; }
-.nf-profile~.nf-booking .nf-bm-times em { padding: calc(var(--u) * 4) calc(var(--u) * 4.64); border-radius: 321.75px; background: rgba(37,166,170,.12); font-size: calc(var(--u) * 8.12); line-height: 1.3; font-style: normal; color: #36ced3; }
-.nf-profile~.nf-booking .nf-bm-times ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0; margin: 0 calc(var(--u) * -6.18); padding: 0; list-style: none; }
-.nf-profile~.nf-booking .nf-bm-times li { display: flex; align-items: center; justify-content: center; margin: 0 calc(var(--u) * 6.18) calc(var(--u) * 5); padding: calc(var(--u) * 2) calc(var(--u) * 4); border: 1px solid #edeeee; border-radius: 24.66px; font-size: calc(var(--u) * 8.5); line-height: 1.65; font-weight: 400; color: #838587; white-space: nowrap; }
-.nf-profile~.nf-booking .nf-bm-calendar { z-index: 3; top: calc(var(--u) * 283); inset-inline-start: calc(var(--u) * 80); width: calc(var(--u) * 230.8); padding: calc(var(--u) * 15.72); background: rgba(255,255,255,.698); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-.nf-profile~.nf-booking .nf-bm-month { display: flex; justify-content: space-between; align-items: center; height: calc(var(--u) * 20); margin-bottom: calc(var(--u) * 2); }
-.nf-profile~.nf-booking .nf-bm-month strong { align-self: flex-start; font-size: calc(var(--u) * 8.72); line-height: 0; font-weight: 600; color: #1c1d1f; }
-.nf-profile~.nf-booking .nf-bm-month span { display: flex; gap: calc(var(--u) * 3); color: #333; }
-.nf-profile~.nf-booking .nf-bm-month svg { box-sizing: border-box; width: calc(var(--u) * 10); height: calc(var(--u) * 10); padding: calc(var(--u) * 2); border-radius: 4px; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
-.nf-profile~.nf-booking .nf-bm-days { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: calc(var(--u) * 2); text-align: center; }
-.nf-profile~.nf-booking .nf-bm-days b { margin-bottom: calc(var(--u) * 4); font-size: calc(var(--u) * 8); line-height: 1.65; font-weight: 600; color: #1c1d1f; }
-.nf-profile~.nf-booking .nf-bm-days span { position: relative; display: flex; align-items: center; justify-content: center; height: calc(var(--u) * 18); font-size: calc(var(--u) * 7.48); line-height: 1.65; font-weight: 500; color: #666; }
-.nf-profile~.nf-booking .nf-bm-days .nf-bm-other { color: #9e9e9e; }
-.nf-profile~.nf-booking .nf-bm-days .nf-bm-selected { font-weight: 600; color: #17b9c9; }
-.nf-profile~.nf-booking .nf-bm-days .nf-bm-selected::before { content: ""; position: absolute; top: 50%; left: 50%; box-sizing: border-box; width: calc(var(--u) * 17); height: calc(var(--u) * 17); border: 1px solid #2fd5e5; border-radius: 50%; transform: translate(-50%, -50%); }
+.nf-profile~.nf-booking .nf-bm-times { z-index: 4; top: calc(var(--u) * 120); inset-inline-start: calc(var(--u) * 217); width: calc(var(--u) * 235.88); height: calc(var(--u) * 127.61); background: rgba(255,255,255,.85); }
+.nf-profile~.nf-booking .nf-bm-calendar { z-index: 3; top: calc(var(--u) * 283); inset-inline-start: calc(var(--u) * 80); width: calc(var(--u) * 230.75); height: calc(var(--u) * 170.63); background: rgba(255,255,255,.698); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
 
 @media (max-width:767px) {
   .nf-profile~.nf-booking .nf-booking-mock { aspect-ratio: 358 / 371.9; }
+  .nf-profile~.nf-booking .nf-bm-wide { display: none; }
+  .nf-profile~.nf-booking .nf-bm-small { display: inline; }
   .nf-profile~.nf-booking .nf-bm-stage { --u: calc(100cqw / 358); }
   .nf-profile~.nf-booking .nf-bm-phone { top: calc(var(--u) * -41); inset-inline-start: calc(var(--u) * 81); width: calc(var(--u) * 196); height: calc(var(--u) * 419.1); }
-  .nf-profile~.nf-booking .nf-bm-times { top: calc(var(--u) * 70); inset-inline-start: calc(var(--u) * 171.7); width: calc(var(--u) * 176.3); height: calc(var(--u) * 79.1); padding: calc(var(--u) * 8); }
-  .nf-profile~.nf-booking .nf-bm-times>div { margin-bottom: calc(var(--u) * 6); min-height: calc(var(--u) * 18.6); }
-  .nf-profile~.nf-booking .nf-bm-times>div>span { font-size: calc(var(--u) * 7); }
-  .nf-profile~.nf-booking .nf-bm-times ul { margin: 0 calc(var(--u) * -3); }
-  .nf-profile~.nf-booking .nf-bm-times li { margin: 0 calc(var(--u) * 3) calc(var(--u) * 5); font-size: calc(var(--u) * 5); }
-  .nf-profile~.nf-booking .nf-bm-calendar { top: calc(var(--u) * 180); inset-inline-start: calc(var(--u) * 10); width: calc(var(--u) * 174.5); }
+  .nf-profile~.nf-booking .nf-bm-times { top: calc(var(--u) * 70); inset-inline-start: calc(var(--u) * 171.7); width: calc(var(--u) * 176.3); height: calc(var(--u) * 79.06); }
+  .nf-profile~.nf-booking .nf-bm-calendar { top: calc(var(--u) * 180); inset-inline-start: calc(var(--u) * 10); width: calc(var(--u) * 174.53); }
 }
 
 .nf-profile .nf-profile-meta svg { color: #25a6aa; }
 
 @media (min-width:768px) and (max-width:1024px) {
-  .nf-profile .nf-profile-card { min-height: 0; }
-  .nf-profile .nf-profile-card h1 { font-size: 26px; }
+  .nf-profile .nf-profile-card { top: 64px; }
+  .nf-profile .nf-profile-card-copy { margin-top: 10px; }
+  .nf-profile .nf-profile-card h1 { font-size: clamp(24px, 3.125vw, 32px); }
 }
 
 /* Original icons (inline SVG files) and the illustration's one-time slide-up entrance. */
@@ -612,8 +619,7 @@
 [dir=rtl] .nf-profile .nf-whatsapp { flex-direction: row-reverse; }
 [dir=rtl] .nf-profile~.nf-booking .nf-booking-copy { position: relative; left: -40px; }
 [dir=rtl] .nf-profile~.nf-booking .nf-booking-copy li .nf-picon { top: -13px; margin-inline-end: 10.3px; }
-[dir=rtl] .nf-profile~.nf-booking .nf-bm-calendar { font-family: inherit; }
-[dir=rtl] .nf-profile~.nf-booking .nf-bm-days { row-gap: calc(var(--u) * 4); }
+[dir=rtl] .nf-profile~.nf-booking .nf-bm-calendar { height: calc(var(--u) * 180.63); font-family: inherit; }
 @media (max-width:767px) {
   [dir=rtl] .nf-profile .nf-profile-badge { top: 25px; inset-block-start: 25px; }
   [dir=rtl] .nf-profile .nf-profile-role { font-size: 12px; line-height: 23px; }
@@ -622,8 +628,7 @@
   [dir=rtl] .nf-profile~.nf-booking .nf-booking-copy { left: 0; }
   /* The Arabic mobile illustration is laid out separately on the original (larger panels, not a plain mirror). */
   [dir=rtl] .nf-profile~.nf-booking .nf-bm-phone { top: calc(var(--u) * -40); inset-inline-start: calc(var(--u) * 87.4); width: calc(var(--u) * 201.6); height: calc(var(--u) * 430.9); }
-  [dir=rtl] .nf-profile~.nf-booking .nf-bm-times { top: calc(var(--u) * 80); inset-inline-start: calc(var(--u) * 145.2); width: calc(var(--u) * 202.8); height: calc(var(--u) * 91.1); padding: calc(var(--u) * 12); }
-  [dir=rtl] .nf-profile~.nf-booking .nf-bm-times>div { margin-bottom: calc(var(--u) * 10); }
+  [dir=rtl] .nf-profile~.nf-booking .nf-bm-times { top: calc(var(--u) * 80); inset-inline-start: calc(var(--u) * 145.2); width: calc(var(--u) * 202.8); height: calc(var(--u) * 91.06); }
   [dir=rtl] .nf-profile~.nf-booking .nf-bm-calendar { top: calc(var(--u) * 200); inset-inline-start: calc(var(--u) * 9.5); width: calc(var(--u) * 253.5); }
 }
 

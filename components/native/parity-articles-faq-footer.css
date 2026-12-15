@@ -295,6 +295,45 @@
   padding-inline: 64px;
 }
 .nf-footer-main { display: flex; align-items: stretch; gap: 20px; }
+.nf-footer-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 20px;
+  padding: 24px;
+  border-radius: 32px;
+  background: #fff;
+  color: #222;
+  overflow-wrap: anywhere;
+}
+.nf-footer-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url('/media/uploads/2026/08/Vector-Stroke-2.png') 90% 81px/106px auto no-repeat;
+  opacity: .5;
+  pointer-events: none;
+}
+[dir=rtl] .nf-footer-card::before { background-position: 10% 81px; }
+.nf-footer .nf-footer-card h2 { margin: 0; font-size: 22px; line-height: 26px; font-weight: 400; }
+.nf-footer-card h3 { margin: 0; font-size: 16px; line-height: 1.3; font-weight: 400; }
+.nf-footer-card p { margin: 0; font-size: 14px; line-height: 1.65; font-weight: 300; }
+.nf-footer-card p a:is(:hover, :focus-visible) { text-decoration: underline; }
+.nf-footer-card .nf-footer-action {
+  padding: 15px;
+  border-radius: 16px;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  line-height: 1;
+  text-align: center;
+}
+.nf-footer-card .nf-footer-action:hover { background: #383838; }
 .nf-footer-intro {
   box-sizing: border-box;
   flex: none;
@@ -342,7 +381,7 @@
 [dir=rtl] .nf-footer .nf-newsletter button { font-family: inherit; }
 .nf-footer .nf-newsletter input {
   box-sizing: border-box;
-  flex: none;
+  flex: 0 1 auto;
   width: 193px;
   min-width: 0;
   margin: 2px 0 0;
@@ -399,24 +438,26 @@
   line-height: 1.3;
 }
 .nf-footer-bottom>p { margin: 0; line-height: 1.65; }
-/* The retained phone number is longer than the one on the live site; pull the contact block back by the difference so the other three items keep their live positions. */
-@media (min-width: 1025px) { .nf-footer-bottom>p { margin-inline-start: -3.19em; } }
+/* The appointment number adds 3.19em. Share spare room around Terms to
+   align the first three items with the reference. The four labels and
+   three minimum gaps need ~71.5em before extra spacing is available. */
+@media (min-width: 768px) {
+  .nf-footer-bottom>a:nth-child(2) { margin-inline: clamp(0px, (100% - 71.5em) / 2, 3.19em); }
+}
 .nf-footer-bottom a { color: inherit; transition: .2s linear; }
 
-/* ---------- Tablet: keep the desktop structure readable ---------- */
+/* The FAQ uses the same typography and gutters on home and inner pages. */
 @media (min-width: 768px) and (max-width: 1024px) {
   .nf-articles-title h2 { font-size: 40px; line-height: 1.3; }
-  .nf-faq { gap: 32px; }
-  .nf-faq-intro h2,
-  [dir=rtl] .nf-faq-intro h2 { font-size: 42px; line-height: 1.15; }
-  .nf-faq-contact h3,
-  [dir=rtl] .nf-faq-contact h3 { font-size: 26px; line-height: 1.3; }
-  .nf-faq-questions summary>span.nf-faq-question,
-  [dir=rtl] .nf-faq-questions summary>span.nf-faq-question { font-size: 24px; }
-  .nf-footer>.nf-container { padding-inline: 32px; }
-  .nf-footer-intro { width: 100%; }
-  .nf-footer-intro>h2 { font-size: 46px; line-height: 1.2; }
-  .nf-footer-bottom { flex-wrap: wrap; }
+  .nf-faq.nf-container { padding-inline: 64px; }
+  /* Keep “Everything” in one piece and clear of the first question. */
+  :root:not([dir=rtl]) .nf-faq-intro h2 { font-size: min(60px, calc(6.4vw - 3px)); }
+  /* Allow the form to use the gutter where the two footer columns stay clear. */
+  .nf-footer .nf-newsletter { max-width: calc(100% + 8px); }
+  :root:not([dir=rtl]) .nf-footer .nf-newsletter { max-width: none; }
+}
+@media (min-width: 768px) and (max-width: 833px) {
+  :root:not([dir=rtl]) .nf-faq-intro h2 { padding-inline-end: 40px; }
 }
 
 /* ---------- Mobile ---------- */
@@ -461,6 +502,11 @@
   .nf-footer { padding: 16px 0; }
   .nf-footer>.nf-container { padding-inline: 16px; }
   .nf-footer-main { flex-direction: column; }
+  .nf-footer-card { width: 100%; gap: 15px; }
+  .nf-footer-card::before, [dir=rtl] .nf-footer-card::before { background-position: left top; border-radius: inherit; }
+  .nf-footer .nf-footer-card h2 { font-size: 16px; line-height: 19px; }
+  .nf-footer-card h3, .nf-footer-card .nf-footer-action { font-size: 14px; }
+  .nf-footer-card p { font-size: 12px; }
   .nf-footer-intro { width: 100%; }
   .nf-footer-intro>h2 { margin: 0; font-size: 27px; line-height: 30px; text-align: center; }
   [dir=rtl] .nf-footer-intro>h2 { line-height: 35px; }
@@ -473,7 +519,7 @@
   .nf-footer .nf-newsletter input,
   .nf-footer .nf-newsletter button { font-size: 16px; }
   .nf-footer .nf-newsletter button { padding: 10px; }
-  .nf-footer .nf-social { justify-content: center; gap: 15px; }
+  .nf-footer .nf-social { justify-content: center; gap: 30px; }
   .nf-footer .nf-social a { width: 44px; height: 44px; }
   .nf-footer-bottom {
     flex-direction: column;
@@ -488,4 +534,8 @@
   .nf-footer-bottom>a:nth-child(2) { order: 2; }
   .nf-footer-bottom>a:first-child { order: 3; }
   .nf-footer-bottom>span { order: 4; }
+}
+@media (max-width: 389px) {
+  /* Keep the phone label accessible when both contact links share one line. */
+  .nf-contact-phone-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }

@@ -1,5 +1,5 @@
 /* Parity overrides: tablet (768-1024px). Values measured from the live WordPress site at 1024x768 and 768x1024.
-   Loaded last. Every rule sits inside a 768-1024 media query, so mobile (<=767) and desktop (>=1025) are untouched.
+   Loaded last. Hero spacing also covers narrow laptop screens to keep the counters and button readable.
    The original has almost no tablet rules of its own: between 768 and 1024 it renders its fixed-size desktop design. */
 
 /* ---------------------------------------------------------------- Header
@@ -47,39 +47,51 @@
   .nf-home .nf-home-flow { margin-top: 0; }
 }
 
-/* ---------------------------------------------------------------- Hero: the desktop composition, unscaled */
-@media (min-width: 768px) and (max-width: 1024px) {
-  .nf-home .nf-hero-title .nf-hero-headline { font-size: 76px; }
-  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: 78px; }
-  .nf-home .nf-hero-summary { align-items: center; }
+/* Keep the two columns and the large heading. Let labels wrap within their own row. */
+@media (min-width: 768px) and (max-width: 1150px) {
+  .nf-home .nf-hero-content { gap: 20px; }
+  .nf-home .nf-hero-title .nf-hero-headline,
+  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: min(76px, 7.35vw); }
+  .nf-home .nf-hero-summary,
   [dir=rtl] .nf-home .nf-hero-summary { align-items: flex-start; }
-  .nf-home .nf-hero-summary .nf-home-counters {
+  .nf-home .nf-hero-summary .nf-home-counters,
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters {
     flex-wrap: nowrap;
-    justify-content: flex-end;
-    row-gap: 20px;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: clamp(6px, 1.15vw, 14px);
   }
-  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters { justify-content: flex-start; }
-  .nf-home .nf-hero-summary .nf-home-counters > div { height: 50px; }
-  .nf-home .nf-hero-summary > p {
-    align-self: flex-end;
-    min-width: auto;
-  }
-  [dir=rtl] .nf-home .nf-hero-summary > p {
-    align-self: stretch;
+  .nf-home .nf-hero-summary .nf-home-counters > div {
+    flex: 0 1 auto;
+    height: auto;
     min-width: 0;
+    gap: 6px;
   }
-  .nf-home .nf-hero-summary > p br { display: inline; }
+  .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) {
+    padding-inline-end: clamp(6px, 1.15vw, 14px);
+  }
+  .nf-home .nf-hero-summary .nf-home-counters dt { line-height: 1.4; font-size: clamp(11px, 1.3vw, 14px); }
+  .nf-home .nf-hero-summary .nf-home-counters dd { line-height: 1.2; font-size: clamp(16px, 2.1vw, 24px); }
+  .nf-home .nf-hero-summary > p { align-self: stretch; font-size: clamp(15px, 1.76vw, 18px); }
+  .nf-home .nf-hero-summary > p br { display: none; }
   .nf-home .nf-hero-summary .nf-hero-download {
-    align-self: flex-end;
-    margin-inline-end: 210px;
-  }
-  [dir=rtl] .nf-home .nf-hero-summary .nf-hero-download {
     align-self: flex-start;
-    margin: 0 0 10px;
+    margin-inline-end: 0;
   }
+  .nf-home .nf-hero-avatars { flex: none; margin-inline-end: 10px; }
+  .nf-home .nf-hero-avatars img { width: min(4.65vw, 47.43px); height: auto; }
+  .nf-home .nf-hero-avatars picture + picture { margin-inline-start: max(-2vw, -20px); }
+  .nf-home .nf-hero-avatars-more { margin-inline-start: max(-3.8vw, -35px); }
+  [dir=rtl] .nf-home .nf-hero-reviews-copy { padding-inline: 0; }
+}
+@media (min-width: 768px) and (max-width: 950px) {
+  .nf-home .nf-hero-content.nf-container { padding-inline: 32px; }
+  [dir=rtl] .nf-home .nf-hero-summary { flex-basis: 43%; }
+  .nf-home .nf-hero-reviews-copy > p { font-size: 12px; }
+  .nf-home .nf-hero-rating p { font-size: 11px; }
 }
 
-/* ---------------------------------------------------------------- Body sections: desktop type sizes */
+/* ---------------------------------------------------------------- Body sections: desktop type sizes (home page only) */
 @media (min-width: 768px) and (max-width: 1024px) {
   .nf-home-care .nf-care-copy>h2 { font-size: 60px; line-height: 1.3; }
   .nf-home-care .nf-care-tagline { font-size: 34px; }
@@ -87,46 +99,14 @@
   [dir=rtl] .nf-home-therapists .nf-section-intro>h2 { font-size: 48px; }
 }
 @media (min-width: 768px) and (max-width: 1024px) {
-  .nf-articles-title h2 { font-size: 48px; line-height: 66px; }
-  [dir=rtl] .nf-articles-title h2 { font-size: 40px; }
-  .nf-faq { gap: 50px; }
-  .nf-faq-intro h2 { font-size: 60px; line-height: 65px; }
-  [dir=rtl] .nf-faq-intro h2 { font-size: 48px; line-height: 65px; }
-  .nf-faq-contact h3 { font-size: 34px; line-height: 40px; }
-  [dir=rtl] .nf-faq-contact h3 { font-size: 30px; line-height: 40px; }
-  .nf-faq-questions summary>span.nf-faq-question { font-size: 34px; }
-  [dir=rtl] .nf-faq-questions summary>span.nf-faq-question { font-size: 30px; }
-  .nf-footer>.nf-container { padding-inline: 64px; }
-  .nf-footer-intro { width: calc(60% - 12px); }
-  .nf-footer-intro>h2 { font-size: 60px; line-height: 72px; }
-  .nf-footer-bottom { flex-wrap: nowrap; }
-}
-
-/* Hero counters squeeze into the 40% column instead of spilling out of it; a label that no longer fits wraps. */
-@media (min-width: 768px) and (max-width: 1024px) {
-  .nf-home .nf-hero-summary .nf-home-counters > div {
-    flex: 0 1 auto;
-    min-width: 0;
-  }
+  .nf-home .nf-articles-title h2 { font-size: 48px; line-height: 66px; }
+  [dir=rtl] .nf-home .nf-articles-title h2 { font-size: 40px; }
 }
 
 /* How it works: the 11% number column gives way to the copy, the figure overhangs towards the copy. */
 @media (min-width: 768px) and (max-width: 1024px) {
   .nf-home-works .nf-works-step-number {
     justify-content: flex-start;
-    min-width: 0;
-  }
-}
-
-/* Hero review avatars give way in the narrow title column (47.43px -> 46px at 768). */
-@media (min-width: 768px) and (max-width: 1024px) {
-  .nf-home .nf-hero-avatars picture {
-    flex: 0 1 47.43px;
-    min-width: 0;
-  }
-  .nf-home .nf-hero-avatars img { width: 100%; }
-  .nf-home .nf-hero-avatars-more {
-    flex: 0 1 auto;
     min-width: 0;
   }
 }
@@ -154,14 +134,9 @@
   .nf-home .nf-arrow-link-text { white-space: nowrap; }
 }
 
-/* Footer: the newsletter field keeps its 411px and overhangs the 60% column. */
-@media (min-width: 768px) and (max-width: 1024px) {
-  .nf-home .nf-footer .nf-newsletter { max-width: none; }
-}
-
 /* Download card: avatars and rating share the 188px row; review stars scale with a narrow card. */
 @media (min-width: 768px) and (max-width: 1024px) {
-  .nf-download-proof-desktop .nf-download-avatars {
+  .nf-home-reviews .nf-download-proof-desktop .nf-download-avatars {
     flex: 0 1 165px;
     width: auto;
     min-width: 0;
@@ -171,7 +146,7 @@
     width: auto;
     min-width: 0;
   }
-  .nf-download-proof-desktop .nf-download-rating {
+  .nf-home-reviews .nf-download-proof-desktop .nf-download-rating {
     flex: 0 1 113.5px;
     width: auto;
     min-width: 0;
@@ -214,4 +189,73 @@
     min-width: 0;
   }
   .nf-home-works .nf-works-mood-faces img { width: 100%; }
+}
+
+/* ---------------------------------------------------------------- Arabic header
+   The original Arabic header stays visible on tablet: the logo on the right and the 800px pill pinned 64px from the
+   left edge. Its menu collapses to a toggle, the language menu to a second toggle in the bordered box, and
+   "Get App" keeps its place. Here the first toggle opens the site menu and the boxed one is the English link. */
+@media (min-width: 768px) and (max-width: 1024px) {
+  [dir=rtl] .nf-home .nf-header,
+  [dir=rtl] .nf-home .nf-header .nf-header-inner { height: 138px; }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner {
+    align-items: flex-start;
+    padding: 32px 64px;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo {
+    position: relative;
+    top: auto;
+    inset-inline-start: auto;
+    display: flex;
+    align-items: flex-start;
+    width: 50px;
+    height: 57.4px;
+    margin: 8px 0 0;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-navigation {
+    position: absolute;
+    top: 32px;
+    left: 64px;
+    display: flex;
+    justify-content: space-between;
+    width: min(800px, calc(100% - 200px));
+  }
+  [dir=rtl] .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) { display: none; }
+  /* room of the collapsed menu widget; the menu button below sits in its centre */
+  [dir=rtl] .nf-home .nf-header .nf-navigation::before {
+    content: '';
+    flex: none;
+    width: 130.4px;
+    height: 43px;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-navigation .nf-language {
+    margin: 0 10px 0 24px;
+    font-size: 16px;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-navigation .nf-get-app { margin: 0; }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle {
+    width: 33px;
+    height: 33px;
+    border-radius: 3px;
+    background: rgba(0, 0, 0, .05) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Cpath fill='%2333373d' d='M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z'/%3E%3C/svg%3E") center / 22px 22px no-repeat;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle {
+    top: 45px;
+    right: auto;
+    /* Keep the toggle inside the bar even when the viewport is narrower than 1000px. */
+    left: min(769px, calc(100% - 231px));
+    z-index: 21;
+    padding: 0;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle span { display: none; }
+  [dir=rtl] .nf-home .nf-home-flow { margin-top: 138px; }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  [dir=rtl] .nf-home-care .nf-care-copy>h2 { font-size: 48px; }
+}
+
+/* How it works, step 4: the streak badge gives way to the question beside it. */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .nf-home-works .nf-works-mood-streak { min-width: 0; }
 }

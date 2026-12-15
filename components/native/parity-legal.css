@@ -56,6 +56,8 @@ body:has(.nf-legal) .nf-site { background: #fff; }
 @media (max-width: 767px) {
   .nf-legal { padding: 16px; }
   .nf-legal h1 { font-size: 24px; }
+}
+@media (max-width: 921px) {
   .nf-legal .nf-rich-text { font-size: 14.592px; }
   .nf-legal .nf-rich-text h2,
   .nf-legal .nf-rich-text h3,
@@ -105,7 +107,7 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
 }
 
 /* ---------------------------------------------------------------- Inner-page header: desktop */
-@media (min-width: 768px) {
+@media (min-width: 1025px) {
   body:not(:has(.nf-home)) .nf-header,
   body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: 138px; }
   body:not(:has(.nf-home)) .nf-header .nf-header-inner {
@@ -236,7 +238,7 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
   }
 }
 /* Arabic desktop logo: the wordmark sits hidden beside the mark; on hover it appears and the two swap sides (Header.jsx glides them). */
-@media (min-width: 920px) {
+@media (min-width: 1025px) {
   [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
     align-items: center;
     width: auto;
@@ -263,8 +265,8 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
     animation: none;
   }
 }
-/* Between the mobile breakpoint and the full pill width the pill shrinks instead of overflowing. */
-@media (min-width: 768px) and (max-width: 1100px) {
+/* Narrow desktops */
+@media (min-width: 1025px) and (max-width: 1100px) {
   body:not(:has(.nf-home)) .nf-header .nf-header-inner { padding-inline: 32px; }
   body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation,
   [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-navigation { width: auto; }
@@ -276,9 +278,6 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
   body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-language { margin-inline: 8px; }
   body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app,
   [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-navigation .nf-get-app { margin-inline-start: 8px; }
-}
-
-@media (min-width: 920px) and (max-width: 1100px) {
   /* Not enough room for the hidden wordmark slot beside the Arabic pill. */
   [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo { width: 50px; }
   [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo svg { margin-left: 0; }
@@ -306,27 +305,32 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
   }
   body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
 }
-@media (min-width: 768px) and (max-width: 919px) {
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header,
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: 84px; }
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner { padding: 16px 32px; }
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-header-inner .nf-logo {
-    position: absolute;
-    top: 11px;
-    left: auto;
-    inset-inline-start: calc(50% - 25px);
-    width: 50px;
-    height: 50px;
+/* On tablets the reference content starts at the top. Keep navigation in the
+   two side gutters so the back, share and search controls stay reachable. */
+@media (min-width: 768px) and (max-width: 1024px) {
+  body:not(:has(.nf-home)) .nf-header { height: 0; }
+  body:not(:has(.nf-home)) .nf-header::before,
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner::before,
+  body:not(:has(.nf-home)) .nf-header .nf-navigation,
+  body:not(:has(.nf-home)) .nf-header .nf-logo-word { display: none; }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { height: 64px; padding: 10px; }
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner :is(.nf-logo, .nf-menu-toggle) {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     margin: 0;
+    padding: 0;
+    border-radius: 50%;
     transform: none;
-  }
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-logo-word { display: none; }
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header .nf-menu-toggle {
-    top: 9px;
-    gap: 5px;
+    background: #ffffffed;
     color: #222;
   }
-  [dir=rtl] body:not(:has(.nf-home)) .nf-header[data-on-hero=true] .nf-menu-toggle { color: #f7f7f7; }
+  body:not(:has(.nf-home)) .nf-header .nf-logo svg { width: 34px; height: 34px; margin: 0; }
+  body:not(:has(.nf-home)) .nf-header .nf-menu-toggle span { width: 26px; }
+  .nf-site .nf-legal, .nf-site .nf-listing, .nf-site .nf-article-page:not(.nf-news-article) .nf-article { padding-inline: 64px; }
 }
 
 /* ---------------------------------------------------------------- Inner-page header: open mobile menu */

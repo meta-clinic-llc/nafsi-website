@@ -1,0 +1,752 @@
+{
+  "asOf": "2026-12-15",
+  "data": [
+    {
+      "id": "6ade6dcace2302c21fb79967",
+      "name": "Ayesha Abdulla",
+      "name_ar": "عائشة عبدالله",
+      "title": "Clinical Psychologist",
+      "title_ar": "معالجة نفسيه اكلينيكيه ",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "ADHD",
+        "Anxiety",
+        "Burnout",
+        "Depression",
+        "Female Mental Health",
+        "Self-Perception"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 1,
+      "reviewCount": 1,
+      "averageRating": 5
+    },
+    {
+      "id": "6a686d90df2787af76ec31a9",
+      "name": "Ayesha Ali Aljaberi",
+      "name_ar": "عائشه علي الجابري ",
+      "title": "Clinical Psychologist",
+      "title_ar": "اخصائية نفسية",
+      "languages": [
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Grief",
+        "PTSD",
+        "Addiction"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 2,
+      "reviewCount": 7,
+      "averageRating": 5
+    },
+    {
+      "id": "665aeddc023d0b1a2f5bbcfd",
+      "name": "Dana Ihsan",
+      "name_ar": "دانا إحسان",
+      "title": "Senior Consultant Psychiatrist",
+      "title_ar": "استشاري أول",
+      "languages": [
+        "AR",
+        "EN"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychiatrist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Addiction",
+        "Dyslexia",
+        "PTSD",
+        "Bipolar Disorder",
+        "ADHD",
+        "Autism",
+        "Phobias",
+        "Eating Disorders",
+        "Personality Disorders",
+        "Burnout"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 16,
+      "reviewCount": 24,
+      "averageRating": 5
+    },
+    {
+      "id": "6acdd5c680bd05527160fe3e",
+      "name": "Dr Layth Sahib",
+      "name_ar": "د. ليث صاحب",
+      "title": "Consultant Psychiatrist",
+      "title_ar": "طبيب نفسي استشاري",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychiatrist",
+      "focusAreas": [
+        "Depression",
+        "Anxiety",
+        "PTSD",
+        "Personality Disorders",
+        "Schizophrenia",
+        "Bipolar Disorder",
+        "ADHD",
+        "Psychosis",
+        "Addiction"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 25,
+      "reviewCount": 9,
+      "averageRating": 5
+    },
+    {
+      "id": "6a35110ddf2787af76ec31a1",
+      "name": "Fatima Abu Haliqa",
+      "name_ar": "فاطمة أبو حليقة",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية علم نفس إكلينيكي",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Grief",
+        "Self-Perception",
+        "Stress",
+        "Panic Attacks",
+        "Personality Disorders",
+        "Relationships",
+        "Sexual Identity",
+        "Sleep Disorders",
+        "Female Mental Health",
+        "Family Therapy",
+        "Eating Disorders",
+        "Cognitive Assessment",
+        "Burnout",
+        "ADHD",
+        "Addiction"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 2,
+      "reviewCount": 3,
+      "averageRating": 5
+    },
+    {
+      "id": "6640d952fb71e306c5c8489a",
+      "name": "Greta Lomurno",
+      "name_ar": "غريتا لومورنو",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائي نفسي إكلينيكي",
+      "languages": [
+        "IT",
+        "EN"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Trauma",
+        "Stress",
+        "Relationships",
+        "Family Therapy",
+        "Eating Disorders",
+        "Anxiety",
+        "Depression",
+        "Mood Disorders"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 15,
+      "reviewCount": 22,
+      "averageRating": 5
+    },
+    {
+      "id": "66fc02eeb5ed104fd0b915ea",
+      "name": "Haifa Bitar",
+      "name_ar": "هيفاء بيطار",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية علم النفس",
+      "languages": [
+        "AR",
+        "EN",
+        "FR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Phobias",
+        "Trauma",
+        "OCD",
+        "Family Therapy",
+        "Personality Disorders",
+        "Stress",
+        "Mood Disorders",
+        "Relationships"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 13,
+      "reviewCount": 31,
+      "averageRating": 4.9
+    },
+    {
+      "id": "6a9ee2c40e6d54331df3fb74",
+      "name": "Hanadi Alsallakh",
+      "name_ar": "هنادي الصلاخ",
+      "title": "Clinical Psychologist ",
+      "title_ar": "اخصائية علم نفس اكلينكي",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Burnout",
+        "Sexual Identity",
+        "Relationships",
+        "Stress"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 10,
+      "reviewCount": 6,
+      "averageRating": 4.8
+    },
+    {
+      "id": "665aeddc023d0b1a2f5bbd09",
+      "name": "Hanan Hussein Ahmed",
+      "name_ar": "حنان حسين أحمد",
+      "title": "Professor of Psychiatry",
+      "title_ar": "أستاذ الطب النفسي",
+      "languages": [
+        "AR",
+        "EN"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychiatrist",
+      "focusAreas": [
+        "Depression",
+        "Anxiety",
+        "Panic Attacks",
+        "OCD",
+        "Psychosis",
+        "Bipolar Disorder"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 21,
+      "reviewCount": 7,
+      "averageRating": 5
+    },
+    {
+      "id": "665aeddc023d0b1a2f5bbd02",
+      "name": "Kais Mahod",
+      "name_ar": "قيس ماهود",
+      "title": "Consultant Psychiatrist",
+      "title_ar": "استشاري",
+      "languages": [
+        "AR",
+        "EN"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychiatrist",
+      "focusAreas": [
+        "ADHD",
+        "Autism",
+        "Anxiety",
+        "Bipolar Disorder",
+        "Depression",
+        "OCD",
+        "Panic Attacks",
+        "Eating Disorders",
+        "Phobias",
+        "PTSD"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 17,
+      "reviewCount": 8,
+      "averageRating": 4.8
+    },
+    {
+      "id": "66fbe3e10f0b778fd045b13f",
+      "name": "Khaled Hassan",
+      "name_ar": "خالد حسن",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائي نفسي سريري",
+      "languages": [
+        "AR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Phobias",
+        "Anxiety",
+        "Depression",
+        "Bipolar Disorder",
+        "Family Therapy",
+        "ADHD",
+        "Trauma"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 21,
+      "reviewCount": 27,
+      "averageRating": 4.8
+    },
+    {
+      "id": "6a95645834183820c124d52a",
+      "name": "Lilian Banin",
+      "name_ar": "ليليان بنين",
+      "title": "Clinical Psychologist",
+      "title_ar": "اخصائية علم نفس اكلينكي",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Grief",
+        "Parenting",
+        "Trauma",
+        "Stress",
+        "Autism",
+        "ADHD"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 3,
+      "reviewCount": 5,
+      "averageRating": 5
+    },
+    {
+      "id": "6a68785cdf2787af76ec31b0",
+      "name": "Mahra Alkaabi",
+      "name_ar": "مهره ابراهيم الكعبي",
+      "title": "Clinical Psychologist",
+      "title_ar": "اخصائية علم نفس اكلينكي",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Grief",
+        "Stress",
+        "Addiction",
+        "Trauma"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 2,
+      "reviewCount": 1,
+      "averageRating": 5
+    },
+    {
+      "id": "68f22ca4aa2d1a24decb6e86",
+      "name": "Maya Zaghloul",
+      "name_ar": "مايا زغلول",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية نفسية",
+      "languages": [
+        "EN",
+        "AR",
+        "FR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Trauma",
+        "PTSD",
+        "Mood Disorders",
+        "Grief",
+        "Self-Perception",
+        "Stress",
+        "Relationships"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 8,
+      "reviewCount": 6,
+      "averageRating": 5
+    },
+    {
+      "id": "667eceb268ff905a4c7771ef",
+      "name": "Mazen Hamoudi",
+      "name_ar": "مازن حمودي",
+      "title": "Consultant Psychiatrist & Head of Psychiatry",
+      "title_ar": "استشاري الطب النفسي ورئيس قسم الطب النفسي",
+      "languages": [
+        "AR",
+        "EN"
+      ],
+      "type": [],
+      "specialistType": "psychiatrist",
+      "focusAreas": [
+        "Anxiety",
+        "Bipolar Disorder",
+        "Depression",
+        "Medication Management",
+        "OCD",
+        "Panic Attacks",
+        "Phobias",
+        "PTSD",
+        "Schizophrenia"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 21,
+      "reviewCount": 30,
+      "averageRating": 5
+    },
+    {
+      "id": "6afc88f071659ed2df5832e5",
+      "name": "Mohamad Alsaadi",
+      "name_ar": "محمد السعدي ",
+      "title": "Clinical Psychologist",
+      "title_ar": " أخصائي علم نفس سريري.",
+      "languages": [
+        "EN",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "Mood Disorders",
+        "Stress",
+        "ADHD"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 2,
+      "reviewCount": 1,
+      "averageRating": 5
+    },
+    {
+      "id": "6810897f24919d44a38cb112",
+      "name": "Mohammed Zoraykat",
+      "name_ar": "محمد زريقات",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائي نفسي إكلينيكي",
+      "languages": [
+        "AR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Mood Disorders",
+        "Anxiety",
+        "Trauma",
+        "Self-Perception",
+        "Addiction",
+        "Bipolar Disorder",
+        "PTSD",
+        "Family Therapy",
+        "Grief",
+        "Panic Attacks",
+        "Relationships"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 18,
+      "reviewCount": 8,
+      "averageRating": 4.5
+    },
+    {
+      "id": "69d666167e03b6ca49964035",
+      "name": "Muhammad Ali Ilyas",
+      "name_ar": "محمد علي إلياس",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائي نفسي إكلينيكي",
+      "languages": [
+        "EN",
+        "UR",
+        "HI"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Cognitive Assessment",
+        "Depression",
+        "Eating Disorders",
+        "Family Therapy",
+        "Grief",
+        "Mood Disorders",
+        "Panic Attacks",
+        "PTSD",
+        "Stress",
+        "Trauma",
+        "Sleep Disorders",
+        "Self-Perception",
+        "OCD"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 7,
+      "reviewCount": 20,
+      "averageRating": 5
+    },
+    {
+      "id": "6640d952fb71e306c5c848c4",
+      "name": "Nathalie Syriani",
+      "name_ar": "ناتالي سيرياني",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية نفسية إكلينيكية",
+      "languages": [
+        "AR",
+        "EN",
+        "FR",
+        "IT"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Mood Disorders",
+        "Depression",
+        "OCD",
+        "Personality Disorders",
+        "Eating Disorders",
+        "Grief",
+        "Anxiety",
+        "Trauma",
+        "Stress"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 26,
+      "reviewCount": 61,
+      "averageRating": 4.4
+    },
+    {
+      "id": "6640d952fb71e306c5c848ab",
+      "name": "Rita Zakhour",
+      "name_ar": "ريتا زاخور",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائي نفسي إكلينيكي",
+      "languages": [
+        "AR",
+        "EN",
+        "FR"
+      ],
+      "type": [
+        "individual",
+        "couple"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Trauma",
+        "Addiction",
+        "Diagnosis",
+        "Relationships",
+        "Anxiety",
+        "Stress",
+        "Depression"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 6,
+      "reviewCount": 46,
+      "averageRating": 4.5
+    },
+    {
+      "id": "679b4475098ae627348bbeb8",
+      "name": "Rosine Jiguerian Moughalian",
+      "name_ar": "روزين جيجوريان موغاليان",
+      "title": "Clinical Psycologist",
+      "title_ar": "اخصائية نفسية اكلينيكية",
+      "languages": [
+        "EN",
+        "AR",
+        "FR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "ADHD",
+        "Cognitive Assessment",
+        "Autism",
+        "Family Therapy",
+        "Parenting",
+        "Relationships",
+        "PTSD",
+        "Depression",
+        "Trauma",
+        "Anxiety",
+        "Stress"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 15,
+      "reviewCount": 28,
+      "averageRating": 5
+    },
+    {
+      "id": "66bb07c2142bb97822d1e7ab",
+      "name": "Safa Abdul Javad",
+      "name_ar": "صفاء عبد الجواد",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية نفسية إكلينيكية",
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Depression",
+        "Anxiety",
+        "Personality Disorders",
+        "Paraphilia",
+        "Autism",
+        "ADHD",
+        "OCD",
+        "Trauma"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 8,
+      "reviewCount": 0,
+      "averageRating": 0
+    },
+    {
+      "id": "6aec5319ce2302c21fb799bc",
+      "name": "Sarika Bapuji",
+      "name_ar": "ساريكا بابوجي",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية علم نفس",
+      "languages": [
+        "EN"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Depression",
+        "ADHD",
+        "Stress",
+        "Trauma"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 10,
+      "reviewCount": 0,
+      "averageRating": 0
+    },
+    {
+      "id": "66bb07c2142bb97822d1e7b4",
+      "name": "Wafa Farid",
+      "name_ar": "وفاء فريد",
+      "title": "Clinical Psychologist",
+      "title_ar": "أخصائية نفسية",
+      "languages": [
+        "EN",
+        "HI",
+        "UR",
+        "AR"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Grief",
+        "Depression",
+        "Diagnosis",
+        "Eating Disorders",
+        "Self-Perception",
+        "Parenting",
+        "Stress"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 3,
+      "reviewCount": 3,
+      "averageRating": 4.7
+    },
+    {
+      "id": "6a8456676b3a9037cb21f308",
+      "name": "Zahir Vally",
+      "name_ar": "زاهير فالي",
+      "title": "Clinical Psychologist",
+      "title_ar": "اخصائي علم نفس اكلينكي",
+      "languages": [
+        "EN"
+      ],
+      "type": [
+        "individual"
+      ],
+      "specialistType": "psychologist",
+      "focusAreas": [
+        "Anxiety",
+        "Bipolar Disorder",
+        "Depression",
+        "Schizophrenia",
+        "Panic Attacks",
+        "Mood Disorders",
+        "Trauma",
+        "Relationships"
+      ],
+      "specializations": [],
+      "yearsOfExperience": 18,
+      "reviewCount": 0,
+      "averageRating": 0
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 .nf-home {
   overflow-x: clip;
 }
+/* The text and card area stops growing at 1536px, with a 64px gutter on each side. */
+.nf-home-flow > .nf-container,
+.nf-home-flow > #faq .nf-container {
+  max-width: 1664px;
+}
 .nf-home .nf-header {
   position: absolute;
   inset: 0 0 auto;

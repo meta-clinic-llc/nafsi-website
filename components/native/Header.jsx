@@ -36,11 +36,11 @@ export default function Header({ locale, links, alternate, hero = false }) {
   }, [hero]);
 
   useEffect(() => {
-    const desktop = window.matchMedia(ar ? '(min-width: 920px)' : '(min-width: 768px)');
+    const desktop = window.matchMedia('(min-width: 1025px)');
     const closeOnDesktop = () => { if (desktop.matches) menu.current?.close(); };
     desktop.addEventListener('change', closeOnDesktop);
     return () => desktop.removeEventListener('change', closeOnDesktop);
-  }, [ar]);
+  }, []);
 
   // The Arabic logo swaps its mark and wordmark on hover; both glide from their previous boxes (FLIP).
   function hoverLogo(entering) {
@@ -72,8 +72,8 @@ export default function Header({ locale, links, alternate, hero = false }) {
         <a ref={logo} className="nf-logo" href={index} aria-label={homeLabel} data-word={word} onMouseEnter={() => hoverLogo(true)} onMouseLeave={() => hoverLogo(false)}>
           <Logo />
           <span className="nf-logo-word" aria-hidden="true">
-            <img className="nf-logo-word-light" src="/wp-content/uploads/2026/07/Vector-22-1.svg" width={130} height={34} alt="" />
-            <img className="nf-logo-word-dark" src="/wp-content/uploads/2026/07/Vector-23-1.svg" width={130} height={34} alt="" loading="lazy" />
+            <img className="nf-logo-word-light" src="/media/uploads/2026/07/Vector-22-1.svg" width={130} height={34} alt="" />
+            <img className="nf-logo-word-dark" src="/media/uploads/2026/07/Vector-23-1.svg" width={130} height={34} alt="" loading="lazy" />
           </span>
         </a>
         <button ref={toggle} className="nf-menu-toggle" type="button" aria-expanded={open} aria-controls="nf-mobile-navigation" aria-label={ar ? 'القائمة' : 'Open menu'} onClick={() => {
@@ -98,7 +98,7 @@ export default function Header({ locale, links, alternate, hero = false }) {
         <div className="nf-mobile-menu">
           <div className="nf-mobile-menu-head">
             {alternateLink}
-            <a className="nf-mobile-menu-home" href={index} aria-label={homeLabel}><img src={'/wp-content/uploads/2026/08/Vector-' + (onHero ? '25' : '24') + '.svg'} width={102} height={27} alt="" /></a>
+            <a className="nf-mobile-menu-home" href={index} aria-label={homeLabel}><img src={'/media/uploads/2026/08/Vector-' + (onHero ? '25' : '24') + '.svg'} width={102} height={27} alt="" /></a>
             <button type="button" className="nf-mobile-menu-close" aria-label={ar ? 'إغلاق القائمة' : 'Close menu'} autoFocus onClick={() => void closeMenu()}><Icon name="close" /></button>
           </div>
           <nav aria-label={menuLabel}>

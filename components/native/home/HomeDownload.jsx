@@ -1,7 +1,8 @@
 import Image from 'next/image';
+import { mediaSrc } from '../../../lib/native-media.mjs';
 import reviewCards from '../../../content/site/home-review-cards.json';
 
-const uploads = '/wp-content/uploads/2026/';
+const uploads = '/media/uploads/2026/';
 const avatars = ['07/Ellipse-2161-1.png', '07/Ellipse-2163-1.png', '07/Ellipse-2162-1.png', '07/Rectangle-3.png', '07/Rectangle-4.png'];
 const copy = {
   en: { title: 'Real People, Real Results', scan: 'Scan and join thousands of happy Nafsi Health users!', reviews: '+1k Reviews', reviewsMobile: '+1k Reviews', qr: 'Download Nafsi app QR code', stars: 'Five stars' },
@@ -15,7 +16,7 @@ function ReviewCard({ review, hidden }) {
     <article className="nf-review-card" aria-hidden={hidden || undefined}>
       <h3>{review.title.trim()}</h3>
       <p className="nf-review-meta">{text(review.date)}</p>
-      <div className="nf-review-stars"><Image src={review.stars.src} alt="" width={152} height={24} unoptimized /></div>
+      <div className="nf-review-stars"><Image src={mediaSrc(review.stars.src)} alt="" width={152} height={24} unoptimized /></div>
       <p className="nf-review-body">{text(review.body)}</p>
       <p className="nf-review-meta nf-review-author">{text(review.author)}</p>
     </article>
@@ -58,7 +59,7 @@ export default function HomeDownload({ ar }) {
       <div className="nf-download-layout">
         <div className="nf-download-qr">
           <div className="nf-download-card">
-            <Image src="/wp-content/uploads/2026/08/QR-Code-3-1024x1024.png" width={1024} height={1024} sizes="(max-width:767px) 302px, 457px" alt={t.qr} />
+            <Image src="/media/uploads/2026/08/QR-Code-3-1024x1024.png" width={1024} height={1024} sizes="(max-width:767px) 302px, 457px" alt={t.qr} />
             <p className="nf-download-scan">{t.scan}</p>
             <Proof label={t.reviews} variant="desktop" />
             <Proof label={t.reviewsMobile} variant="mobile" />

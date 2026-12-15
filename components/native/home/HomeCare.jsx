@@ -1,12 +1,9 @@
 import Image from 'next/image';
 import CareVisual from '../CareVisual.jsx';
 import { appDownloadUrl } from '../../../lib/app-download.mjs';
-import { Logos } from './HomeShared.jsx';
-import { Benefits } from './HomeShared.jsx';
-import { text } from './HomeShared.jsx';
-import care from '../../../content/site/home-care-copy.json';
+import { Logos, Benefits, text } from './HomeShared.jsx';
 
-const uploads = '/wp-content/uploads/2026/08/';
+const uploads = '/media/uploads/2026/08/';
 // A null entry inside a paragraph is a line break in the source copy.
 const lines = paragraph => (Array.isArray(paragraph) ? paragraph : [paragraph]).map((part, index) => part === null ? <br key={index} /> : text(part));
 
@@ -18,7 +15,7 @@ function BookIcon({ ar }) {
 
 export default function HomeCare({ locale, ar, copy }) {
   // The heading is read from the source copy so it always carries the original wording.
-  const heading = text(care[locale].heading);
+  const heading = text(copy.heading);
   const book = ar ? 'احجز الآن' : 'Book Now';
   return <section id="about" className="nf-home-care nf-container"><div className="nf-care-panel">
     <CareVisual locale={locale}>

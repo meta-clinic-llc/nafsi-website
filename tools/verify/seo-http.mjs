@@ -2,6 +2,8 @@ import { writeFile } from 'node:fs/promises';
 import { parse } from 'parse5';
 import profiles from '../../content/therapist-slugs.json' with { type: 'json' };
 import approvedPageSeo from '../../content/shared/page-seo.json' with { type: 'json' };
+import resources from '../../content/shared/emergency-resources.json' with { type: 'json' };
+import { getNativePage } from '../../lib/native-content.mjs';
 import { sitemapEntries } from '../../lib/site-sitemap.mjs';
 import { therapistHref, legacyProfilePaths } from '../../lib/therapist-urls.mjs';
 
@@ -40,6 +42,9 @@ for (const entry of await sitemapEntries()) {
     results.pages.push(record);
     const approved = approvedPageSeo[decodeURI(path)];
     if (approved) {
+      const source = await getNativePage(decodeURI(path));
+      const postHeading = source.data?.postTitleText?.replace(/\s+/g, ' ').trim();
+      if (!approved.h1) check(postHeading && headings.length === 1 && headings[0] === postHeading, path + ': post title must be the H1');
       record.approvedMetadata = true;
       if (approved.title) check(record.title === approved.title, path + ': approved title mismatch');
       if (approved.description) check(record.descriptions[0] === approved.description, path + ': approved description mismatch');
@@ -64,6 +69,14 @@ for (const entry of await sitemapEntries()) {
     check(record.xFrameOptions === 'SAMEORIGIN' && Boolean(record.permissionsPolicy), path + ': security headers missing');
     check(legacyLinks.length === 0, path + ': old therapist links');
     check(Boolean(footer) && textOf(footer).includes('+971 4 393 0096'), path + ': footer phone');
+    const cards = nodes.filter(node => (attribute(node, 'class') || '').split(' ').includes('nf-footer-card'));
+    const locale = path.startsWith('/ar/') ? 'ar' : 'en';
+    const expected = resources[locale];
+    const cardTitle = cards[0] && descendants(cards[0], node => node.tagName === 'h2');
+    const action = cards[0] && descendants(cards[0], node => attribute(node, 'class') === 'nf-footer-action');
+    record.footerCard = cards.length === 1 && cardTitle.length === 1 && textOf(cardTitle[0]) === expected.heading
+      && action.length === 1 && textOf(action[0]) === expected.buttonText && !['', '#'].includes(attribute(action[0], 'href') || '');
+    check(record.footerCard, path + ': missing resources card, heading or action');
     check(!/Text HOME|800\s*4673|291 reviews|291 تقييم/.test(textOf(document)), path + ': forbidden stale copy');
   }
 }

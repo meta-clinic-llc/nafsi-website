@@ -4,7 +4,7 @@
 .nf-article-page { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
 /* Shared header, Arabic desktop: on the live article pages the logo sits 9px lower than the shared rule places it. */
-@media (min-width: 920px) {
+@media (min-width: 1025px) {
   [dir=rtl] .nf-site:has(> main.nf-article-page) .nf-header .nf-header-inner .nf-logo { margin-top: 17px; }
 }
 
@@ -194,6 +194,8 @@ body:has(.nf-news-article) { background: #f0f5fa; }
 main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px auto; padding: 40px; background: #fff; }
 .nf-news-article .nf-article { max-width: 1120px; padding: 10px 64px 64px; }
 .nf-news-article .nf-article-toolbar .nf-share { margin-inline-start: 0; }
+/* Arabic news: the share row is 31.4px tall on the original (27.4px on Arabic articles). */
+[dir=rtl] .nf-news-article .nf-article-toolbar { height: 31.4px; }
 .nf-news-article .nf-article h1:has(+ .nf-rich-text:empty) { margin-bottom: 0; }
 /* News & Media Spotlight: same card design as the home section (rules mirrored from the home parity sheet under this page's scope). */
 .nf-news-article .nf-home-news { margin-block: 20px; padding: 54px 0 64px; background: #eef7ea; text-align: start; }
@@ -286,8 +288,12 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
 /* From tablet up the live band is 100vw wide but starts at the sheet's inner edge, so its far end runs off the viewport.
    Same position here; the part beyond the viewport is clipped instead of making the page scroll sideways. */
 @media (min-width: 768px) {
+  main.nf-news-article:not(.nf-news-feature) { width: calc(100% - 40px); }
   .nf-site:has(> main.nf-news-article) { overflow-x: clip; }
   .nf-news-article .nf-home-news { margin: 0 0 40px; }
+}
+@media (min-width: 768px) and (max-width: 921px) {
+  main.nf-news-article:not(.nf-news-feature) { margin-block: 58.368px; padding: 36.48px; }
 }
 /* Unlike the home section, slides here are equal-height square white tiles and the photo sits above the fade and credit row. */
 .nf-news-article .nf-home-news .nf-home-carousel-news .swiper-wrapper { align-items: stretch; }
@@ -295,6 +301,12 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
 .nf-news-article .nf-home-news .nf-news-card { box-sizing: border-box; height: 100%; }
 .nf-news-article .nf-home-news .nf-news-card > div:last-child > img { z-index: 3; }
 
+@media (max-width: 921px) {
+  .nf-article-page .nf-rich-text h2,
+  .nf-article-page .nf-rich-text h3,
+  .nf-article-page .nf-rich-text h4 { font-size: 18.24px; }
+  .nf-article-page .nf-rich-text h2[data-paragraph-heading] { font-size: inherit; }
+}
 @media (max-width: 767px) {
   .nf-article-page .nf-article { padding-top: 16px; padding-bottom: 16px; }
   .nf-article-page .nf-article-toolbar,
@@ -307,11 +319,6 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
   .nf-article-page .nf-article-toolbar .nf-share svg { width: 16px; height: 16px; }
   .nf-article-page .nf-article h1,
   [dir=rtl] .nf-article-page .nf-article h1 { font-size: 24px; line-height: 1.4; }
-  .nf-article-page .nf-rich-text h2,
-  .nf-article-page .nf-rich-text h3,
-  .nf-article-page .nf-rich-text h4 { font-size: 18.24px; }
-  .nf-article-page .nf-rich-text h2[data-paragraph-heading] { font-size: inherit; }
-
   .nf-article-page .nf-recommendations { padding-top: 16px; padding-bottom: 26px; }
   .nf-article-page .nf-recommendations .nf-eyebrow { font-size: 12px; line-height: 19.8px; }
   .nf-article-page .nf-recommendations .nf-eyebrow svg { width: 18px; height: 18px; }
@@ -332,6 +339,16 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
   .nf-news-article .nf-home-news .nf-news-card .nf-read { align-self: stretch; margin-top: 0; }
   .nf-news-article .nf-home-news .nf-news-credit > img { width: 98.64168548584px; margin-inline: 0 calc(50% - 98.64168548584px); }
   .nf-news-article .nf-home-news .nf-news-credit:has(> img) { min-height: 24.07px; }
-  .nf-news-article .nf-home-news .nf-news-credit .nf-news-date { font-size: 8px; line-height: 13.2px;
-  .nf-news-article .nf-home-news { padding: 16px; }
+  .nf-news-article .nf-home-news .nf-news-credit .nf-news-date { font-size: 8px; line-height: 13.2px; }
+}
+
+/* The news share icon precedes its label in both writing directions. */
+[dir=rtl] .nf-news-article .nf-article-toolbar .nf-share { flex-direction: row; }
+body:has(.nf-news-feature) { background: #fff; }
+main.nf-news-feature { max-width: none; margin: 0; padding: 0; }
+.nf-news-feature .nf-article { max-width: 1664px; padding-inline: 64px; }
+.nf-news-feature .nf-home-news { width: 100%; margin-inline: 0; }
+@media (max-width: 767px) {
+  .nf-news-feature .nf-article { padding-inline: 16px; }
+  [dir=rtl] .nf-news-feature .nf-article-toolbar button { margin-top: 1px; }
 }

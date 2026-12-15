@@ -113,7 +113,7 @@ const Dot = ({ tone }) => <span className={'nf-biz-dot nf-biz-dot-' + tone} />;
 export default function BusinessArtwork({ locale, heading }) {
   const labels = copy[locale === 'ar' ? 'ar' : 'en'];
   return <div className="nf-business-art">
-    <div className="nf-business-photo-wrap"><Image className="nf-business-photo" src="/wp-content/uploads/2026/08/6856-1-736x1024.png" alt={heading} width={736} height={1024} sizes="(max-width:767px) 1px, 374px" /></div>
+    <div className="nf-business-photo-wrap"><Image className="nf-business-photo" src="/media/uploads/2026/08/6856-1-736x1024.png" alt={heading} width={736} height={1024} sizes="(max-width:767px) 1px, 374px" /></div>
     <div className="nf-biz-card nf-biz-mood" role="img" aria-label={labels.moodAlt}>
       <p className="nf-biz-card-title">{labels.mood}</p>
       <MoodCounter label={labels.total} />

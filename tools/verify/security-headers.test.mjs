@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import config from '../../next.config.mjs';
+import routes from '../../content/site/routes.json' with { type: 'json' };
 
 test('audit security headers apply in production without changing indexing policy', async () => {
   const previous = process.env.NODE_ENV;
@@ -39,6 +40,18 @@ test('HSTS is opt-in for an HTTPS deployment and does not affect subdomains', as
 
 test('long caching applies to public static assets, never to API or HTML routes', async () => {
   const rules = (await config.headers()).filter(rule => rule.headers.some(header => header.key === 'Cache-Control'));
-  assert.deepEqual(rules.map(rule => rule.source), ['/vendor/:path*', '/wp-content/:path*']);
-  for (const rule of rules) assert.equal(rule.headers[0].value, 'public, max-age=86400, stale-while-revalidate=604800');
+  assert.deepEqual(rules.map(rule => rule.source), ['/vendor/:path*', '/media/:path*', '/wp-content/:path*']);
+  // The Next media aliases serve files from the local WordPress upload archive.
+  // Keep public caching disjoint from every imported page and service endpoint.
+  const pages = [...Object.keys(routes), '/api/', '/admin/', '/robots.txt', '/sitemap.xml'];
+  for (const rule of rules) {
+    const prefix = rule.source.slice(0, -':path*'.length);
+    assert.ok(!pages.some(path => path.startsWith(prefix)), 'Shared cache overlaps ' + prefix);
+    assert.equal(rule.headers[0].value, 'public, max-age=86400, stale-while-revalidate=604800');
+  }
+  const { beforeFiles } = await config.rewrites();
+  const media = beforeFiles.filter(rule => rule.source.startsWith('/media/'));
+  assert.equal(media.length, 1);
+  assert.match(media[0].source, /^\/media\/uploads\//);
+  assert.equal(media[0].destination, '/wp-content/uploads/:year/:month/:asset');
 });

@@ -9,6 +9,8 @@ const nextConfig = {
   trailingSlash: true,
   async rewrites() {
     return { beforeFiles: [
+      // Only local image and video files. No WordPress server is contacted.
+      { source: '/media/uploads/:year(\\d{4})/:month(\\d{2})/:asset([^/]+\\.(?:avif|webp|png|jpe?g|gif|svg|mp4))', destination: '/wp-content/uploads/:year/:month/:asset' },
       { source: '/ar/%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D9%88%D9%86/:path*', destination: '/ar/therapists/:path*' },
       { source: '/ar/المعالجون/:path*', destination: '/ar/therapists/:path*' },
     ] };
@@ -25,7 +27,7 @@ const nextConfig = {
       { key: "X-Frame-Options", value: "SAMEORIGIN" },
       { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
       ...(process.env.NAFSI_HTTPS_DEPLOYMENT === "true" ? [{ key: "Strict-Transport-Security", value: "max-age=31536000" }] : []),
-    ] }, ...['/vendor/:path*', '/wp-content/:path*'].map(source => ({ source, headers: [
+    ] }, ...['/vendor/:path*', '/media/:path*', '/wp-content/:path*'].map(source => ({ source, headers: [
       { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' },
     ] }))];
   },

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import steps from '../../content/site/home-works.json';
 
-const uploads = '/wp-content/uploads/2026/08/';
+const uploads = '/media/uploads/2026/08/';
 const images = [
   'Group-1410106081-1-1-502x1024.png',
   'Group-1410106083-1-1-502x1024.png',

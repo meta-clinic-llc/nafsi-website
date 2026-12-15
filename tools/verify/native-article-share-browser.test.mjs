@@ -1,83 +1,68 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
 import { chromium } from 'playwright';
+import articles from '../../content/native/home-articles.json' with { type: 'json' };
+import back from '../../content/shared/article-back-link.json' with { type: 'json' };
 
-// Start a local production server and supply BASE_URL. Never test a real
-// clipboard or call public websites.
-const base = process.env.BASE_URL;
-if (!base || !['127.0.0.1', 'localhost'].includes(new URL(base).hostname)) throw Error('BASE_URL must be a local server');
-const pages = readdirSync('content/site/pages').map(f => JSON.parse(readFileSync(`content/site/pages/${f}`, 'utf8')));
-const english = pages.find(p => p.template === 'SinglePost1802').route;
-const arabic = pages.find(p => p.template === 'SinglePost2384').route;
-
-test('English sharing copies the current URL, resets, handles repeated clicks and failure, and back navigates', async () => {
-  const browser = await chromium.launch({ headless: true });
-  try {
-    const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
-    await context.route('**/*', r => ['localhost', '127.0.0.1'].includes(new URL(r.request().url()).hostname) ? r.continue() : r.abort());
-    await context.addInitScript(() => {
-      window.__copies = []; window.__failClipboard = false;
-      Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async value => {
-        if (window.__failClipboard) throw new Error('clipboard denied');
-        window.__copies.push(value);
-      } } });
-    });
-    const page = await context.newPage();
-    let scriptStatus;
-    page.on('response', r => { if (new URL(r.url()).pathname === '/nafsi-article-share.js') scriptStatus = r.status(); });
-    await page.goto(base + english, { waitUntil: 'load' });
-    assert.equal(scriptStatus, 200);
-    const share = page.locator('#share-button');
-    const label = share.locator('.elementor-button-text');
-    assert.equal((await label.textContent()).trim(), 'share');
-    await share.click();
-    await page.waitForFunction(() => document.querySelector('#share-button .elementor-button-text')?.textContent === 'Copied!');
-    assert.deepEqual(await page.evaluate(() => window.__copies), [base + english]);
-    await share.click();
-    assert.deepEqual(await page.evaluate(() => window.__copies), [base + english, base + english]);
-    await page.waitForFunction(() => document.querySelector('#share-button .elementor-button-text')?.textContent === 'share', null, {timeout: 4000});
-    await page.evaluate(() => { window.__failClipboard = true; });
-    await share.click();
-    await page.waitForTimeout(100);
-    assert.equal(await label.textContent(), 'share');
-    assert.equal(await page.evaluate(() => window.__copies.length), 2);
-
-    // The delegated handler must ignore similarly named controls outside this
-    // English template, including a control that appears after installation.
-    await page.evaluate(() => {
-      window.__failClipboard = false;
-      const div = document.createElement('div'); div.dataset.elementorId = '2384'; div.id = 'other-root';
-      div.innerHTML = '<button id="share-button"><span class="elementor-button-text">Other</span></button>';
-      document.body.append(div);
-    });
-    await page.locator('#other-root #share-button').click();
-    assert.equal(await page.evaluate(() => window.__copies.length), 2);
-
-    await page.locator('.elementor-element-e4ee62f a[href="/articles/"]').first().click();
-    await page.waitForURL('**/articles/');
-    await page.waitForFunction(() => document.title === 'Mental Health Articles & Tips | Nafsi Health');
-    await context.close();
-  } finally { await browser.close(); }
-});
-
-test('Arabic article keeps its original share control without loading the English script', async () => {
-  const browser = await chromium.launch({ headless: true });
-  try {
-    const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
-    await context.route('**/*', r => ['localhost', '127.0.0.1'].includes(new URL(r.request().url()).hostname) ? r.continue() : r.abort());
-    await context.addInitScript(() => {
-      window.__copies = [];
-      Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async value => window.__copies.push(value) } });
-    });
-    const page = await context.newPage();
-    let shareScriptRequests = 0;
-    page.on('request', r => { if (new URL(r.url()).pathname === '/nafsi-article-share.js') shareScriptRequests++; });
-    await page.goto(base + arabic, { waitUntil: 'load' });
-    await page.locator('#share-button').click();
-    await page.waitForFunction(() => window.__copies.length > 0);
-    assert.deepEqual(await page.evaluate(() => window.__copies), [page.url()]);
-    assert.equal(shareScriptRequests, 0);
-    await context.close();
-  } finally { await browser.close(); }
-});
+const base = process.env.NAFSI_LOCAL_URL || process.env.BASE_URL;
+for (const locale of ['en', 'ar']) {
+  const ar = locale === 'ar';
+  test(locale + ' article shares via React, handles clipboard errors and returns to its own archive', { skip: !base, timeout: 45000 }, async () => {
+    assert.ok(['localhost', '127.0.0.1'].includes(new URL(base).hostname));
+    const browser = await chromium.launch();
+    try {
+      const page = await browser.newPage({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+      const errors = [];
+      page.on('pageerror', e => errors.push(String(e)));
+      await page.route('**/*', route => {
+        const r = route.request();
+        if (r.resourceType() === 'script' && !new URL(r.url()).pathname.startsWith('/_next/')) errors.push(r.url());
+        return r.method() === 'GET' && new URL(r.url()).origin === new URL(base).origin ? route.continue() : route.abort();
+      });
+      await page.addInitScript(() => {
+        window.__copies = [];
+        Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async value => {
+          if (window.__failClipboard) throw Error('clipboard denied');
+          window.__copies.push(value);
+        } } });
+      });
+      const article = new URL(articles[locale].desktop[1].href, base);
+      await page.goto(article.href, { waitUntil: 'load' });
+      await page.waitForFunction(() => document.querySelector('.nf-home-carousel-recommended .swiper')?.swiper?.initialized);
+      const share = page.locator('.nf-share');
+      const original = ar ? 'مشاركة' : 'share';
+      const label = share.getByRole('status');
+      assert.equal(await label.textContent(), original);
+      await share.click();
+      await share.getByText(ar ? 'تم النسخ!' : 'Copied!', {exact: true}).waitFor();
+      await share.click();
+      assert.deepEqual(await page.evaluate(() => window.__copies), [article.href, article.href]);
+      await share.getByText(original, { exact: true }).waitFor({ timeout: 4000 });
+      await page.evaluate(() => { window.__failClipboard = true; });
+      await share.click();
+      await share.getByText(ar ? 'تعذّر النسخ' : 'Unable to copy', { exact: true }).waitFor();
+      assert.equal(await page.evaluate(() => window.__copies.length), 2);
+      await page.evaluate(() => {
+        window.__failClipboard = false;
+        const node = document.createElement('button');
+        node.id = 'share-button';
+        node.textContent = 'Other';
+        document.body.appendChild(node);
+      });
+      await page.locator('#share-button').click();
+      assert.equal(await page.evaluate(() => window.__copies.length), 2);
+      const track = page.locator('.nf-home-carousel-recommended:visible .swiper');
+      const start = await track.evaluate(e => e.swiper.realIndex);
+      await track.press(ar ? 'ArrowLeft' : 'ArrowRight');
+      assert.equal(await track.evaluate(e => e.swiper.realIndex), start + 1);
+      await track.press(ar ? 'ArrowRight' : 'ArrowLeft');
+      assert.equal(await track.evaluate(e => e.swiper.realIndex), start);
+      await page.locator('.nf-article-back').click();
+      await page.waitForURL(new URL(back[locale].href, base).href);
+      assert.equal(await page.locator('h1').count(), 1);
+      assert.deepEqual(errors, []);
+    } finally {
+      await browser.close();
+    }
+  });
+}
