@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { chromium } from 'playwright';
+import { chromium, devices } from 'playwright';
 import resources from '../../content/shared/emergency-resources.json' with { type: 'json' };
 import contact from '../../content/shared/footer-contact.json' with { type: 'json' };
 
@@ -59,6 +59,61 @@ async function checkSpacing(page, locale, width, expectedOffset) {
   assert.ok(positions.bottomGaps.every(g => g >= (width < 768 ? 19 : 20) - .1),
     detail + ' insufficient separation in the last row ' + positions.bottomGaps);
 }
+
+test('social icons match Chrome and Apple WebKit at each footer alignment', { skip: !origin, timeout: 60_000 }, async () => {
+  const base = new URL(origin);
+  assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
+  const browser = await chromium.launch({ channel: 'chromium' });
+  try {
+    // Same viewport, different browser identities. The original uses 15px in
+    // responsive Chrome and 30px in the iPhone preset at 390 CSS pixels.
+    for (const [device, mobileGap, rtlGap] of [
+      ['Desktop Chrome', 15, 15], ['Pixel 7', 15, 15], ['iPhone 13', 30, 30], ['Desktop Safari', 30, 30],
+    ]) {
+      const page = await browser.newPage({
+        userAgent: devices[device].userAgent, serviceWorkers: 'block', reducedMotion: 'reduce',
+      });
+      await page.route('**/*', route => {
+        const request = route.request();
+        return request.method() === 'GET' && new URL(request.url()).origin === base.origin
+          ? route.continue() : route.abort();
+      });
+      for (const [locale, path] of [['en', '/privacy-policy/'], ['ar', '/ar/المدونات/']]) {
+        await page.goto(new URL(path, base).href);
+        for (const width of [320, 390, 767, 768, 1024, 1440]) {
+          await page.setViewportSize({ width, height: 844 });
+          const { row, circles, marks } = await page.locator('footer .nf-social').evaluate(node => {
+            const rect = el => {
+              const { x, y, width, height } = el.getBoundingClientRect();
+              return { x, y, width, height };
+            };
+            return {
+              row: rect(node),
+              circles: [...node.querySelectorAll('a')].map(rect),
+              marks: [...node.querySelectorAll('svg')].map(rect),
+            };
+          });
+          const detail = [device, locale, width].join(' ');
+          const rtl = locale === 'ar';
+          const gap = width < 768 ? mobileGap : rtl ? rtlGap : 15;
+          const span = 4 * 44 + 3 * gap;
+          const start = width < 768 ? (width - span) / 2 : rtl ? row.x + row.width - span : row.x;
+          assert.equal(circles.length, 4, detail);
+          assert.equal(marks.length, 4, detail);
+          circles.forEach((circle, i) => {
+            const x = start + (rtl ? 3 - i : i) * (44 + gap);
+            assert.ok(Math.abs(circle.x - x) < .1, detail + ' icon ' + i + ' at ' + circle.x + ', expected ' + x);
+            assert.deepEqual([circle.y, circle.width, circle.height], [row.y, 44, 44], detail);
+            assert.deepEqual(marks[i], { x: circle.x + 10, y: circle.y + 10, width: 24, height: 24 }, detail);
+          });
+        }
+      }
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+  }
+});
 
 test('resource card is visible beside the newsletter or below it on mobile', { skip: !origin, timeout: 90_000 }, async () => {
   assert.ok(['localhost', '127.0.0.1'].includes(new URL(origin).hostname));

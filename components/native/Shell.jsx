@@ -1,3 +1,4 @@
+import { headers } from 'next/headers';
 import Header from './Header.jsx';
 import Newsletter from './Newsletter.jsx';
 import menus from '../../content/site/menus.json';
@@ -42,8 +43,12 @@ function FooterCard({ locale, contact, resources }) {
   );
 }
 
-export default function Shell({ locale, alternate, children, hero = false }) {
+export default async function Shell({ locale, alternate, children, hero = false }) {
   const ar = locale === 'ar';
+  // The original enables extra spacing for Apple WebKit, including iOS device
+  // emulation. Resolve it once on the server so the row stays put on hydration.
+  const agent = (await headers()).get('user-agent') || '';
+  const appleWebKit = agent.includes('AppleWebKit') && !agent.includes('Chrome');
   const links = menus[(ar ? '2397' : '1790') + '/menu-1-d05ce35'].items.map(item => ({ label: item.label, href: canonicalSiteHref(item.a.href) }));
   const copy = intro[locale];
   const phone = contact[locale];
@@ -57,7 +62,7 @@ export default function Shell({ locale, alternate, children, hero = false }) {
         <p className="nf-footer-label">{copy.newsletter}</p>
         <Newsletter locale={locale} />
         <p className="nf-footer-label nf-footer-follow">{ar ?'تابعنا على وسائل التواصل الاجتماعي' : 'Follow us on social media'}</p>
-        <div className="nf-social">
+        <div className="nf-social" data-apple-webkit={appleWebKit ? '' : undefined}>
           {social.map(([label, href]) => (
             <a key={label} href={href} target="_blank" rel="noopener noreferrer">
               <span className="nf-sr-only">{label}</span>

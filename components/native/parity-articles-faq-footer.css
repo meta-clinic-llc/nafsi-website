@@ -413,6 +413,9 @@
 }
 .nf-footer .nf-form-status { margin: 0; }
 .nf-footer .nf-social { display: flex; justify-content: flex-start; gap: 15px; }
+/* The original adds two 7.5px margins in WebKit for right-aligned and
+   centered rows. Keep the four circular links at their original size. */
+[dir=rtl] .nf-footer .nf-social[data-apple-webkit] { gap: 30px; }
 .nf-footer .nf-social a {
   width: 44px;
   height: 44px;
@@ -519,8 +522,8 @@
   .nf-footer .nf-newsletter input,
   .nf-footer .nf-newsletter button { font-size: 16px; }
   .nf-footer .nf-newsletter button { padding: 10px; }
-  .nf-footer .nf-social { justify-content: center; gap: 30px; }
-  .nf-footer .nf-social a { width: 44px; height: 44px; }
+  .nf-footer .nf-social { justify-content: center; }
+  .nf-footer .nf-social[data-apple-webkit] { gap: 30px; }
   .nf-footer-bottom {
     flex-direction: column;
     align-items: stretch;
