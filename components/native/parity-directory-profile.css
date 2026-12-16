@@ -432,7 +432,7 @@
 }
 
 /* ───────────── Therapist profile ───────────── */
-.nf-profile { grid-template-columns: minmax(0, 1fr) 29.66%; gap: 15px; }
+.nf-profile { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); gap: 15px; }
 .nf-profile .nf-profile-section { margin-bottom: 15px; color: #717476; }
 .nf-profile .nf-profile-section:last-child { margin-bottom: 0; }
 .nf-profile .nf-profile-section h2 svg { flex: none; width: 15px; height: 15px; }
@@ -593,9 +593,16 @@
 .nf-profile .nf-profile-meta svg { color: #25a6aa; }
 
 @media (min-width:768px) and (max-width:1024px) {
-  .nf-profile .nf-profile-card { top: 64px; }
+  /* Match the desktop offset when the full card fits above the fold. */
+  .nf-profile .nf-profile-card { top: clamp(64px, 100svh - 600px, 140px); }
+}
+@media (min-width:768px) and (max-width:959px) {
+  /* Keep the name clear of the portrait when its column is narrow. */
   .nf-profile .nf-profile-card-copy { margin-top: 10px; }
-  .nf-profile .nf-profile-card h1 { font-size: clamp(24px, 3.125vw, 32px); }
+  .nf-profile .nf-profile-card h1 { font-size: clamp(22px, 5vw - 16px, 32px); }
+}
+@media (min-width:960px) {
+  .nf-profile .nf-profile-meta { flex-wrap: nowrap; align-items: flex-start; }
 }
 
 /* Original icons (inline SVG files) and the illustration's one-time slide-up entrance. */

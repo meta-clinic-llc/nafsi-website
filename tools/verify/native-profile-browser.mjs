@@ -58,6 +58,26 @@ try {
           if (Math.abs(bottomGap) > 1) throw Error('Footer offset ' + bottomGap);
           await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
           await action.waitFor({ state: 'visible', timeout: 3000 });
+        } else {
+          try {
+            for (const [width, height, top] of [[768, 1024, 140], [960, 768, 140], [1024, 768, 140], [1024, 600, 64]]) {
+              await page.setViewportSize({ width, height });
+              const cardFits = await page.locator('.nf-profile-card').evaluate((card, expectedTop) => {
+                const bounds = card.getBoundingClientRect();
+                const button = card.querySelector('.nf-whatsapp').getBoundingClientRect();
+                const grid = card.parentElement;
+                const style = getComputedStyle(grid);
+                const space = grid.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - parseFloat(style.columnGap);
+                return Math.abs(bounds.width - space * 0.3 * 0.95) < 1
+                  && parseFloat(getComputedStyle(card).top) === expectedTop
+                  && card.scrollWidth <= card.clientWidth + 1 && card.scrollHeight <= card.clientHeight + 1
+                  && button.height > 0 && button.top >= 0 && button.bottom <= Math.min(bounds.bottom, innerHeight);
+              }, top);
+              if (!cardFits) throw Error(`Profile card or booking button out of bounds at ${width}×${height}`);
+            }
+          } finally {
+            await page.setViewportSize({ width: 1440, height: 900 });
+          }
         }
         report.checks.push(record);
       } catch (error) { report.errors.push({ path, mobile, error: error.message }); }
