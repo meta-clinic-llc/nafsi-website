@@ -246,11 +246,21 @@ test('native homepages keep the responsive geometry, gestures, and navigation af
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth === innerWidth), true);
 
           const screen = page.viewportSize();
+          const menuBrand = page.locator('.nf-mobile-menu-home img');
+          const brandSource = await menuBrand.getAttribute('src');
+          if (mobile) {
+            await menuBrand.evaluate(img => img.decode());
+            assert.equal(await menuBrand.evaluate(img => getComputedStyle(img).filter), 'brightness(0) invert(1)');
+          }
           await checkHeaderGlass(page);
           await scrollTo(page, 300);
           assert.equal(Math.round((await page.locator('.nf-home-hero').boundingBox()).y), 0);
           await scrollTo(page, screen.height + 250);
           await page.waitForSelector('.nf-header[data-on-hero=false]');
+          if (mobile) {
+            assert.equal(await menuBrand.getAttribute('src'), brandSource);
+            assert.ok(await menuBrand.evaluate(img => img.complete && img.naturalWidth === 102 && getComputedStyle(img).filter === 'none'));
+          }
           await checkHeaderGlass(page);
           await checkIllustrations(page, mobile);
           await scrollTo(page, 0);

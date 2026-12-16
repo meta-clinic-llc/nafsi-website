@@ -103,7 +103,9 @@ export default function Header({ locale, links, alternate, hero = false }) {
         <div className="nf-mobile-menu">
           <div className="nf-mobile-menu-head">
             {alternateLink}
-            <a className="nf-mobile-menu-home" href={index} aria-label={homeLabel}><img src={'/media/uploads/2026/08/Vector-' + (onHero ? '25' : '24') + '.svg'} width={102} height={27} alt="" /></a>
+            <a className="nf-mobile-menu-home" href={index} aria-label={homeLabel}>
+              <img src="/media/uploads/2026/08/Vector-24.svg" width={102} height={27} alt="" />
+            </a>
             <button type="button" className="nf-mobile-menu-close" aria-label={ar ? 'إغلاق القائمة' : 'Close menu'} autoFocus onClick={() => void closeMenu()}><Icon name="close" /></button>
           </div>
           <nav aria-label={menuLabel}>

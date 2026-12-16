@@ -308,6 +308,10 @@ html:root:has(.nf-mobile-dialog[open]) { overflow: visible; }
   height: 27px;
   margin: 0 auto;
 }
+/* Recolour the same wordmark so crossing the hero never needs a new image. */
+.nf-home .nf-mobile-dialog[data-on-hero=true] .nf-mobile-menu-home img {
+  filter: brightness(0) invert(1);
+}
 .nf-home .nf-mobile-dialog .nf-mobile-menu-head .nf-language {
   position: absolute;
   top: 26px;
