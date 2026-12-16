@@ -5,12 +5,29 @@ import { join } from 'node:path';
 import { sitemapEntries } from '../lib/site-sitemap.mjs';
 import { getNativePage, nativeArticle, nativeCard, nativeLegal, semanticBlocks } from '../lib/native-content.mjs';
 import { nativeMetadata } from '../lib/native-profile.mjs';
+import { articleImageSources } from '../lib/native-media.mjs';
 import listings from '../content/native/listings.json' with { type: 'json' };
 import seo from '../content/shared/page-seo.json' with { type: 'json' };
 import { reviewedBlocks } from '../lib/editorial-policy.mjs';
 
 const text = nodes => nodes.map(node => Object.hasOwn(node, 'text') ? node.text : text(node.children || [])).join('');
 const clean = value => value.replace(/\s+/g, ' ').trim();
+
+async function checkRenditions(data) {
+  const sources = articleImageSources(data);
+  assert.deepEqual(sources.map(s => s.type), ['image/avif', 'image/webp']);
+  for (const { type, sizes, srcSet } of sources) {
+    assert.ok(sizes);
+    for (const candidate of srcSet.split(', ')) {
+      const [url, width] = candidate.split(' ');
+      assert.match(url, /^\/media\/uploads\//);
+      assert.ok(url.endsWith('.' + type.split('/')[1]));
+      assert.match(width, /^\d+w$/);
+      await access(join('public', url.replace('/media/', '/wp-content/')));
+    }
+  }
+}
+
 test('all 104 public pages have a native route family and complete metadata', async () => {
   const counts = { home: 0, profiles: 0, directories: 0, articles: 0, news: 0, listings: 0, legal: 0 };
   for (const entry of await sitemapEntries()) {
@@ -30,6 +47,10 @@ test('all 104 public pages have a native route family and complete metadata', as
       assert.ok(article.title && article.image.src);
       assert.ok(article.image.width > 0 && article.image.height > 0);
       await access(join('public', article.image.src));
+      await checkRenditions(page.data);
+      if (article.isNews) {
+        for (const card of page.data.cards) await checkRenditions(card);
+      }
       assert.doesNotMatch(JSON.stringify(article), /elementor|data-widget|className/);
       assert.ok((article.isNews ? article.newsCards : article.recommendations).length >= 6);
       counts[article.isNews ? 'news' : 'articles']++;

@@ -1071,6 +1071,21 @@
     "desktop": {
       "cards": [
         {
+          "title": "هل جلسات العلاج النفسي عبر الإنترنت فعالة؟",
+          "href": "/ar/%d9%87%d9%84-%d8%ac%d9%84%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%81%d8%b9/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
+            "width": 345,
+            "height": 194,
+            "alt": "Are Online Therapy Sessions Effective?"
+          },
+          "readingTime": "",
+          "excerpt": "أصبح العلاج النفسي عبر الإنترنت في السنوات الأخيرة، المعروف أيضًا بالعلاج عن بُعد أو الاستشارات الافتراضية شائعًا بشدة، مع تطور",
+          "category": "Uncategorized, المدونات",
+          "date": "أغسطس 6, 2026",
+          "author": "Nareman syrex"
+        },
+        {
           "title": "ماذا تفعل عندما يصبح الخوف من فوات الفرصة حقيقيًا؟",
           "href": "/ar/%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%81%d8%b9%d9%84-%d8%b9%d9%86%d8%af%d9%85%d8%a7-%d9%8a%d8%b5%d8%a8%d8%ad-%d8%a7%d9%84%d8%ae%d9%88%d9%81-%d9%85%d9%86-%d9%81%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%81%d8%b1/",
           "image": {
@@ -1201,21 +1216,6 @@
           },
           "readingTime": "",
           "excerpt": "قد يكون حجز جلستك الأولى مع أخصائي نفسي عبر الإنترنت أو التفكير في استشارة طبيب نفسي عبر الإنترنت خطوة مثيرة",
-          "category": "Uncategorized, المدونات",
-          "date": "أغسطس 6, 2026",
-          "author": "Nareman syrex"
-        },
-        {
-          "title": "هل جلسات العلاج النفسي عبر الإنترنت فعالة؟",
-          "href": "/ar/%d9%87%d9%84-%d8%ac%d9%84%d8%b3%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d8%ac-%d8%a7%d9%84%d9%86%d9%81%d8%b3%d9%8a-%d8%b9%d8%a8%d8%b1-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%81%d8%b9/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
-            "width": 345,
-            "height": 194,
-            "alt": "Are Online Therapy Sessions Effective?"
-          },
-          "readingTime": "",
-          "excerpt": "أصبح العلاج النفسي عبر الإنترنت في السنوات الأخيرة، المعروف أيضًا بالعلاج عن بُعد أو الاستشارات الافتراضية شائعًا بشدة، مع تطور",
           "category": "Uncategorized, المدونات",
           "date": "أغسطس 6, 2026",
           "author": "Nareman syrex"
@@ -1399,36 +1399,6 @@
           "author": ""
         },
         {
-          "title": "Guilty Pleasures: Why Do We Feel Bad About Enjoyment?",
-          "href": "/guilty-pleasures-why-do-we-feel-bad-about-enjoyment/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png",
-            "width": 376,
-            "height": 280,
-            "alt": "Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1"
-          },
-          "readingTime": "4 mins read",
-          "excerpt": "",
-          "category": "",
-          "date": "",
-          "author": ""
-        },
-        {
-          "title": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
-          "href": "/uae-high-costs-and-social-stigma-force-young-people-to-turn-to-self-help-books-for-psychological-support/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png",
-            "width": 376,
-            "height": 280,
-            "alt": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support"
-          },
-          "readingTime": "4 mins read",
-          "excerpt": "",
-          "category": "",
-          "date": "",
-          "author": ""
-        },
-        {
           "title": "The Art of Saying “No” – Protect Your Mental Health",
           "href": "/the-art-of-saying-no-protect-your-mental-health/",
           "image": {
@@ -1517,48 +1487,13 @@
           "category": "",
           "date": "",
           "author": ""
-        }
-      ],
-      "pagination": []
-    },
-    "mobile": {
-      "cards": [
-        {
-          "title": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
-          "href": "/nafsi-health-partners-with-ascs-maliha-to-advance-school-mental-health-student-wellbeing-in-the-uae/",
-          "image": {
-            "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
-            "width": 310,
-            "height": 280,
-            "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE"
-          },
-          "readingTime": "4 mins read",
-          "excerpt": "",
-          "category": "",
-          "date": "",
-          "author": ""
-        },
-        {
-          "title": "Are Online Therapy Sessions Effective?",
-          "href": "/are-online-therapy-sessions-effective/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
-            "width": 310,
-            "height": 280,
-            "alt": "Are Online Therapy Sessions Effective?"
-          },
-          "readingTime": "4 mins read",
-          "excerpt": "",
-          "category": "",
-          "date": "",
-          "author": ""
         },
         {
           "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
           "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
           "image": {
             "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
-            "width": 310,
+            "width": 376,
             "height": 280,
             "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"
           },
@@ -1573,7 +1508,7 @@
           "href": "/introducing-nafsi-your-gateway-to-the-right-therapist/",
           "image": {
             "src": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png",
-            "width": 310,
+            "width": 376,
             "height": 280,
             "alt": ""
           },
@@ -1582,30 +1517,20 @@
           "category": "",
           "date": "",
           "author": ""
-        },
+        }
+      ],
+      "pagination": []
+    },
+    "mobile": {
+      "cards": [
         {
-          "title": "Guilty Pleasures: Why Do We Feel Bad About Enjoyment?",
-          "href": "/guilty-pleasures-why-do-we-feel-bad-about-enjoyment/",
+          "title": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE",
+          "href": "/nafsi-health-partners-with-ascs-maliha-to-advance-school-mental-health-student-wellbeing-in-the-uae/",
           "image": {
-            "src": "/wp-content/uploads/2026/08/Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1-1024x560.png",
+            "src": "/wp-content/uploads/2026/10/IMG_6986-1-1024x768.jpg",
             "width": 310,
             "height": 280,
-            "alt": "Why-Do-We-Feel-Guilty-While-Getting-Pleasure-1-1"
-          },
-          "readingTime": "4 mins read",
-          "excerpt": "",
-          "category": "",
-          "date": "",
-          "author": ""
-        },
-        {
-          "title": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support",
-          "href": "/uae-high-costs-and-social-stigma-force-young-people-to-turn-to-self-help-books-for-psychological-support/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/UAE-High-costs-stigma-force-young-adults-to-turn-to-self-help-books-for-mental-health-support-1024x445.png",
-            "width": 310,
-            "height": 280,
-            "alt": "UAE: High costs and social stigma force young people to turn to self-help books for psychological support"
+            "alt": "Nafsi Health Partners with ASCS Maliha to Advance School Mental Health & Student Wellbeing in the UAE"
           },
           "readingTime": "4 mins read",
           "excerpt": "",
@@ -1651,6 +1576,81 @@
             "width": 310,
             "height": 280,
             "alt": "10 Daily Habits to Improve Your Mental Health"
+          },
+          "readingTime": "4 mins read",
+          "excerpt": "",
+          "category": "",
+          "date": "",
+          "author": ""
+        },
+        {
+          "title": "How to Choose the Right Therapist in Dubai / UAE?",
+          "href": "/how-to-choose-the-right-therapist-in-dubai-uae/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/How-to-Choose-the-Right-Therapist-in-Dubai-UAE-1.png",
+            "width": 310,
+            "height": 280,
+            "alt": "How to Choose the Right Therapist in Dubai / UAE?"
+          },
+          "readingTime": "4 mins read",
+          "excerpt": "",
+          "category": "",
+          "date": "",
+          "author": ""
+        },
+        {
+          "title": "What to Expect in Your First Online Therapy Session?",
+          "href": "/what-to-expect-in-your-first-online-therapy-session/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/What-to-Expect-in-Your-First-Online-Therapy-Session.png",
+            "width": 310,
+            "height": 280,
+            "alt": "What to Expect in Your First Online Therapy Session?"
+          },
+          "readingTime": "4 mins read",
+          "excerpt": "",
+          "category": "",
+          "date": "",
+          "author": ""
+        },
+        {
+          "title": "Are Online Therapy Sessions Effective?",
+          "href": "/are-online-therapy-sessions-effective/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/Are-Online-Therapy-Sessions-Effective.png",
+            "width": 310,
+            "height": 280,
+            "alt": "Are Online Therapy Sessions Effective?"
+          },
+          "readingTime": "4 mins read",
+          "excerpt": "",
+          "category": "",
+          "date": "",
+          "author": ""
+        },
+        {
+          "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
+          "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+            "width": 310,
+            "height": 280,
+            "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"
+          },
+          "readingTime": "4 mins read",
+          "excerpt": "",
+          "category": "",
+          "date": "",
+          "author": ""
+        },
+        {
+          "title": "Introducing Nafsi: Your Gateway to the Right Therapist",
+          "href": "/introducing-nafsi-your-gateway-to-the-right-therapist/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/Rectangle-3463364-1024x449.png",
+            "width": 310,
+            "height": 280,
+            "alt": ""
           },
           "readingTime": "4 mins read",
           "excerpt": "",
@@ -2451,21 +2451,6 @@
     "desktop": {
       "cards": [
         {
-          "title": "The Art of Saying “No” – Protect Your Mental Health",
-          "href": "/the-art-of-saying-no-protect-your-mental-health/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
-            "width": 345,
-            "height": 194,
-            "alt": "The Art of Saying \"No\" - Protect Your Mental Health"
-          },
-          "readingTime": "",
-          "excerpt": "Saying “no” professionally is crucial for mental well-being in our demanding world. Why We Struggle: Fear of losing love/acceptance Believing",
-          "category": "Blogs, Uncategorized",
-          "date": "August 6, 2026",
-          "author": "Nareman syrex"
-        },
-        {
           "title": "Nafsi & Desert Barbell Announce Wellness Partnership",
           "href": "/nafsi-desert-barbell-announce-wellness-partnership/",
           "image": {
@@ -2596,6 +2581,21 @@
           },
           "readingTime": "",
           "excerpt": "With: Average therapy session: 500-1500 AED 62% considering therapy a “luxury” 45% fearing social judgment Self-help books have become UAE youth’s",
+          "category": "Blogs, Uncategorized",
+          "date": "August 6, 2026",
+          "author": "Nareman syrex"
+        },
+        {
+          "title": "The Art of Saying “No” – Protect Your Mental Health",
+          "href": "/the-art-of-saying-no-protect-your-mental-health/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/The-Art-Of-Saying-NO-3-1024x669.png",
+            "width": 345,
+            "height": 194,
+            "alt": "The Art of Saying \"No\" - Protect Your Mental Health"
+          },
+          "readingTime": "",
+          "excerpt": "Saying “no” professionally is crucial for mental well-being in our demanding world. Why We Struggle: Fear of losing love/acceptance Believing",
           "category": "Blogs, Uncategorized",
           "date": "August 6, 2026",
           "author": "Nareman syrex"
@@ -2606,6 +2606,21 @@
     "mobile": {
       "cards": [
         {
+          "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
+          "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
+          "image": {
+            "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
+            "width": 345,
+            "height": 194,
+            "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"
+          },
+          "readingTime": "",
+          "excerpt": "In the social media age, fear of missing out (FOMO) has become a genuine psychological phenomenon that affects life quality. A recent […]",
+          "category": "Blogs, Uncategorized",
+          "date": "August 6, 2026",
+          "author": "Nareman syrex"
+        },
+        {
           "title": "Introducing Nafsi: Your Gateway to the Right Therapist",
           "href": "/introducing-nafsi-your-gateway-to-the-right-therapist/",
           "image": {
@@ -2736,21 +2751,6 @@
           },
           "readingTime": "",
           "excerpt": "In recent years, online therapy, also known as teletherapy or virtual counseling, has become increasingly popular. With the advancement of",
-          "category": "Blogs, Uncategorized",
-          "date": "August 6, 2026",
-          "author": "Nareman syrex"
-        },
-        {
-          "title": "What to Do When Fear of Missing Out Becomes Overwhelming?",
-          "href": "/what-to-do-when-fear-of-missing-out-becomes-overwhelming/",
-          "image": {
-            "src": "/wp-content/uploads/2026/08/What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left.png",
-            "width": 345,
-            "height": 194,
-            "alt": "What-to-do-when-Fomo-gets-real-UAE-experts-explain-how-feeling-left"
-          },
-          "readingTime": "",
-          "excerpt": "In the social media age, fear of missing out (FOMO) has become a genuine psychological phenomenon that affects life quality. A recent […]",
           "category": "Blogs, Uncategorized",
           "date": "August 6, 2026",
           "author": "Nareman syrex"

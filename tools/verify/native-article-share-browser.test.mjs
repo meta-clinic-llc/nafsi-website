@@ -3,8 +3,35 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import articles from '../../content/native/home-articles.json' with { type: 'json' };
 import back from '../../content/shared/article-back-link.json' with { type: 'json' };
+import routes from '../../content/site/routes.json' with { type: 'json' };
 
 const base = process.env.NAFSI_LOCAL_URL || process.env.BASE_URL;
+test('Arabic news uses a left-to-right photo strip inside the right-to-left article', { skip: !base, timeout: 45000 }, async () => {
+  const origin = new URL(base);
+  assert.ok(['localhost', '127.0.0.1'].includes(origin.hostname));
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: 1440, height: 900 } });
+    await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === origin.origin ? route.continue() : route.abort());
+    const path = Object.keys(routes).find(key => key.startsWith('/ar/news/'));
+    await page.goto(new URL(path, origin).href);
+    await page.waitForFunction(() => document.querySelector('.nf-home-carousel-news .swiper')?.swiper?.initialized);
+    const track = page.locator('.nf-home-carousel-news .swiper');
+    assert.equal(await page.locator('.nf-article').evaluate(el => getComputedStyle(el).direction), 'rtl');
+    assert.equal(await track.evaluate(el => el.swiper.rtl), false);
+    const active = track.locator('.swiper-slide-active');
+    const title = await active.locator('h3').boundingBox();
+    const photo = await active.locator('.nf-news-card picture img').boundingBox();
+    assert.ok(photo.x > title.x + title.width);
+    const initial = await track.evaluate(el => el.swiper.realIndex);
+    await track.press('ArrowRight');
+    assert.equal(await track.evaluate(el => el.swiper.realIndex), initial + 1);
+    await track.press('ArrowLeft');
+    assert.equal(await track.evaluate(el => el.swiper.realIndex), initial);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 1440);
+  } finally { await browser.close(); }
+});
+
 for (const locale of ['en', 'ar']) {
   const ar = locale === 'ar';
   test(locale + ' article shares via React, handles clipboard errors and returns to its own archive', { skip: !base, timeout: 45000 }, async () => {
@@ -29,6 +56,9 @@ for (const locale of ['en', 'ar']) {
       const article = new URL(articles[locale].desktop[1].href, base);
       await page.goto(article.href, { waitUntil: 'load' });
       await page.waitForFunction(() => document.querySelector('.nf-home-carousel-recommended .swiper')?.swiper?.initialized);
+      const image = page.locator('.nf-article-hero');
+      await image.evaluate(el => el.decode());
+      assert.match(await image.evaluate(el => new URL(el.currentSrc).pathname), /^\/media\/uploads\/.*-768x\d+\..*\.avif$/);
       const share = page.locator('.nf-share');
       const original = ar ? 'مشاركة' : 'share';
       const label = share.getByRole('status');

@@ -271,7 +271,7 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
   border: 1px solid #a6a8a9;
   border-radius: 18px;
 }
-.nf-news-article .nf-home-news .nf-news-card > div:last-child > img { position: absolute; top: 0; left: 0; width: 100%; height: 296px; object-fit: cover; object-position: center; }
+.nf-news-article .nf-home-news .nf-news-card picture > img { position: absolute; inset: 0; z-index: 3; width: 100%; height: 296px; object-fit: cover; object-position: center; }
 .nf-news-article .nf-home-news .nf-news-card > div:last-child::before {
   content: "";
   position: absolute;
@@ -299,7 +299,14 @@ main.nf-news-article { box-sizing: border-box; max-width: 1200px; margin: 64px a
 .nf-news-article .nf-home-news .nf-home-carousel-news .swiper-wrapper { align-items: stretch; }
 .nf-news-article .nf-home-news .nf-home-carousel-news .swiper-slide { height: auto; background: #fff; }
 .nf-news-article .nf-home-news .nf-news-card { box-sizing: border-box; height: 100%; }
-.nf-news-article .nf-home-news .nf-news-card > div:last-child > img { z-index: 3; }
+.nf-news-feature .nf-home-news .nf-home-carousel-news .swiper-slide { background: transparent; }
+
+/* Below the theme's 922px breakpoint the toolbar line box is slightly shorter. */
+@media (min-width: 768px) and (max-width: 921px) {
+  .nf-article-page .nf-article-toolbar,
+  [dir=rtl] .nf-news-article .nf-article-toolbar { height: 31.08px; }
+  [dir=rtl] .nf-article-page:not(.nf-news-article) .nf-article-toolbar { height: 27.08px; }
+}
 
 @media (max-width: 921px) {
   .nf-article-page .nf-rich-text h2,

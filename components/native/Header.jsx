@@ -10,6 +10,7 @@ const useIsomorphicLayoutEffect = typeof window === 'undefined' ? useEffect : us
 export default function Header({ locale, links, alternate, hero = false }) {
   const [open, setOpen] = useState(false);
   const [onHero, setOnHero] = useState(hero);
+  const [atTop, setAtTop] = useState(true);
   const [word, setWord] = useState('idle');
   const toggle = useRef(null);
   const menu = useRef(null);
@@ -24,8 +25,10 @@ export default function Header({ locale, links, alternate, hero = false }) {
   const alternateLink = alternate && <a className="nf-language" href={alternate} lang={language} hrefLang={language}>{ar ? 'En' : 'Ar'}</a>;
 
   useEffect(() => {
-    if (!hero) return;
-    const update = () => setOnHero(window.innerWidth < 768 ? window.scrollY <= window.innerHeight : window.scrollY < window.innerHeight);
+    const update = () => {
+      setAtTop(window.scrollY <= 0);
+      if (hero) setOnHero(window.innerWidth < 768 ? window.scrollY <= window.innerHeight : window.scrollY < window.innerHeight);
+    };
     update();
     window.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
@@ -66,7 +69,7 @@ export default function Header({ locale, links, alternate, hero = false }) {
   }
 
   return (
-    <header className="nf-header" data-on-hero={onHero}>
+    <header className="nf-header" data-on-hero={onHero} data-at-top={atTop}>
       <a className="nf-skip" href="#main">{ar ? 'تخطي إلى المحتوى' : 'Skip to content'}</a>
       <div className="nf-header-inner nf-container">
         <a ref={logo} className="nf-logo" href={index} aria-label={homeLabel} data-word={word} onMouseEnter={() => hoverLogo(true)} onMouseLeave={() => hoverLogo(false)}>

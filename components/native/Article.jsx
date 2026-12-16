@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { mediaSrc } from '../../lib/native-media.mjs';
+import { articleImageSources, mediaSrc } from '../../lib/native-media.mjs';
 import Shell from './Shell.jsx';
 import Share from './Share.jsx';
 import RichText from './RichText.jsx';
@@ -18,6 +18,7 @@ const recommendedReadingTime = '4 mins read';
 
 export default function Article({ page }) {
   const article = nativeArticle(page);
+  const sources = articleImageSources(page.data);
   // Full stories use the wide article template. Short media mentions are inset.
   const feature = article.isNews && article.blocks.some(block => block.tag);
   const layout = !article.isNews ? '' : feature ? ' nf-news-article nf-news-feature' : ' nf-news-article';
@@ -27,14 +28,17 @@ export default function Article({ page }) {
   const label = article.isNews ? newsHeading[locale].heading : headings[locale].recommended;
   return <Shell locale={locale} alternate={page.facts.langHref}><main id="main" className={'nf-article-page' + layout}>
     <article className="nf-article nf-container"><div className="nf-article-toolbar">{!article.isNews && <a className="nf-article-back" href={back[locale].href}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.75 15.75L3 12L6.75 8.25M3 12H21" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg><span>{back[locale].text}</span></a>}<Share locale={locale} /></div>
-      <Image className="nf-article-hero" src={mediaSrc(article.image.src)} width={article.image.width} height={article.image.height} alt={article.image.alt || article.title} sizes={article.isNews && !feature ? '(max-width:767px) 80vw, 992px' : '(max-width:767px) calc(100vw - 32px), calc(100vw - 128px)'} priority />
+      <picture>
+        {sources.map(source => <source key={source.type} {...source} />)}
+        <Image className="nf-article-hero" src={mediaSrc(article.image.src)} width={article.image.width} height={article.image.height} alt={article.image.alt || article.title} sizes={article.isNews && !feature ? '(max-width:767px) 80vw, 992px' : '(max-width:767px) calc(100vw - 32px), calc(100vw - 128px)'} loading="eager" fetchPriority="high" />
+      </picture>
       <h1>{article.title}</h1><div className="nf-rich-text"><RichText blocks={article.blocks} /><EditorialCredits document={page.cms} locale={locale} /></div>
     </article>
     {article.isNews ? <section className="nf-home-news">
       <div className="nf-container">
         <h2>{label}</h2><p>{newsHeading[locale].description}</p>
-        <HomeCarousel kind="news" locale={locale} label={label}>
-          {cards.map((card, index) => <NewsCard key={card.href + ':' + index} card={card} locale={locale} />)}
+        <HomeCarousel kind="news" locale={locale} label={label} dir="ltr">
+          {cards.map((card, index) => <NewsCard key={card.href + ':' + index} card={card} locale={locale} sources={articleImageSources(page.data.cards[index])} />)}
         </HomeCarousel>
       </div>
     </section> : <section className="nf-recommendations nf-container"><div className="nf-recommendations-panel">

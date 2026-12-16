@@ -117,6 +117,17 @@ test('tablet controls stay outside the directory and close the menu on desktop',
         await scrollTo(page, 0);
         assert.equal((await page.locator('main').boundingBox()).y, 0);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+        await page.waitForSelector('.nf-header[data-at-top=true]', { state: 'attached' });
+        const bar = page.locator('.nf-header-inner');
+        await page.evaluate(() => document.activeElement?.blur());
+        assert.equal(await bar.evaluate(el => getComputedStyle(el).opacity), '0');
+        assert.equal(await toggle.evaluate(el => getComputedStyle(el).pointerEvents), 'none');
+        await toggle.focus();
+        assert.equal(await bar.evaluate(el => getComputedStyle(el).opacity), '1');
+        await page.evaluate(() => document.activeElement.blur());
+        await scrollTo(page, 36);
+        await page.waitForSelector('.nf-header[data-at-top=false]', { state: 'attached' });
+        assert.equal(await bar.evaluate(el => getComputedStyle(el).opacity), '1');
         for (const locator of [toggle, page.locator('.nf-header .nf-logo')]) {
           const box = await locator.boundingBox();
           assert.ok(box && (box.x >= width - 64 || box.x + box.width <= 64));
@@ -179,6 +190,7 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
           assert.equal(hero.inset, 64);
           assert.ok(hero.countersFit, path + ' counters visible at ' + width);
           if (width >= 1025) assert.equal(hero.navWidth, path === '/' ? 770 : 800);
+          else assert.equal(await page.locator('.nf-header-inner').evaluate(el => getComputedStyle(el).opacity), path === '/' ? '0' : '1');
         }
         if (width < 768) {
           const proof = page.locator('.nf-download-proof-mobile');

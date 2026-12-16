@@ -45,7 +45,7 @@ const configurations = {
   },
 };
 
-export default function HomeCarousel({ children, kind, label, locale }) {
+export default function HomeCarousel({ children, kind, label, locale, dir = locale === 'ar' ? 'rtl' : 'ltr' }) {
   const slider = useRef(null);
   const motion = useRef(null);
   const config = configurations[kind];
@@ -97,7 +97,7 @@ export default function HomeCarousel({ children, kind, label, locale }) {
     const instance = slider.current;
     if (!instance || instance.isLocked) return;
     event.preventDefault();
-    const forward = (event.key === 'ArrowRight') === (locale !== 'ar');
+    const forward = (event.key === 'ArrowRight') === (dir === 'ltr');
     const speed = motion.current?.matches ? 0 : config.speed;
     if (forward) instance.slideNext(speed);
     else instance.slidePrev(speed);
@@ -108,6 +108,7 @@ export default function HomeCarousel({ children, kind, label, locale }) {
     <div className={`nf-home-carousel nf-home-carousel-${kind}`} role="region" aria-roledescription="carousel" aria-label={label} onKeyDown={navigate}>
       <Swiper
         {...config}
+        dir={dir}
         modules={[A11y, Autoplay]}
         autoplay={loop ? config.autoplay : false}
         loop={loop}

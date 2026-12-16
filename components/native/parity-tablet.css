@@ -2,11 +2,20 @@
    Loaded last. Hero spacing also covers narrow laptop screens to keep the counters and button readable.
    The original has almost no tablet rules of its own: between 768 and 1024 it renders its fixed-size desktop design. */
 
-/* ---------------------------------------------------------------- Header
-   The original hides BOTH its desktop and its mobile header on tablet, which leaves the page without navigation.
-   That defect is not reproduced: the compact bar (logo + menu button) is shown instead. It floats over the hero and
-   takes no space, so the page geometry is the original's (no 138px header spacer under the hero). */
+/* The English hero and internal pages start with only the fading glass band.
+   Reveal navigation on scroll or keyboard focus without moving the content.
+   The Arabic home page has its own visible navigation at these widths. */
 @media (min-width: 768px) and (max-width: 1024px) {
+  :root:not([dir=rtl]) .nf-header[data-at-top=true]:not(:focus-within) .nf-header-inner,
+  body:not(:has(.nf-home)) .nf-header[data-at-top=true]:not(:focus-within) .nf-header-inner {
+    opacity: 0;
+  }
+  :root:not([dir=rtl]) .nf-header[data-at-top=true]:not(:focus-within) .nf-header-inner > *,
+  body:not(:has(.nf-home)) .nf-header[data-at-top=true]:not(:focus-within) .nf-header-inner > * {
+    pointer-events: none;
+  }
+  :root:not([dir=rtl]) .nf-header .nf-header-inner,
+  body:not(:has(.nf-home)) .nf-header .nf-header-inner { animation: none; }
   .nf-home .nf-header,
   .nf-home .nf-header .nf-header-inner,
   [dir=rtl] .nf-home .nf-header,
@@ -80,6 +89,20 @@
     margin-inline-end: 0;
   }
   .nf-home .nf-hero-avatars { flex: none; margin-inline-end: 18px; }
+}
+/* Allow two label lines without colliding with the hero copy. */
+@media (min-width: 768px) and (max-width: 1150px) and (min-height: 680px) {
+  .nf-home .nf-hero-summary > p { font-size: 18px; }
+  .nf-home .nf-hero-summary > p br { display: inline; }
+  .nf-home .nf-hero-summary .nf-home-counters > div { height: 50px; gap: 2px; }
+  .nf-home .nf-hero-summary .nf-home-counters dt { line-height: 18px; }
+  .nf-home .nf-hero-summary .nf-home-counters dd { font-size: clamp(16px, calc(3.125vw - 8px), 24px); line-height: 24px; }
+}
+@media (min-width: 1024px) and (max-width: 1150px) {
+  :root:not([dir=rtl]) .nf-home .nf-hero-summary .nf-hero-download {
+    align-self: flex-end;
+    margin-inline-end: 210px;
+  }
 }
 @media (min-width: 768px) and (max-width: 1150px) and (max-height: 679px) {
   .nf-home .nf-hero-content { gap: 20px; }

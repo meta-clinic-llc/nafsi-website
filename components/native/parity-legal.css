@@ -278,7 +278,9 @@ body:not(:has(.nf-home)) .nf-header .nf-logo svg {
    two side gutters so the back, share and search controls stay reachable. */
 @media (min-width: 768px) and (max-width: 1024px) {
   body:not(:has(.nf-home)) .nf-header { height: 0; }
-  body:not(:has(.nf-home)) .nf-header::before,
+  /* Keep controls and text legible when interacting with the first row. */
+  body:not(:has(.nf-home)) .nf-header:not([data-at-top=true])::before,
+  body:not(:has(.nf-home)):has(main :is(a,button,input):is(:hover,:focus)) .nf-header::before { display: none; }
   body:not(:has(.nf-home)) .nf-header .nf-header-inner::before,
   body:not(:has(.nf-home)) .nf-header .nf-navigation,
   body:not(:has(.nf-home)) .nf-header .nf-logo-word { display: none; }
