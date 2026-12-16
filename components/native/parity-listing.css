@@ -32,6 +32,9 @@ main.nf-listing { padding-top:0;padding-bottom:40px }
 
 /* ---------- Category and author archives (theme archive layout) ---------- */
 .nf-site:has(>main.nf-archive) { background:#f0f5fa }
+@media (min-width:922px) {
+  main.nf-archive { width:calc(100% - 40px); margin-inline:auto }
+}
 .nf-archive>header { padding:48px;margin:0 0 32px;background:#fff;text-align:start }
 .nf-archive>header h1 { margin:0 0 4px;font-size:32px;line-height:44.8px;font-weight:600;color:#1e293b }
 .nf-archive-author>header { display:flex;align-items:center;column-gap:50px }
@@ -85,10 +88,13 @@ main.nf-listing { padding-top:0;padding-bottom:40px }
   .nf-archive .nf-archive-card .nf-card-category { margin-bottom:11.6736px;font-size:14.592px;line-height:24.0768px }
   .nf-archive .nf-archive-card .nf-card-category a { font-size:12.768px }
   .nf-archive .nf-archive-card h3 { margin-bottom:10.944px;font-size:18.24px;line-height:1.3 }
-  .nf-archive .nf-archive-card .nf-archive-date { margin-bottom:1em;font-size:11.856px }
+  .nf-archive .nf-archive-card .nf-archive-date { margin-bottom:1.2em;font-size:11.856px }
   .nf-archive .nf-archive-card .nf-archive-date+p { font-size:14.592px;line-height:24.0768px }
   .nf-archive .nf-pagination { margin-top:29.184px;padding-top:29.184px;font-size:14.592px;line-height:24.0768px }
   .nf-archive .nf-pagination :is(.nf-page-number,.nf-page-prev,.nf-page-next) { font-size:15.5648px }
+}
+@media (max-width:768px) {
+  .nf-archive .nf-archive-card .nf-archive-date { margin-bottom:1em }
 }
 @media (max-width:544px) {
   main.nf-archive { margin-inline:7.88px }

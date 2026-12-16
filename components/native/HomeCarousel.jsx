@@ -41,7 +41,7 @@ const configurations = {
     loopedSlides: 3,
     speed: 500,
     autoplay: { delay: 5000, disableOnInteraction: true },
-    breakpoints: { 768: { slidesPerView: 2 }, 1025: { slidesPerView: 3 } },
+    breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } },
   },
 };
 

@@ -108,13 +108,35 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
       const page = await browser.newPage({ reducedMotion: 'reduce', serviceWorkers: 'block' });
       await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
       await page.goto(new URL(path, base).href);
-      for (const width of [320, 390, 768, 820, 1024, 1440, 1512, 1920]) {
+      for (const width of [320, 390, 768, 820, 1024, 1025, 1151, 1200, 1440, 1512, 1920]) {
         await page.setViewportSize({ width, height: 900 });
         await scrollTo(page, 0);
         await page.evaluate(async () => {
           await document.fonts.ready;
           await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         });
+        if (width >= 768 && width <= 1200) {
+          const hero = await page.evaluate(() => {
+            const heading = document.querySelector('.nf-hero-headline');
+            const bounds = heading.getBoundingClientRect();
+            const counters = document.querySelectorAll('.nf-hero-summary .nf-home-counters :is(dt, dd)');
+            const nav = document.querySelector('.nf-header .nf-navigation').getBoundingClientRect();
+            return {
+              font: getComputedStyle(heading).fontSize,
+              inset: Math.min(bounds.x, innerWidth - bounds.right),
+              countersFit: [...counters].every(node => {
+                const range = document.createRange();
+                range.selectNodeContents(node);
+                return [...range.getClientRects()].every(rect => rect.left >= 0 && rect.right <= innerWidth);
+              }),
+              navWidth: nav.width,
+            };
+          });
+          assert.equal(hero.font, path === '/' ? '76px' : '78px');
+          assert.equal(hero.inset, 64);
+          assert.ok(hero.countersFit, path + ' counters visible at ' + width);
+          if (width >= 1025) assert.equal(hero.navWidth, path === '/' ? 770 : 800);
+        }
         if (width < 768) {
           const proof = page.locator('.nf-download-proof-mobile');
           const rating = await proof.locator('.nf-download-rating').boundingBox();

@@ -144,7 +144,7 @@ test('all 22 article pages retain six recommendations in the React loop carousel
   assert.match(recommended, /spaceBetween: 32/);
   assert.match(recommended, /speed: 500/);
   assert.match(recommended, /autoplay: \{ delay: 5000, disableOnInteraction: true \}/);
-  assert.match(recommended, /breakpoints: \{ 768: \{ slidesPerView: 2 \}, 1025: \{ slidesPerView: 3 \} \}/);
+  assert.match(recommended, /breakpoints: \{ 768: \{ slidesPerView: 2 \}, 1024: \{ slidesPerView: 3 \} \}/);
   assert.match(carousel, /kind === 'news' \|\| kind === 'recommended'/);
   const css = await readFile(new URL('../components/native/content.css', import.meta.url), 'utf8');
   assert.match(css, /\(100% - 64px\)\/3/);

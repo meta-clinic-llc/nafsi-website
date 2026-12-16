@@ -57,6 +57,20 @@ for (const locale of ['en', 'ar']) {
       assert.equal(await track.evaluate(e => e.swiper.realIndex), start + 1);
       await track.press(ar ? 'ArrowRight' : 'ArrowLeft');
       assert.equal(await track.evaluate(e => e.swiper.realIndex), start);
+      for (const [width, count] of [[768, 2], [1023, 2], [1024, 3], [1025, 3], [1200, 3]]) {
+        await page.setViewportSize({ width, height: 900 });
+        await page.waitForFunction(expected => {
+          const slider = document.querySelector('.nf-content-desktop .nf-home-carousel-recommended .swiper');
+          return slider?.swiper?.params.slidesPerView === expected && slider.swiper.width === slider.clientWidth;
+        }, count, { timeout: 3000 });
+        const panel = await page.locator('.nf-recommendations-panel').boundingBox();
+        const hero = await page.locator('.nf-article-hero').boundingBox();
+        for (const box of [panel, hero]) {
+          assert.equal(box.x, 64, locale + ' left inset at ' + width);
+          assert.equal(box.width, width - 128, locale + ' article width at ' + width);
+        }
+      }
+      await page.setViewportSize({ width: 390, height: 844 });
       await page.locator('.nf-article-back').click();
       await page.waitForURL(new URL(back[locale].href, base).href);
       assert.equal(await page.locator('h1').count(), 1);

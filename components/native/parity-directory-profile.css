@@ -438,6 +438,8 @@
 .nf-profile .nf-profile-section h2 svg { flex: none; width: 15px; height: 15px; }
 .nf-profile .nf-profile-about,
 .nf-profile .nf-qualification p { color: #717476; }
+/* Keep the title gap for an untitled record in a structured list, without an empty heading. */
+.nf-profile .nf-qualification:has(+ .nf-qualification) > p:only-child { padding-top: 5px; }
 [dir=rtl] .nf-profile .nf-work-history:has(.nf-qualification) h2 { margin-bottom: 5px; }
 [dir=rtl] .nf-profile .nf-work-history .nf-qualification p { margin-bottom: 0; }
 .nf-profile .nf-specialties { gap: 10px 15px; margin: 0; }

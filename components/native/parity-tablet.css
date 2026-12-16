@@ -47,11 +47,12 @@
   .nf-home .nf-home-flow { margin-top: 0; }
 }
 
-/* Keep the two columns and the large heading. Let labels wrap within their own row. */
+/* Match the desktop headline and gutters on tall tablets. Compact the heading
+   only on short screens where three full lines would crowd the header. */
 @media (min-width: 768px) and (max-width: 1150px) {
-  .nf-home .nf-hero-content { gap: 20px; }
-  .nf-home .nf-hero-title .nf-hero-headline,
-  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: min(76px, 7.35vw); }
+  .nf-home .nf-hero-content.nf-container { padding-inline: 64px; }
+  .nf-home .nf-hero-title .nf-hero-headline { font-size: 76px; }
+  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: 78px; }
   .nf-home .nf-hero-summary,
   [dir=rtl] .nf-home .nf-hero-summary { align-items: flex-start; }
   .nf-home .nf-hero-summary .nf-home-counters,
@@ -78,17 +79,27 @@
     align-self: flex-start;
     margin-inline-end: 0;
   }
-  .nf-home .nf-hero-avatars { flex: none; margin-inline-end: 10px; }
+  .nf-home .nf-hero-avatars { flex: none; margin-inline-end: 18px; }
+}
+@media (min-width: 768px) and (max-width: 1150px) and (max-height: 679px) {
+  .nf-home .nf-hero-content { gap: 20px; }
+  .nf-home .nf-hero-title .nf-hero-headline,
+  [dir=rtl] .nf-home .nf-hero-title .nf-hero-headline { font-size: min(76px, 7.35vw); }
   .nf-home .nf-hero-avatars img { width: min(4.65vw, 47.43px); height: auto; }
   .nf-home .nf-hero-avatars picture + picture { margin-inline-start: max(-2vw, -20px); }
   .nf-home .nf-hero-avatars-more { margin-inline-start: max(-3.8vw, -35px); }
   [dir=rtl] .nf-home .nf-hero-reviews-copy { padding-inline: 0; }
 }
-@media (min-width: 768px) and (max-width: 950px) {
+@media (min-width: 768px) and (max-width: 950px) and (max-height: 679px) {
   .nf-home .nf-hero-content.nf-container { padding-inline: 32px; }
   [dir=rtl] .nf-home .nf-hero-summary { flex-basis: 43%; }
   .nf-home .nf-hero-reviews-copy > p { font-size: 12px; }
   .nf-home .nf-hero-rating p { font-size: 11px; }
+}
+/* Leave room for the last Arabic counter as the desktop layout takes over. */
+@media (min-width: 1151px) and (max-width: 1279px) {
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters { gap: 10px; }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) { padding-inline-end: 10px; }
 }
 
 /* ---------------------------------------------------------------- Body sections: desktop type sizes (home page only) */
