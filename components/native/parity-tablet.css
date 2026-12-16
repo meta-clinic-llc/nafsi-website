@@ -258,7 +258,7 @@
     z-index: 21;
     padding: 0;
   }
-  [dir=rtl] .nf-home .nf-header .nf-menu-toggle span { display: none; }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle svg { display: none; }
   [dir=rtl] .nf-home .nf-home-flow { margin-top: 138px; }
 }
 

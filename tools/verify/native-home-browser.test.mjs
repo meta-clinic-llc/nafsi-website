@@ -58,6 +58,49 @@ async function checkIllustrations(page, mobile) {
   assert.ok(faces.every(s => /^\/native\/mood-(delighted|neutral|smile)\.webp$/.test(s)));
 }
 
+test('article menus use the correct backdrop and the Arabic logo stays aligned during hover', { skip: !origin, timeout: 60_000 }, async () => {
+  const base = new URL(origin);
+  assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));
+  const browser = await chromium.launch();
+  try {
+    for (const path of ['/articles/', '/ar/المدونات/']) {
+      const ar = path.startsWith('/ar/');
+      const page = await browser.newPage({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+      await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
+      await page.goto(new URL(path, base).href);
+      await page.evaluate(() => document.fonts.ready);
+      const toggle = page.locator('.nf-menu-toggle');
+      const dialog = page.locator('.nf-mobile-dialog');
+      for (const y of [0, 330]) {
+        await scrollTo(page, y);
+        assert.equal((await toggle.boundingBox()).width, 44);
+        await toggle.click();
+        await dialog.waitFor({ state: 'visible' });
+        const backdrop = await dialog.evaluate(el => getComputedStyle(el, '::backdrop').backgroundColor);
+        assert.equal(backdrop, ar ? 'rgba(0, 0, 0, 0.8)' : 'rgba(0, 0, 0, 0)');
+        const panel = dialog.locator('.nf-mobile-menu');
+        assert.equal((await panel.boundingBox()).height, 498);
+        assert.equal(await panel.evaluate(el => getComputedStyle(el).backgroundImage.includes('0.88')), ar);
+        await dialog.locator('.nf-mobile-menu-close').click();
+        await dialog.waitFor({ state: 'hidden' });
+        assert.equal(await page.evaluate(() => scrollY), y);
+      }
+      await page.setViewportSize({ width: 1440, height: 900 });
+      await scrollTo(page, 0);
+      const logo = page.locator('.nf-logo');
+      const mark = logo.locator('svg');
+      const rest = ar ? 1326 : 64;
+      assert.equal((await mark.boundingBox()).x, rest);
+      await mark.hover();
+      await page.waitForFunction(x => document.querySelector('.nf-logo[data-word=in] svg')?.getBoundingClientRect().x === x, ar ? 1216 : rest);
+      assert.equal((await logo.locator('.nf-logo-word').boundingBox()).x, ar ? 1246 : 94);
+      await page.mouse.move(720, 300);
+      await page.waitForFunction(x => document.querySelector('.nf-logo[data-word=out] svg')?.getBoundingClientRect().x === x, rest);
+      await page.close();
+    }
+  } finally { await browser.close(); }
+});
+
 test('tablet controls stay outside the directory and close the menu on desktop', { skip: !origin, timeout: 60_000 }, async () => {
   const base = new URL(origin);
   assert.ok(['localhost', '127.0.0.1'].includes(base.hostname));

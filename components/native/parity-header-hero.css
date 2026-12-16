@@ -238,6 +238,7 @@
 
 /* ---------------------------------------------------------------- Home header: mobile bar */
 @media (max-width: 767px) {
+  [dir=rtl] .nf-header[data-on-hero=false] .nf-menu-toggle svg { transform: translateX(.5px); }
   .nf-home .nf-header,
   .nf-home .nf-header .nf-header-inner { height: calc(89.56px - 1.5vw); }
   .nf-home .nf-header .nf-header-inner { padding: 16px; }
@@ -282,7 +283,7 @@
 }
 
 /* ---------------------------------------------------------------- Home header: open mobile menu */
-/* Measured on the original (every page): the panel appears and disappears within one frame, has no overlay and does not lock page scroll. */
+/* The panel opens immediately and allows the page underneath to scroll. */
 .nf-mobile-dialog.nf-mobile-dialog[open] { animation: none; }
 html:root:has(.nf-mobile-dialog[open]) { overflow: visible; }
 .nf-home .nf-mobile-dialog .nf-mobile-menu {
@@ -325,10 +326,10 @@ html:root:has(.nf-mobile-dialog[open]) { overflow: visible; }
   -webkit-backdrop-filter: blur(24px);
   backdrop-filter: blur(24px);
 }
-/* Arabic home popup (measured live): 80% black overlay behind the panel, no language switch in the on-hero panel, and a near-opaque white scrolled panel. */
-[dir=rtl] .nf-home .nf-mobile-dialog::backdrop { background: rgba(0, 0, 0, .8); }
+/* All Arabic menus dim the page. Only the panel over the hero stays transparent. */
+[dir=rtl] .nf-header .nf-mobile-dialog::backdrop { background: rgba(0, 0, 0, .8); }
 [dir=rtl] .nf-home .nf-mobile-dialog[data-on-hero=true] .nf-mobile-menu-head .nf-language { display: none; }
-[dir=rtl] .nf-home .nf-mobile-dialog:not([data-on-hero=true]) { --menu-bg: linear-gradient(to top, #fff 0%, rgba(255, 255, 255, .88) 100%); }
+[dir=rtl] .nf-header .nf-mobile-dialog:not([data-on-hero=true]) { --menu-bg: linear-gradient(to top, #fff 0%, rgba(255, 255, 255, .88) 100%); }
 /* The original popup sets its "Ar" switch in Cairo. */
 html:not([dir=rtl]) .nf-home .nf-mobile-dialog .nf-mobile-menu-head .nf-language { font-family: Cairo, sans-serif; }
 .nf-home .nf-mobile-dialog .nf-mobile-menu-close {

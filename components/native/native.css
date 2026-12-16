@@ -155,11 +155,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible {
   border:0;
   padding:7px
 }
-.nf-menu-toggle span {
-  height:2px;
-  width:30px;
-  border-radius:2px;
-  background:currentColor
+.nf-menu-toggle svg {
+  display:block;
+  flex:none
 }
 .nf-button {
   display:inline-flex;
@@ -1504,9 +1502,9 @@ html:has(.nf-mobile-dialog[open]) {
   line-height: 1;
 }
 .nf-mobile-menu-close svg {
-  width: 30px;
-  height: 30px;
-  stroke-width: 3;
+  width: 26px;
+  height: 26px;
+  stroke-width: 3.4;
 }
 .nf-mobile-menu nav {
   display: grid;

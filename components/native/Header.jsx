@@ -79,7 +79,12 @@ export default function Header({ locale, links, alternate, hero = false }) {
         <button ref={toggle} className="nf-menu-toggle" type="button" aria-expanded={open} aria-controls="nf-mobile-navigation" aria-label={ar ? 'القائمة' : 'Open menu'} onClick={() => {
           menu.current?.showModal();
           setOpen(true);
-        }}><span /><span /></button>
+        }}>
+          <svg width="30" height="30" viewBox="0 0 30 9" fill="currentColor" aria-hidden="true">
+            <rect width="30" height="2" rx="1" />
+            <rect y="7" width="30" height="2" rx="1" />
+          </svg>
+        </button>
         <nav className="nf-navigation" aria-label={menuLabel}>
           {links.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}
           {alternateLink}
