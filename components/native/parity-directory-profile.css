@@ -153,17 +153,20 @@
 }
 .nf-directory .nf-dc-rating img { display: block; width: 14px; height: 14px; object-fit: contain; }
 .nf-directory .nf-dc-body { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; width: 100%; height: 100%; }
-.nf-directory .nf-dc-info { flex: 1; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 20px; z-index: 2; }
+/* Let the longest name or word size the text column. Keep at least
+   35px of portrait beside it after the 17px inset. */
+.nf-directory .nf-dc-info { flex: 1; max-width: min(80%, calc(100% - 52px)); box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 20px; z-index: 2; }
 .nf-directory .nf-dc-info h2 { margin: 0 0 4px; font-size: 26px; line-height: 1.25; font-weight: 400; color: #222; }
 .nf-directory .nf-dc-info>p { margin: 0 0 14px; font-size: 15px; line-height: 1.4; font-weight: 400; color: #717476; }
 .nf-directory .nf-dc-meta { position: relative; z-index: 10; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; width: 100%; margin-top: -5px; }
-.nf-directory .nf-dc-meta>span { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; white-space: nowrap; font-size: 12px; font-weight: 400; color: #717476; }
+.nf-directory .nf-dc-meta>span { display: flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 400; color: #717476; }
+.nf-directory .nf-dc-meta>span:first-child:not(:only-child) { white-space: nowrap; }
 .nf-directory .nf-dc-meta>span>span { font: inherit; color: inherit; }
 .nf-directory .nf-dc-meta img { display: block; flex: 0 0 12px; width: 12px; height: 12px; object-fit: contain; }
 .nf-directory .nf-dc-photo {
   position: relative;
   z-index: 1;
-  flex: none;
+  flex: 0 1 auto;
   width: 55%;
   height: 100%;
   margin: 0 17px 0 -20px;
@@ -204,12 +207,12 @@
 .nf-directory .nf-dc-button:hover { background: #25a6aa; }
 
 /* The Arabic widget is styled separately on the original. */
-[dir=rtl] .nf-directory .nf-dc-info { text-align: right; min-width: auto; max-width: 72%; }
+[dir=rtl] .nf-directory .nf-dc-info { text-align: right; }
 [dir=rtl] .nf-directory .nf-dc-info h2 { display: block; width: 100%; font-size: 24px; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 [dir=rtl] .nf-directory .nf-dc-info>p { width: 100%; }
 [dir=rtl] .nf-directory .nf-dc-meta { margin-top: -10px; }
 [dir=rtl] .nf-directory .nf-dc-meta>span { font-size: 13px; }
-[dir=rtl] .nf-directory .nf-dc-photo { flex-shrink: 1; margin: 0 0 0 17px; }
+[dir=rtl] .nf-directory .nf-dc-photo { margin: 0 0 0 17px; }
 [dir=rtl] .nf-directory .nf-dc-photo>img { width: calc(100% - 10px); height: calc(100% - 10px); transform: translate(-10px,-10px); }
 
 .nf-directory .nf-directory-pagination { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 45px; direction: ltr; }

@@ -32,7 +32,7 @@ export default function Newsletter({ locale }) {
     finally { setPending(false); }
   }
   return <><form className="nf-newsletter" method="post" action="/api/newsletter" onSubmit={submit}>
-    <input id="nf-email" type="email" name="email" aria-label={ar ? 'البريد الإلكتروني' : 'Email address'} placeholder={ar ? 'بريدك الإلكتروني' : 'your@Email.com |'} required maxLength={254} autoComplete="email" />
+    <input id="nf-email" type="email" name="email" aria-label={ar ? 'البريد الإلكتروني' : 'Email address'} placeholder="your@Email.com |" required maxLength={254} autoComplete="email" />
     <button type="submit" disabled={pending}>{pending ? (ar ? 'جارٍ الإرسال…' : 'Submitting…') : ar ? 'اشترك الآن' : 'Sign up'}</button>
   </form><p className="nf-form-status" role="status">{status}</p></>;
 }

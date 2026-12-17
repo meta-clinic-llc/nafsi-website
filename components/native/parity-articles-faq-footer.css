@@ -463,6 +463,11 @@
   :root:not([dir=rtl]) .nf-faq-intro h2 { padding-inline-end: 40px; }
 }
 
+/* The Arabic button uses a smaller inset through the 768px breakpoint. */
+@media (max-width: 768px) {
+  [dir=rtl] .nf-footer .nf-newsletter { padding-left: 6px; }
+}
+
 /* ---------- Mobile ---------- */
 @media (max-width: 767px) {
   .nf-home-articles { display: flex; row-gap: 20px; }
@@ -518,7 +523,6 @@
   .nf-footer-intro>.nf-footer-label { margin: 0; font-size: 16px; text-align: center; }
   .nf-footer-intro>.nf-footer-follow { font-size: 14px; }
   .nf-footer .nf-newsletter { width: 100%; padding: 16px 16px 0; gap: 0; }
-  [dir=rtl] .nf-footer .nf-newsletter { padding-left: 6px; }
   .nf-footer .nf-newsletter input,
   .nf-footer .nf-newsletter button { font-size: 16px; }
   .nf-footer .nf-newsletter button { padding: 10px; }

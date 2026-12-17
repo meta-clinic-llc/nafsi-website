@@ -31,7 +31,7 @@ function Card({ row, locale }) {
       <div className="nf-dc-info"><h2>{ar ? name : name.split(/\s+/).slice(0, 2).join(' ')}</h2><p>{role}</p>
         <div className="nf-dc-meta">{typeof year === 'number' && year >= 0 && <span><img src={uploads + 'Icon-Stroke-12.svg'} alt="" width={12} height={12} /><span>{`${year} ${ar ? 'سنة' : 'yrs'}`}</span></span>}{language && <span><img src={uploads + 'Icon-Stroke-13.svg'} alt="" width={12} height={12} /><span>{language}</span></span>}</div>
       </div>
-      <div className="nf-dc-photo">{row.nativeImage && <Image src={mediaSrc(row.nativeImage)} alt={name} width={500} height={500} sizes="(max-width: 575px) 184px, 223px" />}<span className="nf-dc-fade" /></div>
+      <div className="nf-dc-photo">{row.nativeImage && <Image src={mediaSrc(row.nativeImage)} alt={name} width={500} height={500} sizes="(max-width: 575px) 230px, 284px" />}<span className="nf-dc-fade" /></div>
     </div>
     {row.profileHref && <span className="nf-dc-button">{ar ? 'قراءة المزيد' : 'Learn More'}</span>}
   </Tag>;

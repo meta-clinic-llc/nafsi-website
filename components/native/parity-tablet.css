@@ -69,17 +69,19 @@
     flex-wrap: nowrap;
     align-items: stretch;
     justify-content: space-between;
-    gap: clamp(6px, 1.15vw, 14px);
+    --counter-gap: clamp(7px, 3.125vw - 17px, 20px);
+    gap: var(--counter-gap);
   }
   .nf-home .nf-hero-summary .nf-home-counters > div {
     flex: 0 1 auto;
     height: auto;
-    min-width: 0;
+    min-width: min-content;
     gap: 6px;
   }
   .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) {
-    padding-inline-end: clamp(6px, 1.15vw, 14px);
+    padding-inline-end: var(--counter-gap);
   }
+  .nf-home .nf-hero-summary .nf-counter-value { width: max-content; }
   .nf-home .nf-hero-summary .nf-home-counters dt { line-height: 1.4; font-size: clamp(11px, 1.3vw, 14px); }
   .nf-home .nf-hero-summary .nf-home-counters dd { line-height: 1.2; font-size: clamp(16px, 2.1vw, 24px); }
   .nf-home .nf-hero-summary > p { align-self: stretch; font-size: clamp(15px, 1.76vw, 18px); }
@@ -94,9 +96,29 @@
 @media (min-width: 768px) and (max-width: 1150px) and (min-height: 680px) {
   .nf-home .nf-hero-summary > p { font-size: 18px; }
   .nf-home .nf-hero-summary > p br { display: inline; }
-  .nf-home .nf-hero-summary .nf-home-counters > div { height: 50px; gap: 2px; }
-  .nf-home .nf-hero-summary .nf-home-counters dt { line-height: 18px; }
-  .nf-home .nf-hero-summary .nf-home-counters dd { font-size: clamp(16px, calc(3.125vw - 8px), 24px); line-height: 24px; }
+  .nf-home .nf-hero-summary .nf-home-counters > div { height: 50px; gap: 0; }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div { gap: 2px; }
+  .nf-home .nf-hero-summary .nf-home-counters dt {
+    display: flex;
+    align-items: center;
+    min-height: 35px;
+    font-size: clamp(11px, 1.171875vw + 2px, 14px);
+    line-height: 18px;
+  }
+  .nf-home .nf-hero-summary .nf-home-counters dd { font-size: clamp(18px, 2.35vw, 24px); line-height: 24px; }
+  .nf-home .nf-hero-avatars { margin-inline-end: 14px; }
+  .nf-home .nf-hero-avatars img { width: clamp(46px, 6vw, 47.43px); }
+  [dir=rtl] .nf-home .nf-hero-avatars img { width: clamp(46px, 6.04vw, 47.43px); }
+}
+@media (min-width: 1000px) and (max-width: 1150px) and (min-height: 680px) {
+  .nf-home .nf-hero-summary .nf-home-counters dt { line-height: 21px; }
+}
+/* Let the download button follow the edge of the review text on tablets. */
+@media (min-width: 768px) and (max-width: 1023px) and (min-height: 680px) {
+  :root:not([dir=rtl]) .nf-home .nf-hero-summary .nf-hero-download {
+    align-self: flex-end;
+    margin-inline-end: clamp(86px, 32vw - 160px, 170px);
+  }
 }
 @media (min-width: 1024px) and (max-width: 1150px) {
   :root:not([dir=rtl]) .nf-home .nf-hero-summary .nf-hero-download {
@@ -120,9 +142,20 @@
   .nf-home .nf-hero-rating p { font-size: 11px; }
 }
 /* Leave room for the last Arabic counter as the desktop layout takes over. */
-@media (min-width: 1151px) and (max-width: 1279px) {
-  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters { gap: 10px; }
-  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) { padding-inline-end: 10px; }
+@media (min-width: 1151px) and (max-width: 1399px) {
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters {
+    --counter-gap: clamp(10px, 8.75vw - 102px, 20px);
+    gap: var(--counter-gap);
+  }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div:not(:last-child) { padding-inline-end: var(--counter-gap); }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters > div { flex: 0 1 auto; min-width: min-content; }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-counter-value { width: max-content; }
+  [dir=rtl] .nf-home .nf-hero-summary .nf-home-counters dt {
+    display: flex;
+    align-items: center;
+    min-height: 35px;
+    line-height: 20px;
+  }
 }
 
 /* ---------------------------------------------------------------- Body sections: desktop type sizes (home page only) */
@@ -252,7 +285,7 @@
     left: 64px;
     display: flex;
     justify-content: space-between;
-    width: min(800px, calc(100% - 200px));
+    width: 800px;
   }
   [dir=rtl] .nf-home .nf-header .nf-navigation > a:not(.nf-language):not(.nf-get-app) { display: none; }
   /* room of the collapsed menu widget; the menu button below sits in its centre */
@@ -276,13 +309,24 @@
   [dir=rtl] .nf-home .nf-header .nf-menu-toggle {
     top: 45px;
     right: auto;
-    /* Keep the toggle inside the bar even when the viewport is narrower than 1000px. */
-    left: min(769px, calc(100% - 231px));
+    left: 769px;
     z-index: 21;
     padding: 0;
   }
   [dir=rtl] .nf-home .nf-header .nf-menu-toggle svg { display: none; }
   [dir=rtl] .nf-home .nf-home-flow { margin-top: 138px; }
+}
+/* Once the original 800px bar would reach the logo, include the logo
+   inside the glass and keep both controls reachable within the viewport. */
+@media (min-width: 768px) and (max-width: 983px) {
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-logo { z-index: 22; }
+  [dir=rtl] .nf-home .nf-header .nf-header-inner .nf-navigation { width: calc(100% - 96px); }
+  [dir=rtl] .nf-home .nf-header .nf-navigation .nf-language {
+    position: absolute;
+    left: 377px;
+    margin: 0;
+  }
+  [dir=rtl] .nf-home .nf-header .nf-menu-toggle { left: min(769px, 100% - 181px); }
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {

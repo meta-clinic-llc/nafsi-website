@@ -118,6 +118,20 @@ test('tablet controls stay outside the directory and close the menu on desktop',
         assert.equal((await page.locator('main').boundingBox()).y, 0);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
         await page.waitForSelector('.nf-header[data-at-top=true]', { state: 'attached' });
+        await page.evaluate(() => document.fonts.ready);
+        const clipped = await page.locator('.nf-dc-meta > span').evaluateAll(items => items.filter(item => {
+          const meta = item.parentElement.getBoundingClientRect();
+          const box = item.getBoundingClientRect();
+          return box.right > meta.right + .5 || box.left < meta.left - .5;
+        }).map(item => item.innerText));
+        assert.deepEqual(clipped, [], path + ' language columns at ' + width);
+        if (path.startsWith('/ar/') && width === 1024) {
+          const labels = page.locator('.nf-dc-meta > span:last-child');
+          assert.ok(await labels.count());
+          assert.ok(await labels.evaluateAll(items => items.every(el =>
+            getComputedStyle(el).whiteSpace === 'normal' && getComputedStyle(el).flexShrink === '1'
+          )), 'Arabic language lists may wrap within their card');
+        }
         const bar = page.locator('.nf-header-inner');
         await page.evaluate(() => document.activeElement?.blur());
         assert.equal(await bar.evaluate(el => getComputedStyle(el).opacity), '0');
@@ -162,18 +176,19 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
       const page = await browser.newPage({ reducedMotion: 'reduce', serviceWorkers: 'block' });
       await page.route('**/*', route => route.request().method() === 'GET' && new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
       await page.goto(new URL(path, base).href);
-      for (const width of [320, 390, 768, 820, 1024, 1025, 1151, 1200, 1440, 1512, 1920]) {
+      for (const width of [320, 390, 768, 820, 960, 983, 984, 1024, 1025, 1151, 1200, 1280, 1366, 1440, 1512, 1920]) {
         await page.setViewportSize({ width, height: 900 });
         await scrollTo(page, 0);
         await page.evaluate(async () => {
           await document.fonts.ready;
           await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
         });
-        if (width >= 768 && width <= 1200) {
+        if (width >= 768 && width <= 1366) {
           const hero = await page.evaluate(() => {
             const heading = document.querySelector('.nf-hero-headline');
             const bounds = heading.getBoundingClientRect();
-            const counters = document.querySelectorAll('.nf-hero-summary .nf-home-counters :is(dt, dd)');
+            // Measure the painted value, excluding the clipped screen reader text inside dd.
+            const counters = document.querySelectorAll('.nf-hero-summary .nf-home-counters :is(dt, .nf-counter-value)');
             const nav = document.querySelector('.nf-header .nf-navigation').getBoundingClientRect();
             return {
               font: getComputedStyle(heading).fontSize,
@@ -181,7 +196,8 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
               countersFit: [...counters].every(node => {
                 const range = document.createRange();
                 range.selectNodeContents(node);
-                return [...range.getClientRects()].every(rect => rect.left >= 0 && rect.right <= innerWidth);
+                const row = node.closest('dl').getBoundingClientRect();
+                return [...range.getClientRects()].every(rect => rect.left >= Math.max(0, row.left - .5) && rect.right <= Math.min(innerWidth, row.right + .5));
               }),
               navWidth: nav.width,
             };
@@ -189,6 +205,11 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
           assert.equal(hero.font, path === '/' ? '76px' : '78px');
           assert.equal(hero.inset, 64);
           assert.ok(hero.countersFit, path + ' counters visible at ' + width);
+          if (width <= 1024 && path === '/ar/') {
+            for (const selector of ['.nf-logo', '.nf-menu-toggle', '.nf-language', '.nf-get-app']) {
+              await page.locator('.nf-header-inner ' + selector).click({ trial: true, timeout: 3000 });
+            }
+          }
           if (width >= 1025) assert.equal(hero.navWidth, path === '/' ? 770 : 800);
           else assert.equal(await page.locator('.nf-header-inner').evaluate(el => getComputedStyle(el).opacity), path === '/' ? '0' : '1');
         }
@@ -206,7 +227,7 @@ test('homepage preserves the mobile review row, tablet FAQ and sticky phone spac
               height: element.getBoundingClientRect().height };
           });
           assert.ok(layout.right < layout.left);
-          assert.equal(layout.height, width === 1024 ? 195 : 325);
+          assert.equal(layout.height, width <= 820 ? 325 : 195, "FAQ height at " + width);
         } else if (width >= 1440) {
           await scrollTo(page, 3360);
           const phone = await page.locator('.nf-works-frame[data-active=true] .nf-works-phone').boundingBox();

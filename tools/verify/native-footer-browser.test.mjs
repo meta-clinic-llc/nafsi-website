@@ -46,6 +46,7 @@ async function checkSpacing(page, locale, width, expectedOffset) {
         gap('.nf-footer-card div:first-of-type', '.nf-footer-card div:last-of-type'),
         gap('.nf-footer-card div:last-of-type', '.nf-footer-action'),
       ],
+      signupInset: rect('.nf-newsletter button').left - rect('form').left,
       formClear: rect('form').top >= rect('.nf-footer-card').bottom || rect('form').bottom <= rect('.nf-footer-card').top ||
         rect('form').left >= rect('.nf-footer-card').right || rect('form').right <= rect('.nf-footer-card').left,
     };
@@ -55,6 +56,9 @@ async function checkSpacing(page, locale, width, expectedOffset) {
   assert.deepEqual(positions.left, [20, 20, 20, 20, 20], detail);
   assert.deepEqual(positions.card, Array(3).fill(width < 768 ? 15 : 20), detail);
   assert.ok(positions.formClear, detail + ' newsletter overlaps the card');
+  if (locale === 'ar') {
+    assert.ok(Math.abs(positions.signupInset - (width <= 768 ? 6 : 16)) < .5, detail + ' signup button inset');
+  }
   assert.equal(positions.bottomGaps.length, 3, detail);
   assert.ok(positions.bottomGaps.every(g => g >= (width < 768 ? 19 : 20) - .1),
     detail + ' insufficient separation in the last row ' + positions.bottomGaps);
@@ -140,7 +144,7 @@ test('resource card is visible beside the newsletter or below it on mobile', { s
       const footer = page.locator('footer.nf-footer');
       const email = footer.getByRole('textbox', { name: ar ? 'البريد الإلكتروني' : 'Email address', exact: true });
       assert.equal(await email.count(), 1);
-      assert.equal(await email.getAttribute('placeholder'), ar ? 'بريدك الإلكتروني' : 'your@Email.com |');
+      assert.equal(await email.getAttribute('placeholder'), 'your@Email.com |');
       assert.ok(!(await footer.innerText()).includes('Email address'));
       for (const name of ['Instagram', 'Facebook', 'Linkedin', 'Youtube']) {
         assert.equal(await footer.getByRole('link', { name, exact: true }).textContent(), name);

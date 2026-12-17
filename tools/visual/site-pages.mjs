@@ -43,6 +43,11 @@ async function stableView(page, wp, sample) {
       for (let y = 0; y < document.documentElement.scrollHeight; y += Math.floor(innerHeight * .8)) {
         scrollTo({ top: y, behavior: 'instant' });
         await new Promise(requestAnimationFrame);
+        // English directory portraits start as transparent pixels. Give the
+        // intersection observer a paint before the next row enters view.
+        if (document.querySelector('.therapist-card-image[data-src]')) {
+          await new Promise(requestAnimationFrame);
+        }
       }
       scrollTo({ top: 0, behavior: 'instant' });
       await document.fonts.ready;
@@ -63,6 +68,17 @@ async function stableView(page, wp, sample) {
     }
     await document.fonts.ready;
   });
+  if (sample) {
+    await page.evaluate(async () => {
+      const portraits = document.querySelectorAll('.therapist-image img, .nf-dc-photo img');
+      await Promise.all([...portraits].filter(img => img.clientWidth).map(async img => {
+        await img.decode();
+        if (img.hasAttribute('data-src') || img.naturalWidth <= 1) {
+          throw new Error('Directory portrait still showing a placeholder: ' + img.alt);
+        }
+      }));
+    });
+  }
   await page.waitForTimeout(100);
 }
 
