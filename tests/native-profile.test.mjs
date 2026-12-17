@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import profiles from '../content/therapist-slugs.json' with { type: 'json' };
 import { loadPage, resolve } from '../lib/pages.mjs';
 import { therapistHref } from '../lib/therapist-urls.mjs';
-import { extractProfile, nativeMetadata, organizationSchema, profileRating, profileSchema, withLiveProfile } from '../lib/native-profile.mjs';
+import { extractProfile, nativeMetadata, organizationSchema, profileRating, profileSchema, withLiveProfile, withProfileDetails } from '../lib/native-profile.mjs';
+import { publicTherapist } from '../lib/therapist-detail.mjs';
 import { filterTherapists } from '../lib/therapist-directory.mjs';
 import nextConfig from '../next.config.mjs';
 import nextUrls from 'next/dist/lib/metadata/resolvers/resolve-url.js';
@@ -62,6 +63,73 @@ test('native profile uses live labels without inventing biography or credentials
   assert.equal(updated.experienceLabel, '17 yrs');
   assert.equal(updated.about, profile.about);
   assert.equal(updated.rating.average, null);
+});
+
+const sample = {
+  id: profiles[0].id, name: 'Example', languages: ['EN'], bio: 'Updated text', bio_ar: 'نبذة جديدة',
+  education: [{ degree: { en: 'Degree', ar: 'شهادة' }, university: { en: 'University', ar: 'جامعة' }, year: 2017 }],
+  workExperience: [{ role: { en: 'Role', ar: 'منصب' }, organization: { en: 'Clinic', ar: 'عيادة' }, years: 2 }],
+  specializations: [{ name_en: 'Field', name_ar: 'مجال' }],
+};
+
+test('one bilingual detail request serves concurrent renders and never accepts arbitrary IDs', async () => {
+  const urls = [];
+  const get = async url => { urls.push(url.href); return JSON.stringify(sample); };
+  assert.equal(await publicTherapist('../other', get), null);
+  const load = () => publicTherapist(sample.id, get);
+  const [en, ar] = await Promise.all([load(), load()]);
+  assert.deepEqual(en.detail, sample);
+  assert.equal(en.detail, ar.detail);
+  assert.equal((await load()).detail, en.detail);
+  assert.deepEqual(urls, ['https://api.nafsihealth.com/api/public/therapists/' + sample.id + '/profile']);
+});
+
+test('profile fields use the requested language, preserving published CMS text and section fallbacks', () => {
+  const saved = { id: sample.id, locale: 'en', about: 'Local text', education: [], experience: [], specialties: ['Saved'] };
+  const en = withProfileDetails(saved, sample);
+  assert.equal(en.about, 'Updated text');
+  assert.deepEqual(en.education, [{ title: 'Degree', description: 'University (2017)' }]);
+  assert.deepEqual(en.experience, [{ title: 'Role', description: 'Clinic – 2 yrs' }]);
+  assert.deepEqual(en.specialties, ['Field']);
+  const ar = withProfileDetails({ ...saved, locale: 'ar' }, sample);
+  assert.equal(ar.about, 'نبذة جديدة');
+  assert.deepEqual(ar.education, [{ title: '', description: 'شهادة – جامعة (2017)' }]);
+  assert.deepEqual(ar.experience, [{ title: 'منصب', description: 'عيادة – 2 سنة' }]);
+  assert.deepEqual(ar.specialties, ['مجال']);
+  assert.equal(withProfileDetails(saved, sample, 'Published biography').about, 'Published biography');
+  assert.equal(withProfileDetails(saved, null, 'Published biography').about, 'Published biography');
+  const incomplete = withProfileDetails(saved, { ...sample, bio: null, education: [null], specializations: [{}] });
+  assert.equal(incomplete.about, saved.about);
+  assert.equal(incomplete.education, saved.education);
+  assert.equal(incomplete.specialties, saved.specialties);
+  assert.equal(withProfileDetails(saved, { ...sample, id: profiles[1].id }), saved);
+});
+
+test('wrong, malformed or offline details cannot replace the registered profile', async () => {
+  for (const raw of ['invalid', '{}', JSON.stringify({ ...sample, id: profiles[1].id })]) {
+    const result = await publicTherapist(sample.id, async url => url.pathname.endsWith('/profile') ? raw :
+      JSON.stringify({ data: [{ id: sample.id, name: 'Directory' }], meta: { total: 1, pageSize: 20, page: 1, totalPages: 1 } }));
+    assert.equal(result.detail, null);
+    assert.equal(result.row.name, 'Directory');
+  }
+  const offline = await publicTherapist(sample.id, async () => { throw Error('Offline'); });
+  assert.equal(offline.detail, null);
+  assert.equal(offline.row.id, sample.id);
+  assert.ok(offline.stale);
+});
+
+test('a slow detail load can finish after the first render without issuing another profile call', async () => {
+  let complete;
+  let calls = 0;
+  const get = async url => {
+    if (!url.pathname.endsWith('/profile')) throw Error('Directory unavailable');
+    calls++;
+    return new Promise(resolve => { complete = resolve; });
+  };
+  assert.equal((await publicTherapist(sample.id, get, 5)).detail, null);
+  complete(JSON.stringify(sample));
+  assert.deepEqual((await publicTherapist(sample.id, get)).detail, sample);
+  assert.equal(calls, 1);
 });
 
 test('native filters use the same multilingual matching rules as SSR', () => {

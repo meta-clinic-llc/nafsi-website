@@ -29,6 +29,20 @@ test('all fifty bilingual profiles redirect from their old IDs to stable named r
   }
 });
 
+test('unprefixed Arabic directory links go straight to the Arabic canonical profile', () => {
+  const legacy = '/' + encodeURIComponent('المعالج');
+  for (const { id } of profiles) {
+    const href = therapistHref(id, 'ar');
+    assert.deepEqual(resolve(legacy + '/', new URLSearchParams({ id })), { redirect: href, dropId: true });
+    assert.equal(canonicalSiteHref(legacy + '?id=' + id + '&ref=card#about'), href + '?ref=card#about');
+  }
+  assert.equal(resolve(legacy, new URLSearchParams()).redirect, '/ar/المعالجون/');
+  assert.equal(resolve(legacy, new URLSearchParams('id=no-match')).status, 404);
+  const ambiguous = 'id=' + profiles[0].id + '&id=' + profiles[1].id;
+  assert.equal(resolve(legacy, new URLSearchParams(ambiguous)).status, 404);
+  assert.equal(canonicalSiteHref(legacy + '?' + ambiguous), legacy + '?' + ambiguous);
+});
+
 test('invalid IDs/slugs do not silently render an empty or unrelated profile', () => {
   for (const locale of ['en', 'ar']) {
     const legacy = legacyProfilePaths[locale];
